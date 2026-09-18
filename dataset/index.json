@@ -1073,9 +1073,9 @@
     "city": "上海市",
     "school_type": "公办",
     "level": "本科",
-    "website": null,
+    "website": "https://www.smmu.edu.cn/",
     "depts": {},
-    "dept_skipped": null,
+    "dept_skipped": false,
     "lat": 31.2876,
     "lon": 121.4876
   },
@@ -1182,14 +1182,14 @@
     "city": "上海市",
     "school_type": "公办",
     "level": "本科",
-    "website": null,
+    "website": "https://www.sus.edu.cn/",
     "depts": {
       "intl": {
         "url": "https://wsc.sus.edu.cn/",
         "title": "国际处"
       }
     },
-    "dept_skipped": null,
+    "dept_skipped": false,
     "lat": 31.2876,
     "lon": 121.5076
   },
@@ -1508,7 +1508,7 @@
         "officer_url": "https://www.shcmusic.edu.cn/syzc/list.htm"
       }
     },
-    "dept_skipped": null,
+    "dept_skipped": false,
     "lat": 31.2076,
     "lon": 121.4376
   },
@@ -1571,8 +1571,8 @@
       }
     },
     "dept_skipped": false,
-    "lat": null,
-    "lon": null
+    "lat": 30.8397368,
+    "lon": 121.5128521
   },
   {
     "name": "上海理工大学",
@@ -1614,8 +1614,8 @@
       }
     },
     "dept_skipped": false,
-    "lat": null,
-    "lon": null
+    "lat": 31.2950161,
+    "lon": 121.5506739
   },
   {
     "name": "云南大学",
@@ -1681,8 +1681,8 @@
       }
     },
     "dept_skipped": false,
-    "lat": null,
-    "lon": null
+    "lat": 25.0677433,
+    "lon": 102.6930137
   },
   {
     "name": "内蒙古大学",
@@ -1908,8 +1908,8 @@
       }
     },
     "dept_skipped": false,
-    "lat": null,
-    "lon": null
+    "lat": 39.9918215,
+    "lon": 116.3039468
   },
   {
     "name": "北京师范大学",
@@ -2356,8 +2356,8 @@
       }
     },
     "dept_skipped": false,
-    "lat": null,
-    "lon": null
+    "lat": 40.0022905,
+    "lon": 116.320963
   },
   {
     "name": "中国传媒大学",
@@ -3342,7 +3342,7 @@
         "title": "国际处"
       }
     },
-    "dept_skipped": null,
+    "dept_skipped": false,
     "lat": 39.9636,
     "lon": 116.3576
   },
@@ -4393,7 +4393,7 @@
         ]
       }
     },
-    "dept_skipped": null,
+    "dept_skipped": false,
     "lat": 43.8206879,
     "lon": 125.2711103
   },
@@ -4470,7 +4470,7 @@
         ]
       }
     },
-    "dept_skipped": null,
+    "dept_skipped": false,
     "lat": 43.8622745,
     "lon": 125.3192283
   },
@@ -4506,7 +4506,7 @@
         "phone": []
       }
     },
-    "dept_skipped": null,
+    "dept_skipped": false,
     "lat": 42.9,
     "lon": 129.5
   },
@@ -4542,7 +4542,7 @@
         ]
       }
     },
-    "dept_skipped": null,
+    "dept_skipped": false,
     "lat": 43.87149401894323,
     "lon": 125.3256675
   },
@@ -4564,7 +4564,7 @@
         ]
       }
     },
-    "dept_skipped": null,
+    "dept_skipped": false,
     "lat": 30.6276,
     "lon": 104.0776
   },
@@ -5126,7 +5126,7 @@
         "title": "国际处"
       }
     },
-    "dept_skipped": null,
+    "dept_skipped": false,
     "lat": 30.559809618943234,
     "lon": 104.05930000000001
   },
@@ -5593,7 +5593,7 @@
         "title": "国际处"
       }
     },
-    "dept_skipped": null,
+    "dept_skipped": false,
     "lat": 39.0851,
     "lon": 117.2144
   },
@@ -5691,7 +5691,7 @@
         "officer_url": "https://io.tiangong.edu.cn/2979/list.htm"
       }
     },
-    "dept_skipped": null,
+    "dept_skipped": false,
     "lat": 39.07210961894323,
     "lon": 117.1919
   },
@@ -6035,7 +6035,7 @@
         "title": "国际处"
       }
     },
-    "dept_skipped": null,
+    "dept_skipped": false,
     "lat": 31.8206,
     "lon": 117.2122
   },
@@ -6191,8 +6191,8 @@
       }
     },
     "dept_skipped": false,
-    "lat": null,
-    "lon": null
+    "lat": 31.8648767,
+    "lon": 117.2507188
   },
   {
     "name": "安徽师范大学",
@@ -6283,8 +6283,8 @@
       }
     },
     "dept_skipped": false,
-    "lat": null,
-    "lon": null
+    "lat": 31.2855116,
+    "lon": 118.3733632
   },
   {
     "name": "中国海洋大学",
@@ -6573,8 +6573,8 @@
       }
     },
     "dept_skipped": false,
-    "lat": null,
-    "lon": null
+    "lat": 36.1635648,
+    "lon": 117.1498577
   },
   {
     "name": "山东师范大学",
@@ -6710,8 +6710,8 @@
       }
     },
     "dept_skipped": false,
-    "lat": null,
-    "lon": null
+    "lat": 36.5414035,
+    "lon": 116.8264091
   },
   {
     "name": "山东科技大学",
@@ -6823,8 +6823,8 @@
       }
     },
     "dept_skipped": false,
-    "lat": null,
-    "lon": null
+    "lat": 36.0014644,
+    "lon": 120.1163655
   },
   {
     "name": "青岛大学",
@@ -6878,8 +6878,8 @@
       }
     },
     "dept_skipped": false,
-    "lat": null,
-    "lon": null
+    "lat": 36.07076,
+    "lon": 120.4154223
   },
   {
     "name": "太原理工大学",
@@ -7148,8 +7148,8 @@
       }
     },
     "dept_skipped": false,
-    "lat": null,
-    "lon": null
+    "lat": 38.0148549,
+    "lon": 112.4422661
   },
   {
     "name": "中山大学",
@@ -7192,7 +7192,7 @@
         ]
       }
     },
-    "dept_skipped": null,
+    "dept_skipped": false,
     "lat": 23.13,
     "lon": 113.275
   },
@@ -7217,7 +7217,7 @@
         ]
       }
     },
-    "dept_skipped": null,
+    "dept_skipped": false,
     "lat": 23.1288429,
     "lon": 113.2739581
   },
@@ -7251,7 +7251,7 @@
         ]
       }
     },
-    "dept_skipped": null,
+    "dept_skipped": false,
     "lat": 23.135740251485476,
     "lon": 113.27385819298767
   },
@@ -7298,7 +7298,7 @@
         ]
       }
     },
-    "dept_skipped": null,
+    "dept_skipped": false,
     "lat": 23.0195072,
     "lon": 113.4100461
   },
@@ -7343,7 +7343,7 @@
         "title": "就业（本科生  研究生）"
       }
     },
-    "dept_skipped": null,
+    "dept_skipped": false,
     "lat": 23.140606601717796,
     "lon": 113.2706066017178
   },
@@ -7393,7 +7393,7 @@
         ]
       }
     },
-    "dept_skipped": null,
+    "dept_skipped": false,
     "lat": 22.54,
     "lon": 114.075
   },
@@ -7427,7 +7427,7 @@
         ]
       }
     },
-    "dept_skipped": null,
+    "dept_skipped": false,
     "lat": 23.14385819298767,
     "lon": 113.26574025148548
   },
@@ -7489,7 +7489,7 @@
         ]
       }
     },
-    "dept_skipped": null,
+    "dept_skipped": false,
     "lat": 23.135740251485476,
     "lon": 113.24614180701234
   },
@@ -7525,7 +7525,7 @@
         "title": "国际处"
       }
     },
-    "dept_skipped": null,
+    "dept_skipped": false,
     "lat": 23.115,
     "lon": 113.26
   },
@@ -7568,7 +7568,7 @@
         ]
       }
     },
-    "dept_skipped": null,
+    "dept_skipped": false,
     "lat": 22.5445741,
     "lon": 114.0395429
   },
@@ -7686,11 +7686,22 @@
           "0773-5833630",
           "0773-5818532"
         ]
+      },
+      "intl": {
+        "url": "http://www.cice.gxnu.edu.cn/",
+        "title": "国际处",
+        "email": [
+          "admissn@mailbox.gxnu.edu.cn",
+          "gjydflz@163.com"
+        ],
+        "phone": [
+          "0773-5859912"
+        ]
       }
     },
     "dept_skipped": false,
-    "lat": null,
-    "lon": null
+    "lat": 25.0963977,
+    "lon": 110.2847702
   },
   {
     "name": "新疆大学",
@@ -7788,7 +7799,7 @@
         ]
       }
     },
-    "dept_skipped": null,
+    "dept_skipped": false,
     "lat": 44.2988343,
     "lon": 86.0776475
   },
@@ -8143,7 +8154,7 @@
         "title": "国际处"
       }
     },
-    "dept_skipped": null,
+    "dept_skipped": false,
     "lat": 32.07492391868273,
     "lon": 118.80023781400934
   },
@@ -8161,7 +8172,7 @@
         "title": "国际处"
       }
     },
-    "dept_skipped": null,
+    "dept_skipped": false,
     "lat": 32.07492391868273,
     "lon": 118.79356218599065
   },
@@ -8894,8 +8905,8 @@
       }
     },
     "dept_skipped": false,
-    "lat": null,
-    "lon": null
+    "lat": 32.0691136,
+    "lon": 118.6430394
   },
   {
     "name": "南通大学",
@@ -8954,8 +8965,8 @@
       }
     },
     "dept_skipped": false,
-    "lat": null,
-    "lon": null
+    "lat": 31.9746612,
+    "lon": 120.9077554
   },
   {
     "name": "扬州大学",
@@ -8965,10 +8976,15 @@
     "school_type": "公办",
     "level": "本科",
     "website": "https://www.yzu.edu.cn/",
-    "depts": {},
+    "depts": {
+      "intl": {
+        "url": "http://international.yzu.edu.cn/",
+        "title": "国际处"
+      }
+    },
     "dept_skipped": true,
-    "lat": null,
-    "lon": null
+    "lat": 32.3861244,
+    "lon": 119.4211115
   },
   {
     "name": "江苏大学",
@@ -9023,8 +9039,8 @@
       }
     },
     "dept_skipped": false,
-    "lat": null,
-    "lon": null
+    "lat": 32.2028216,
+    "lon": 119.5095502
   },
   {
     "name": "江苏科技大学",
@@ -9135,8 +9151,8 @@
       }
     },
     "dept_skipped": false,
-    "lat": null,
-    "lon": null
+    "lat": 32.1135657,
+    "lon": 119.3597703
   },
   {
     "name": "南昌大学",
@@ -9264,8 +9280,8 @@
       }
     },
     "dept_skipped": false,
-    "lat": null,
-    "lon": null
+    "lat": 28.6823521,
+    "lon": 116.0264078
   },
   {
     "name": "河北工业大学",
@@ -9373,8 +9389,8 @@
       }
     },
     "dept_skipped": false,
-    "lat": null,
-    "lon": null
+    "lat": 38.8808332,
+    "lon": 115.5606323
   },
   {
     "name": "燕山大学",
@@ -9521,8 +9537,8 @@
       }
     },
     "dept_skipped": false,
-    "lat": null,
-    "lon": null
+    "lat": 39.9052143,
+    "lon": 119.5336655
   },
   {
     "name": "郑州大学",
@@ -9709,8 +9725,8 @@
       }
     },
     "dept_skipped": false,
-    "lat": null,
-    "lon": null
+    "lat": 34.8007359,
+    "lon": 113.8165869
   },
   {
     "name": "浙江大学",
@@ -9742,7 +9758,12 @@
     "school_type": "公办",
     "level": "本科",
     "website": "https://www.caa.edu.cn/",
-    "depts": {},
+    "depts": {
+      "intl": {
+        "url": "https://www.caa.edu.cn/xy/dzjf/gjhzyjlc_gatswbgs_.htm",
+        "title": "国际处"
+      }
+    },
     "dept_skipped": true,
     "lat": 30.2741,
     "lon": 120.1701
@@ -9956,8 +9977,8 @@
       }
     },
     "dept_skipped": false,
-    "lat": null,
-    "lon": null
+    "lat": 30.319413,
+    "lon": 120.3899841
   },
   {
     "name": "杭州电子科技大学",
@@ -10004,8 +10025,8 @@
       }
     },
     "dept_skipped": false,
-    "lat": null,
-    "lon": null
+    "lat": 30.2508693,
+    "lon": 120.0804387
   },
   {
     "name": "浙江农林大学",
@@ -10048,8 +10069,8 @@
       }
     },
     "dept_skipped": false,
-    "lat": null,
-    "lon": null
+    "lat": 30.2588962,
+    "lon": 119.7237543
   },
   {
     "name": "浙江工业大学",
@@ -10233,8 +10254,8 @@
       }
     },
     "dept_skipped": false,
-    "lat": null,
-    "lon": null
+    "lat": 30.2310563,
+    "lon": 120.0364832
   },
   {
     "name": "浙江师范大学",
@@ -10268,8 +10289,8 @@
       }
     },
     "dept_skipped": false,
-    "lat": null,
-    "lon": null
+    "lat": 29.136745,
+    "lon": 119.6376144
   },
   {
     "name": "浙江理工大学",
@@ -10306,8 +10327,8 @@
       }
     },
     "dept_skipped": false,
-    "lat": null,
-    "lon": null
+    "lat": 30.3154546,
+    "lon": 120.3486958
   },
   {
     "name": "温州大学",
@@ -10332,8 +10353,8 @@
       }
     },
     "dept_skipped": false,
-    "lat": null,
-    "lon": null
+    "lat": 27.9301214,
+    "lon": 120.6998825
   },
   {
     "name": "海南大学",
@@ -11023,11 +11044,15 @@
         "phone": [
           "010702000687"
         ]
+      },
+      "intl": {
+        "url": "https://gjjlhzc.wust.edu.cn/",
+        "title": "国际处"
       }
     },
     "dept_skipped": false,
-    "lat": null,
-    "lon": null
+    "lat": 30.4416513,
+    "lon": 114.262633
   },
   {
     "name": "湖北大学",
@@ -11066,8 +11091,8 @@
       }
     },
     "dept_skipped": false,
-    "lat": null,
-    "lon": null
+    "lat": 30.5801572,
+    "lon": 114.3279254
   },
   {
     "name": "中南大学",
@@ -11591,11 +11616,18 @@
       "career": {
         "url": "http://csust.bysjy.com.cn ",
         "title": "云就业平台"
+      },
+      "intl": {
+        "url": "https://www.csust.edu.cn/gjjlc/index.htm",
+        "title": "国际处",
+        "email": [
+          "international@csust.edu.cn"
+        ]
       }
     },
     "dept_skipped": false,
-    "lat": null,
-    "lon": null
+    "lat": 28.0705674,
+    "lon": 113.0029417
   },
   {
     "name": "兰州大学",
@@ -11611,7 +11643,7 @@
         "title": "国际处"
       }
     },
-    "dept_skipped": null,
+    "dept_skipped": false,
     "lat": 36.0611,
     "lon": 103.8344
   },
@@ -11886,8 +11918,8 @@
       }
     },
     "dept_skipped": false,
-    "lat": null,
-    "lon": null
+    "lat": 24.9393495,
+    "lon": 118.6385632
   },
   {
     "name": "福建农林大学",
@@ -11897,10 +11929,21 @@
     "school_type": "公办",
     "level": "本科",
     "website": "https://www.fafu.edu.cn/",
-    "depts": {},
-    "dept_skipped": null,
-    "lat": null,
-    "lon": null
+    "depts": {
+      "intl": {
+        "url": "https://wsc.fafu.edu.cn/",
+        "title": "国际处",
+        "email": [
+          "oice@fafu.edu.cn"
+        ],
+        "phone": [
+          "0591-83735305"
+        ]
+      }
+    },
+    "dept_skipped": false,
+    "lat": 26.0856395,
+    "lon": 119.232059
   },
   {
     "name": "福建师范大学",
@@ -11940,8 +11983,8 @@
       }
     },
     "dept_skipped": false,
-    "lat": null,
-    "lon": null
+    "lat": 26.0385733,
+    "lon": 119.3037992
   },
   {
     "name": "西藏大学",
@@ -11957,7 +12000,7 @@
         "title": "国际处"
       }
     },
-    "dept_skipped": null,
+    "dept_skipped": false,
     "lat": 29.65,
     "lon": 91.1409
   },
@@ -12022,7 +12065,7 @@
         "title": "国际交流合作"
       }
     },
-    "dept_skipped": null,
+    "dept_skipped": false,
     "lat": 41.7634632,
     "lon": 123.4117577
   },
@@ -12078,7 +12121,7 @@
         ]
       }
     },
-    "dept_skipped": null,
+    "dept_skipped": false,
     "lat": 38.91,
     "lon": 121.625
   },
@@ -12118,7 +12161,7 @@
         ]
       }
     },
-    "dept_skipped": null,
+    "dept_skipped": false,
     "lat": 38.8701106,
     "lon": 121.5230701
   },
@@ -12170,7 +12213,7 @@
         ]
       }
     },
-    "dept_skipped": null,
+    "dept_skipped": false,
     "lat": 41.81,
     "lon": 123.44500000000001
   },
@@ -12343,8 +12386,8 @@
       }
     },
     "dept_skipped": false,
-    "lat": null,
-    "lon": null
+    "lat": 29.5319556,
+    "lon": 106.603428
   },
   {
     "name": "西北农林科技大学",
@@ -12568,9 +12611,9 @@
     "city": "西安市",
     "school_type": "公办",
     "level": "本科",
-    "website": null,
+    "website": "https://www.fmmu.edu.cn/",
     "depts": {},
-    "dept_skipped": null,
+    "dept_skipped": false,
     "lat": 34.35459,
     "lon": 108.9473
   },
@@ -13054,8 +13097,8 @@
       }
     },
     "dept_skipped": false,
-    "lat": null,
-    "lon": null
+    "lat": 34.2372199,
+    "lon": 108.9637062
   },
   {
     "name": "西安理工大学",
@@ -13161,8 +13204,8 @@
       }
     },
     "dept_skipped": false,
-    "lat": null,
-    "lon": null
+    "lat": 34.255083,
+    "lon": 108.9885686
   },
   {
     "name": "陕西科技大学",
@@ -13257,8 +13300,8 @@
       }
     },
     "dept_skipped": false,
-    "lat": null,
-    "lon": null
+    "lat": 34.3823758,
+    "lon": 108.9717629
   },
   {
     "name": "青海大学",
@@ -13332,7 +13375,7 @@
         ]
       }
     },
-    "dept_skipped": null,
+    "dept_skipped": false,
     "lat": 45.8038,
     "lon": 126.55
   },
@@ -13458,7 +13501,7 @@
         ]
       }
     },
-    "dept_skipped": null,
+    "dept_skipped": false,
     "lat": 45.8113,
     "lon": 126.54799
   },
@@ -13510,7 +13553,7 @@
         ]
       }
     },
-    "dept_skipped": null,
+    "dept_skipped": false,
     "lat": 45.81679,
     "lon": 126.5425
   }
