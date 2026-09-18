@@ -3,25 +3,25 @@
     {
       "name": "人工智能研究院",
       "url": "https://ai.shu.edu.cn/",
-      "email": "",
+      "email": "ai@oa.shu.edu.cn; xfwang@shu.edu.cn; zhengjy@shu.edu.cn",
       "phone": "009102000049"
     },
     {
       "name": "材料基因组工程研究院",
       "url": "https://mgi.shu.edu.cn/",
-      "email": "",
+      "email": "mgi_postgraduate@foxmail.com",
       "phone": "009102000049"
     },
     {
       "name": "理学院",
       "url": "https://scicol.shu.edu.cn",
-      "email": "",
+      "email": "yuelu@shu.edu.cn; wangcencen@shu.edu.cn; ffshao@shu.edu.cn",
       "phone": "009102000049"
     },
     {
       "name": "通信与信息工程学院",
       "url": "https://scie.shu.edu.cn/",
-      "email": "",
+      "email": "huizheng@shu.edu.cn",
       "phone": "009102000049"
     },
     {
@@ -58,7 +58,7 @@
       "name": "中欧工程技术学院",
       "url": "https://utseus.shu.edu.cn/",
       "email": "",
-      "phone": ""
+      "phone": "862166132817; 009102000049"
     },
     {
       "name": "微电子学院",
@@ -69,7 +69,7 @@
     {
       "name": "卓越工程师学院",
       "url": "https://zhgy.shu.edu.cn/",
-      "email": "",
+      "email": "zhgy@oa.shu.edu.cn",
       "phone": "009102000049"
     }
   ],
@@ -77,13 +77,13 @@
     {
       "name": "物质科学与技术学院",
       "url": "http://spst.shanghaitech.edu.cn/",
-      "email": "",
+      "email": "yuanting@shanghaitech.edu.cn; pengyu1@shanghaitech.edu.cn; dujuan1@shanghaitech.edu.cn",
       "phone": "0608536047; 011502006855"
     },
     {
       "name": "生命科学与技术学院",
       "url": "http://slst.shanghaitech.edu.cn/",
-      "email": "",
+      "email": "slst@shanghaitech.edu.cn",
       "phone": "011502006855"
     },
     {
@@ -97,7 +97,7 @@
     {
       "name": "统计与数据科学学院",
       "url": "http://ssds.shufe.edu.cn/",
-      "email": "",
+      "email": "zhang.na@mail.shufe.edu.cn; zhu.mengxue@mail.shufe.edu.cn; ssm@mail.shufe.edu.cn",
       "phone": "021-65901099; 021-65901079; 021-35312698"
     },
     {
@@ -118,12 +118,12 @@
       "name": "理学院",
       "url": "http://cos.neu.edu.cn/",
       "email": "cos@mail.neu.edu.cn",
-      "phone": ""
+      "phone": "83683382; 83687650; 83683664"
     },
     {
       "name": "资源与土木工程学院",
       "url": "http://www.zitu.neu.edu.cn/",
-      "email": "",
+      "email": "ddztyb@mail.neu.edu.cn",
       "phone": ""
     },
     {
@@ -147,7 +147,7 @@
     {
       "name": "信息科学与工程学院",
       "url": "http://www.ise.neu.edu.cn/",
-      "email": "",
+      "email": "kzyjc@mail.neu.edu.cn",
       "phone": "00172830373; 15264629469"
     },
     {
@@ -177,13 +177,13 @@
     {
       "name": "机器人科学与工程学院",
       "url": "http://www.rse.neu.edu.cn/",
-      "email": "",
+      "email": "rsexy@mail.neu.edu.cn",
       "phone": ""
     },
     {
       "name": "未来技术学院",
       "url": "http://sft.neu.edu.cn/",
-      "email": "",
+      "email": "jlding@mail.neu.edu.cn; jiatong@ise.neu.edu.cn; zhoubowen@ise.neu.edu.cn",
       "phone": "0909543182"
     },
     {
@@ -201,7 +201,7 @@
     {
       "name": "海洋工程研究院",
       "url": "http://hygcyjy.neuq.edu.cn/",
-      "email": "",
+      "email": "hygcyjy@neuq.edu.cn",
       "phone": ""
     },
     {
@@ -245,13 +245,13 @@
     {
       "name": "化学学院",
       "url": "http://chem.nenu.edu.cn/",
-      "email": "",
+      "email": "zhugs100@nenu.edu.cn; wangcg925@nenu.edu.cn; huangyb350@nenu.edu.cn",
       "phone": "0431-85099667"
     },
     {
       "name": "生命科学学院",
       "url": "http://sky.nenu.edu.cn/",
-      "email": "",
+      "email": "gongl100@nenu.edu.cn; lixx956@nenu.edu.cn; fanyy033@nenu.edu.cn",
       "phone": "0431-85099590"
     },
     {
@@ -283,25 +283,25 @@
     {
       "name": "信息与智能科学学院",
       "url": "https://siis.dhu.edu.cn/",
-      "email": "",
-      "phone": ""
+      "email": "tigersxw@dhu.edu.cn; ys@dhu.edu.cn; xhf@dhu.edu.cn",
+      "phone": "021-67799827; 021-57697173; 021-67792058"
     },
     {
       "name": "化学与化工学院",
       "url": "http://cceb.dhu.edu.cn/",
-      "email": "",
+      "email": "cceb@dhu.edu.cn",
       "phone": "021-67792306"
     },
     {
       "name": "材料科学与工程学院",
       "url": "http://cmse.dhu.edu.cn/",
       "email": "clxy@dhu.edu.cn; webmaster@dhu.edu.cn",
-      "phone": ""
+      "phone": "67792362; 021-67792362; 67792848"
     },
     {
       "name": "环境科学与工程学院",
       "url": "http://env.dhu.edu.cn/",
-      "email": "",
+      "email": "wlh@dhu.edu.cn; shengxia@dhu.edu.cn; sunlulu@dhu.edu.cn",
       "phone": "021-67792159"
     },
     {
@@ -339,7 +339,7 @@
     {
       "name": "机械工程学院",
       "url": "http://me.seu.edu.cn",
-      "email": "",
+      "email": "QGFei@seu.edu.cn; dksun@seu.edu.cn; hongsisi@seu.edu.cn",
       "phone": "2017-08-182; 2024-08-19"
     },
     {
@@ -393,13 +393,13 @@
     {
       "name": "材料科学与工程学院",
       "url": "http://smse.seu.edu.cn",
-      "email": "",
+      "email": "clchu@seu.edu.cn; weishe@seu.edu.cn; clshi_nj@126.com",
       "phone": "025-52090672"
     },
     {
       "name": "电气工程学院",
       "url": "http://ee.seu.edu.cn",
-      "email": "",
+      "email": "wgu@seu.edu.cn; huawei1978@seu.edu.cn; caoyi@seu.edu.cn",
       "phone": "025-83792260"
     },
     {
@@ -417,7 +417,7 @@
     {
       "name": "仪器科学与工程学院",
       "url": "http://ins.seu.edu.cn",
-      "email": "",
+      "email": "wangrongcce@seu.edu.cn; ykyz@pub.seu.edu.cn; 101010601@seu.edu.cn",
       "phone": "13405399473"
     },
     {
@@ -465,12 +465,12 @@
     {
       "name": "统计与数据科学学院",
       "url": "http://stat.seu.edu.cn",
-      "email": "",
-      "phone": ""
+      "email": "yunelwang@163.com; janney-wang@seu.edu.cn; xulixin1658@163.com",
+      "phone": "025-520916992; 025-520916953; 025-52091557"
     },
     {
       "name": "智能科学与工程学院",
-      "url": "https://www.seu.edu.cn/yxsz/list.htm",
+      "url": "",
       "email": "",
       "phone": ""
     }
@@ -491,13 +491,13 @@
     {
       "name": "化学化工学院",
       "url": "http://ccce.csu.edu.cn/",
-      "email": "",
-      "phone": ""
+      "email": "hgyxwxc@csu.edu.cn",
+      "phone": "073188879616（; 073188876675; 073188876181"
     },
     {
       "name": "机电工程学院",
       "url": "http://cmee.csu.edu.cn/",
-      "email": "",
+      "email": "jdyxc@csu.edu.cn",
       "phone": "0731-88879351"
     },
     {
@@ -646,7 +646,7 @@
       "name": "高瓴人工智能学院",
       "url": "http://ai.ruc.edu.cn/",
       "email": "ai@ruc.edu.cn",
-      "phone": ""
+      "phone": "010-62511682; 010-62515740; 010-62513827"
     },
     {
       "name": "智慧治理学院",
@@ -685,19 +685,19 @@
       "name": "工程技术学院",
       "url": "https://set.cugb.edu.cn/",
       "email": "",
-      "phone": ""
+      "phone": "010-82322624; 010-82323559; 010-82322583"
     },
     {
       "name": "材料科学与工程学院",
       "url": "https://smst.cugb.edu.cn/",
-      "email": "",
+      "email": "twzzbcl@163.com",
       "phone": "010-82321111"
     },
     {
       "name": "人工智能学院",
       "url": "https://sai.cugb.edu.cn/",
-      "email": "",
-      "phone": ""
+      "email": "zhangying@cugb.edu.cn; zbzhou@cugb.edu.cn; lilin@cugb.edu.cn",
+      "phone": "010-82322269; 82323184; 010-82322095"
     },
     {
       "name": "水资源与环境学院",
@@ -715,7 +715,7 @@
       "name": "土地科学技术学院",
       "url": "https://slst.cugb.edu.cn/",
       "email": "",
-      "phone": ""
+      "phone": "002469000001; 002469000002; 002469000003"
     }
   ],
   "中国地质大学（武汉）": [
@@ -729,7 +729,7 @@
       "name": "资源学院",
       "url": "http://zyxy.cug.edu.cn/",
       "email": "zyb@cug.edu.cn",
-      "phone": ""
+      "phone": "027-67883051; 027-67883054; 021-60248600"
     },
     {
       "name": "材料与化学学院",
@@ -740,14 +740,14 @@
     {
       "name": "环境学院",
       "url": "http://ses.cug.edu.cn/",
-      "email": "",
+      "email": "Flliu@cug.edu.cn; xieyang@cug.edu.cn; zuomaizhi@cug.edu.cn",
       "phone": "（027）67883152"
     },
     {
       "name": "工程学院",
       "url": "http://gcxy.cug.edu.cn/",
       "email": "",
-      "phone": ""
+      "phone": "027-67883124"
     },
     {
       "name": "地球物理与空间信息学院",
@@ -800,8 +800,8 @@
     {
       "name": "未来技术学院",
       "url": "https://sft.cug.edu.cn/",
-      "email": "",
-      "phone": ""
+      "email": "chensijing@cug.edu.cn; jw22@cug.edu.cn; yjs22@cug.edu.cn",
+      "phone": "+86-27-67810590; +86-27-67883096; +86-27-67810533"
     },
     {
       "name": "先进技术研究院",
@@ -825,7 +825,7 @@
       "name": "安哈尔特智能工程与可持续发展学院",
       "url": "https://cug-anhalt.cug.edu.cn/",
       "email": "cuganhalt@cug.edu.cn",
-      "phone": ""
+      "phone": "027-67886281"
     }
   ],
   "中国海洋大学": [
@@ -838,7 +838,7 @@
     {
       "name": "信息科学与工程学部",
       "url": "https://it.ouc.edu.cn/",
-      "email": "",
+      "email": "dongjunyu@ouc.edu.cn; ybxwcb@ouc.edu.cn; Songqing2000@ouc.edu.cn",
       "phone": "14369066079"
     },
     {
@@ -850,7 +850,7 @@
     {
       "name": "海洋地球科学学院",
       "url": "https://cmg.ouc.edu.cn/",
-      "email": "",
+      "email": "pengdeyan@ouc.edu.cn; cengjie@ouc.edu.cn; hhmei@ouc.edu.cn",
       "phone": "0532-66782488"
     },
     {
@@ -918,7 +918,7 @@
     {
       "name": "机械工程学院",
       "url": "http://www.cup.edu.cn/mte/",
-      "email": "",
+      "email": "jxxy@cup.edu.cn",
       "phone": "0402430032"
     },
     {
@@ -949,7 +949,7 @@
       "name": "理学院",
       "url": "http://www.cup.edu.cn/science/",
       "email": "",
-      "phone": ""
+      "phone": "010-89733159"
     },
     {
       "name": "未来能源学院",
@@ -980,8 +980,8 @@
     {
       "name": "化学化工学院",
       "url": "http://cce.upc.edu.cn/",
-      "email": "",
-      "phone": ""
+      "email": "lichuan@upc.edu.cn; baipeng@upc.edu.cn; lip@upc.edu.cn",
+      "phone": "18254266810; 15224428839; 061414415384"
     },
     {
       "name": "机电工程学院",
@@ -1016,7 +1016,7 @@
     {
       "name": "控制科学与工程学院",
       "url": "http://auto.upc.edu.cn/",
-      "email": "",
+      "email": "sunjing@upc.edu.cn; zhanglin@upc.edu.cn; 453790488@qq.com",
       "phone": "0532-86981335"
     },
     {
@@ -1028,8 +1028,8 @@
     {
       "name": "理学院",
       "url": "http://sci.upc.edu.cn/",
-      "email": "",
-      "phone": ""
+      "email": "yanghui@upc.edu.cn; wangyd@upc.edu.cn; liming3737@163.com",
+      "phone": "03620230040; 03679103068; 86981575"
     },
     {
       "name": "光华能源学院",
@@ -1055,14 +1055,14 @@
       "name": "科学技术研究院",
       "url": "http://dsi.cumt.edu.cn",
       "email": "",
-      "phone": ""
+      "phone": "0516-83590166; 0516-83590165; 0516-83590162"
     }
   ],
   "中国矿业大学（北京）": [
     {
       "name": "能源与矿业学院",
       "url": "http://nyxy.cumtb.edu.cn/",
-      "email": "",
+      "email": "nyyzxx@cumtb.edu.cn",
       "phone": ""
     },
     {
@@ -1074,8 +1074,8 @@
     {
       "name": "化学与环境工程学院",
       "url": "http://scee.cumtb.edu.cn/",
-      "email": "",
-      "phone": ""
+      "email": "zhaoliang@cumtb.edu.cn; dengshuai689@163.com; 109051@cumtb.edu.cn",
+      "phone": "13811496986; 13401100742; 18611957665"
     },
     {
       "name": "机械与电气工程学院",
@@ -1118,14 +1118,14 @@
     {
       "name": "物理学院",
       "url": "https://physics.ustc.edu.cn/",
-      "email": "",
-      "phone": ""
+      "email": "shenbg@iphy.ac.cn; yuaochen@ustc.edu.cn; zwzhou@ustc.edu.cn",
+      "phone": "00763601853; 010-82648082; 0551-63607416"
     },
     {
       "name": "化学与材料科学学院",
       "url": "https://scms.ustc.edu.cn/",
       "email": "scms@ustc.edu.cn; luliu@ustc.edu.cn",
-      "phone": ""
+      "phone": "0551-63606784; 0551-63601696; 0551-63606340"
     },
     {
       "name": "工程科学学院",
@@ -1142,7 +1142,7 @@
     {
       "name": "信息科学技术学院",
       "url": "https://sist.ustc.edu.cn/",
-      "email": "",
+      "email": "zhyd73@ustc.edu.cn; Binli@ustc.edu.cn; jianyang@ustc.edu.cn",
       "phone": "0551-63607054"
     },
     {
@@ -1155,13 +1155,13 @@
       "name": "人工智能与数据科学学院",
       "url": "https://saids.ustc.edu.cn",
       "email": "ustcaids@ustc.edu.cn",
-      "phone": ""
+      "phone": "0551-63607276; 0551-63602969; 0551-63601729"
     },
     {
       "name": "网络空间安全学院",
       "url": "https://cybersec.ustc.edu.cn/",
       "email": "admin@asipp.ac.cn",
-      "phone": ""
+      "phone": "0551-63601305; 0551-63603451; 0551-63600683"
     },
     {
       "name": "软件学院",
@@ -1184,14 +1184,14 @@
     {
       "name": "环境学院",
       "url": "https://soe.ustc.edu.cn",
-      "email": "",
-      "phone": ""
+      "email": "ningw@ustc.edu.cn; lijingyi@ustc.edu.cn; xud13@ustc.edu.cn",
+      "phone": "63602307; 63600084; 63607316"
     },
     {
       "name": "核科学技术学院",
       "url": "https://www.snst.ustc.edu.cn/",
-      "email": "",
-      "phone": ""
+      "email": "mjgong@ustc.edu.cn; qiuyf@ustc.edu.cn; myhe@ustc.edu.cn",
+      "phone": "0551-63602042; 0551-63603112; 13866684731"
     },
     {
       "name": "未来技术学院",
@@ -1208,8 +1208,8 @@
     {
       "name": "中国科学院量子信息与量子科技创新研究院",
       "url": "http://www.quantumcas.ac.cn/",
-      "email": "",
-      "phone": ""
+      "email": "chengmengyue@hfnl.cn",
+      "phone": "0551-65099820"
     },
     {
       "name": "先进技术研究院",
@@ -1223,7 +1223,7 @@
       "name": "科学技术研究院",
       "url": "http://ist.cpu.edu.cn/",
       "email": "cpukjc@cpu.edu.cn",
-      "phone": ""
+      "phone": "025-86185709; 13357700486"
     },
     {
       "name": "生命科学与技术学院",
@@ -1234,7 +1234,7 @@
     {
       "name": "理学院",
       "url": "http://lxy.cpu.edu.cn/",
-      "email": "",
+      "email": "17864307053@163.com",
       "phone": "025-86185160"
     }
   ],
@@ -1254,38 +1254,38 @@
     {
       "name": "化学学院",
       "url": "http://ce.sysu.edu.cn/",
-      "email": "",
+      "email": "chenyb2@mail.sysu.edu.cn; lixw76@mail.sysu.edu.cn; wangxdy3@mail.sysu.edu.cn",
       "phone": ""
     },
     {
       "name": "地理科学与规划学院",
       "url": "http://gp.sysu.edu.cn/",
-      "email": "",
+      "email": "eesxds@mail.sysu.edu.cn; yuehui@mail.sysu.edu.cn; xinqinchuan@mail.sysu.edu.cn",
       "phone": ""
     },
     {
       "name": "生命科学学院",
       "url": "http://lifesciences.sysu.edu.cn/",
-      "email": "",
-      "phone": ""
+      "email": "yangxl9@mail.sysu.edu.cn; wuzhh@mail.sysu.edu.cn; xiongln3@mail.sysu.edu.cn",
+      "phone": "020-84111708; 020-84110867; 020-84113368"
     },
     {
       "name": "材料科学与工程学院",
       "url": "http://mse.sysu.edu.cn/",
-      "email": "",
-      "phone": ""
+      "email": "stsygw@mail.sysu.edu.cn; mcslbj@mail.sysu.edu.cn; stsssq@mail.sysu.edu.cn",
+      "phone": "020-84883205; 020-84882519"
     },
     {
       "name": "电子与信息工程学院",
       "url": "http://seit.sysu.edu.cn/",
-      "email": "",
-      "phone": ""
+      "email": "shejc@mail.sysu.edu.cn; chenshp@mail.sysu.edu.cn; liuchuan5@mail.sysu.edu.cn",
+      "phone": "020-84110916; 020-84824524; 020-84110691"
     },
     {
       "name": "计算机学院",
       "url": "http://cse.sysu.edu.cn/",
-      "email": "",
-      "phone": ""
+      "email": "wangdmei@mail.sysu.edu.cn; lixiaojie@mail.sysu.edu.cn; gandexiu@mail.sysu.edu.cn",
+      "phone": "39943563; 39943159; 39943151"
     },
     {
       "name": "环境科学与工程学院",
@@ -1297,18 +1297,18 @@
       "name": "系统科学与工程学院",
       "url": "http://ssse.sysu.edu.cn/",
       "email": "ssse@mail.sysu.edu.cn",
-      "phone": ""
+      "phone": "020-84114503; 020-84113541; 020-84113540"
     },
     {
       "name": "生物安全学院",
       "url": "http://phs.sysu.edu.cn/",
-      "email": "",
+      "email": "qianj9@mail.sysu.edu.cn; adszlb@mail.sysu.edu.cn; yangyan3@mail.sysu.edu.cn",
       "phone": "0755-23260106（"
     },
     {
       "name": "材料学院",
       "url": "http://materials.sysu.edu.cn/",
-      "email": "",
+      "email": "hou@sysu.edu.cn; libin75@mail.sysu.edu.cn; gaopq3@mail.sysu.edu.cn",
       "phone": "0755-23260126"
     },
     {
@@ -1448,7 +1448,7 @@
     {
       "name": "地球科学学院",
       "url": "http://www.srees.ynu.edu.cn/",
-      "email": "",
+      "email": "xiajsh@ynu.edu.cn; jpyuan@ynu.edu.cn; ok_heng@139.com",
       "phone": "0871-65033733"
     },
     {
@@ -1472,8 +1472,8 @@
     {
       "name": "材料与能源学院",
       "url": "https://sme.ynu.edu.cn/",
-      "email": "",
-      "phone": ""
+      "email": "zhangjun@ynu.edu.cn; wangguangke@ynu.edu.cn; wenhuazhang@ynu.edu.cn",
+      "phone": "0871-65037399; 0871-65031124; 0871-65931652"
     },
     {
       "name": "国际河流与生态安全研究院",
@@ -1487,7 +1487,7 @@
       "name": "数学科学学院",
       "url": "http://math.imu.edu.cn/",
       "email": "",
-      "phone": ""
+      "phone": "0471-4991980; 0471-4991923; 0471-4992028"
     },
     {
       "name": "物理科学与技术学院",
@@ -1498,14 +1498,14 @@
     {
       "name": "化学化工学院",
       "url": "http://chem.imu.edu.cn/",
-      "email": "",
+      "email": "f.h.bai@imu.edu.cn; jian.liu@imu.edu.cn; hxqnlt@imu.edu.cn",
       "phone": ""
     },
     {
       "name": "生命科学学院",
       "url": "http://smkxxy.imu.edu.cn/",
       "email": "ndsky123@126.com",
-      "phone": ""
+      "phone": "（0471）4992944; （0471）4992578; （0471）4992435"
     },
     {
       "name": "生态与环境学院",
@@ -1554,7 +1554,7 @@
     {
       "name": "数据科学与人工智能学院",
       "url": "https://www.bucm.edu.cn/zzjg1/jxjg1/a50f9a3ba99045128e8e53782799cf73.htm",
-      "email": "",
+      "email": "bucmfzghc@163.com",
       "phone": "17798675957; 0402430041"
     }
   ],
@@ -1562,14 +1562,14 @@
     {
       "name": "自动化与智能学院",
       "url": "http://ai.bjtu.edu.cn/",
-      "email": "",
+      "email": "hywang1@bjtu.edu.cn; hywang2@bjtu.edu.cn; jiangliu@bjtu.edu.cn",
       "phone": "84259295"
     },
     {
       "name": "电子信息工程学院",
       "url": "http://eie.bjtu.edu.cn/",
-      "email": "",
-      "phone": ""
+      "email": "10167@bjtu.edu.cn; 10241@bjtu.edu.cn; wzheng@bjtu.edu.cn",
+      "phone": "51683682; 51683503; 51683484"
     },
     {
       "name": "计算机科学与技术学院",
@@ -1581,25 +1581,25 @@
       "name": "交通运输学院",
       "url": "http://trans.bjtu.edu.cn",
       "email": "jtysxy@bjtu.edu.cn",
-      "phone": ""
+      "phone": "010-51683917; 010-51687075; 51688623"
     },
     {
       "name": "土木建筑工程学院",
       "url": "http://civil.bjtu.edu.cn",
       "email": "jdtujian@bjtu.edu.cn",
-      "phone": ""
+      "phone": "010-51688285; 010-51685309; 010-51683660"
     },
     {
       "name": "机械与电子控制工程学院",
       "url": "http://mece.bjtu.edu.cn/",
-      "email": "",
-      "phone": ""
+      "email": "wqwei@bjtu.edu.cn; wjwang@bjtu.edu.cn; hyren@bjtu.edu.cn",
+      "phone": "010-51688239; 010-51683685; 010-51683755"
     },
     {
       "name": "电气工程学院",
       "url": "http://ee.bjtu.edu.cn/",
-      "email": "",
-      "phone": ""
+      "email": "dianqiyanhui2018@163.com; dywang@bjtu.edu.cn; mlwu@bjtu.edu.cn",
+      "phone": "010-51683584; 010-51688578; 010-51688485"
     },
     {
       "name": "数学与统计学院",
@@ -1611,24 +1611,24 @@
       "name": "物理科学与工程学院",
       "url": "https://spse.bjtu.edu.cn/",
       "email": "wlgczhb@bjtu.edu.cn",
-      "phone": ""
+      "phone": "010-51688700; +861051688700; 010-51688469"
     },
     {
       "name": "软件学院",
       "url": "http://sse.bjtu.edu.cn/",
-      "email": "",
-      "phone": ""
+      "email": "luwei@bjtu.edu.cn; enjyao@bjtu.edu.cn; zhjyang1@bjtu.edu.cn",
+      "phone": "010-51688211; 010-51683883; 010-51687353"
     },
     {
       "name": "建筑与设计学院",
       "url": "http://saad.bjtu.edu.cn/",
-      "email": "",
-      "phone": ""
+      "email": "syqin@bjtu.edu.cn; yzhang4@bjtu.edu.cn; zhangj@bjtu.edu.cn",
+      "phone": "51684172; 51687259; 51684173"
     },
     {
       "name": "碳中和与环境学院",
       "url": "http://env.bjtu.edu.cn",
-      "email": "",
+      "email": "yezhao@bjtu.edu.cn; penglin@bjtu.edu.cn; drliu@bjtu.edu.cn",
       "phone": ""
     },
     {
@@ -1641,7 +1641,7 @@
       "name": "国家卓越工程师学院",
       "url": "https://nee.bjtu.edu.cn/",
       "email": "bjtuzgxy@bjtu.edu.cn",
-      "phone": ""
+      "phone": "010-51684710; 010-51683154; 010-51683571"
     }
   ],
   "北京化工大学": [
@@ -1660,26 +1660,26 @@
     {
       "name": "机电工程学院",
       "url": "https://mech.buct.edu.cn/",
-      "email": "",
-      "phone": ""
+      "email": "jdjj@buct.edu.cn",
+      "phone": "2024-05-30"
     },
     {
       "name": "信息科学与技术学院",
       "url": "https://cist.buct.edu.cn/",
-      "email": "",
+      "email": "2006500078@buct.edu.cn; jiangzy@mail.buct.edu.cn; leiw@mail.buct.edu.cn",
       "phone": "045884242863"
     },
     {
       "name": "化学学院",
       "url": "https://chemistry.buct.edu.cn/",
-      "email": "",
-      "phone": ""
+      "email": "hxdzzgx@163.com; buctliyanhui@163.com; guojian@mail.buct.edu.cn",
+      "phone": "010-64445988; 010-64434792; 010-64434753"
     },
     {
       "name": "数理学院",
       "url": "https://cmp.buct.edu.cn/",
       "email": "",
-      "phone": ""
+      "phone": "093360455392"
     },
     {
       "name": "生命科学与技术学院",
@@ -1711,13 +1711,13 @@
       "name": "欧洲语言文化学院",
       "url": "http://europe.bfsu.edu.cn/",
       "email": "",
-      "phone": ""
+      "phone": "010-88816315"
     },
     {
       "name": "法语语言文化学院",
       "url": "http://french.bfsu.edu.cn/",
       "email": "bwfyxy@bfsu.edu.cn",
-      "phone": ""
+      "phone": "88816305; 010-88816305"
     },
     {
       "name": "信息科学技术学院",
@@ -1744,7 +1744,7 @@
     {
       "name": "机械与能源工程学院",
       "url": "https://jxny.bjut.edu.cn/",
-      "email": "",
+      "email": "yangcongbin@bjut.edu.cn; gaoguohua@bjut.edu.cn; baijie@bjut.edu.cn",
       "phone": ""
     },
     {
@@ -1762,31 +1762,31 @@
     {
       "name": "计算机学院",
       "url": "https://cs.bjut.edu.cn",
-      "email": "",
-      "phone": ""
+      "email": "dufeng@bjut.edu.cn; rechardhan@bjut.edu.cn; geweihua@bjut.edu.cn",
+      "phone": "67391035; 67396365; 67391625"
     },
     {
       "name": "建筑工程学院",
       "url": "https://cace.bjut.edu.cn/",
       "email": "",
-      "phone": ""
+      "phone": "010-67396669"
     },
     {
       "name": "建筑与城市规划学院",
       "url": "https://caup.bjut.edu.cn",
-      "email": "",
-      "phone": ""
+      "email": "lilingxiang@bjut.edu.cn",
+      "phone": "010-67392813"
     },
     {
       "name": "城市交通学院",
       "url": "https://cmt.bjut.edu.cn/",
-      "email": "",
+      "email": "zhaosd@bjut.edu.cn; Weiyun@bjut.edu.cn; anagao@bjut.edu.cn",
       "phone": ""
     },
     {
       "name": "环境科学与工程学院",
       "url": "https://cese.bjut.edu.cn/",
-      "email": "",
+      "email": "yangqing@bjut.edu.cn; zrsun@bjut.edu.cn; zhaozhengyan@bjut.edu.cn",
       "phone": ""
     },
     {
@@ -1798,13 +1798,13 @@
     {
       "name": "物理与光电工程学院",
       "url": "https://spoe.bjut.edu.cn",
-      "email": "",
+      "email": "guanshuang@bjut.edu.cn; pxli@bjut.edu.cn; chenzhuo@bjut.edu.cn",
       "phone": ""
     },
     {
       "name": "数学统计学与力学学院",
       "url": "https://msm.bjut.edu.cn",
-      "email": "",
+      "email": "liubing@bjut.edu.cn; qmhuang@bjut.edu.cn; chuxuxin@bjut.edu.cn",
       "phone": "0402430086"
     },
     {
@@ -1829,13 +1829,13 @@
       "name": "碳中和未来技术学院",
       "url": "https://cnft.bjut.edu.cn/",
       "email": "",
-      "phone": ""
+      "phone": "010-67392552; 010-67392860"
     },
     {
       "name": "北京人工智能研究院",
       "url": "https://biai.bjut.edu.cn/",
       "email": "mr.kin@foxmail.com",
-      "phone": ""
+      "phone": "67396916"
     }
   ],
   "北京师范大学": [
@@ -1916,7 +1916,7 @@
     {
       "name": "化学与化工学院",
       "url": "http://cce.bit.edu.cn/",
-      "email": "",
+      "email": "hlv@bit.edu.cn; chiyingnan7887@bit.edu.cn; xfli@bit.edu.cn",
       "phone": "81381329）"
     },
     {
@@ -1977,7 +1977,7 @@
       "name": "自动化学院",
       "url": "http://ac.bit.edu.cn/",
       "email": "automation@bit.edu.cn",
-      "phone": ""
+      "phone": "040202430169"
     },
     {
       "name": "计算机学院",
@@ -2001,7 +2001,7 @@
       "name": "材料学院",
       "url": "http://mse.bit.edu.cn/",
       "email": "Webmaster@bit.edu.cn; service@bit.edu.cn",
-      "phone": ""
+      "phone": "040202430169"
     },
     {
       "name": "科学技术研究院",
@@ -2044,7 +2044,7 @@
     {
       "name": "材料科学与工程学院",
       "url": "http://mse.ustb.edu.cn/",
-      "email": "",
+      "email": "yanghe@ustb.edu.cn; xiaohao_2001@163.com; xinfugu@ustb.edu.cn",
       "phone": "0402430062"
     },
     {
@@ -2074,7 +2074,7 @@
     {
       "name": "计算机与通信工程学院",
       "url": "http://scce.ustb.edu.cn/",
-      "email": "",
+      "email": "jschen@ustb.edu.cn; chaozhu@ustb.edu.cn; hexiao@ustb.edu.cn",
       "phone": "0402430062"
     },
     {
@@ -2128,7 +2128,7 @@
     {
       "name": "科学技术研究院",
       "url": "https://research.ustb.edu.cn/",
-      "email": "",
+      "email": "dzhang@ustb.edu.cn; zxf@ustb.edu.cn; wjy@ustb.edu.cn",
       "phone": "0402430062"
     }
   ],
@@ -2142,8 +2142,8 @@
     {
       "name": "可靠性与系统工程学院",
       "url": "http://rse.buaa.edu.cn",
-      "email": "",
-      "phone": ""
+      "email": "zlx@buaa.edu.cn; libin@buaa.edu.cn; xiangni@buaa.edu.cn",
+      "phone": "18531301181; 82316441）"
     },
     {
       "name": "能源与动力工程学院",
@@ -2154,7 +2154,7 @@
     {
       "name": "航空科学与工程学院",
       "url": "http://www.ase.buaa.edu.cn/",
-      "email": "",
+      "email": "panchong@buaa.edu.cn; ltdong@buaa.edu.cn; 09243@buaa.edu.cn",
       "phone": "011100257707; 011100257708; 011100247900"
     },
     {
@@ -2166,7 +2166,7 @@
     {
       "name": "交通科学与工程学院",
       "url": "http://transportation.buaa.edu.cn/",
-      "email": "",
+      "email": "dubowen@buaa.edu.cn; yangshichun@buaa.edu.cn; yubinyb@buaa.edu.cn",
       "phone": ""
     },
     {
@@ -2178,8 +2178,8 @@
     {
       "name": "电子信息工程学院",
       "url": "http://www.ee.buaa.edu.cn/",
-      "email": "",
-      "phone": ""
+      "email": "xbcao@buaa.edu.cn; daphige@buaa.edu.cn; jiang_yu@buaa.edu.cn",
+      "phone": "82314318; 82339409; 82317049"
     },
     {
       "name": "软件学院",
@@ -2190,8 +2190,8 @@
     {
       "name": "自动化科学与电气工程学院",
       "url": "http://dept3.buaa.edu.cn/",
-      "email": "",
-      "phone": ""
+      "email": "08917@buaa.edu.cn; chenli@buaa.edu.cn; cedarli@buaa.edu.cn",
+      "phone": "82339993"
     },
     {
       "name": "网络空间安全学院",
@@ -2203,7 +2203,7 @@
       "name": "计算机学院",
       "url": "http://scse.buaa.edu.cn/",
       "email": "scse@buaa.edu.cn",
-      "phone": ""
+      "phone": "010-82338195; 010-82338785; 010-82339133"
     },
     {
       "name": "集成电路科学与工程学院",
@@ -2214,8 +2214,8 @@
     {
       "name": "仪器科学与光电工程学院",
       "url": "http://yqgdxy.buaa.edu.cn/",
-      "email": "",
-      "phone": ""
+      "email": "93268@buaa.edu.cn; hongye@buaa.edu.cn; jinghui@buaa.edu.cn",
+      "phone": "010-82339270; 010-82338321; 82314650"
     },
     {
       "name": "大科学装置研究院",
@@ -2227,7 +2227,7 @@
       "name": "人工智能学院",
       "url": "http://iai.buaa.edu.cn/",
       "email": "IAI@buaa.edu.cn",
-      "phone": ""
+      "phone": "01982338028; 01582339606; 01182338290"
     },
     {
       "name": "数学科学学院",
@@ -2244,7 +2244,7 @@
     {
       "name": "物理学院",
       "url": "http://physics.buaa.edu.cn/",
-      "email": "",
+      "email": "rongch@buaa.edu.cn; caihy@buaa.edu.cn; chexiaoqi@buaa.edu.cn",
       "phone": "010-61716751"
     },
     {
@@ -2300,7 +2300,7 @@
     {
       "name": "数学科学学院",
       "url": "http://math.ecnu.edu.cn/",
-      "email": "",
+      "email": "pbi@math.ecnu.edu.cn; xchen@math.ecnu.edu.cn; zcchen@math.ecnu.edu.cn",
       "phone": "021-54342646"
     },
     {
@@ -2330,13 +2330,13 @@
     {
       "name": "生态与环境科学学院",
       "url": "https://sees.ecnu.edu.cn",
-      "email": "",
+      "email": "jyxia@des.ecnu.edu.cn; mchen@bio.ecnu.edu.cn; xychen@des.ecnu.edu.cn",
       "phone": "009102000042; 021-54341286（"
     },
     {
       "name": "计算机科学与技术学院",
       "url": "https://cs.ecnu.edu.cn/",
-      "email": "",
+      "email": "jyu@mail.ecnu.edu.cn; yycui@bio.ecnu.edu.cn; gxzhang@cs.ecnu.edu.cn",
       "phone": ""
     },
     {
@@ -2349,7 +2349,7 @@
       "name": "数据科学与工程学院",
       "url": "http://dase.ecnu.edu.cn/",
       "email": "dase@dase.ecnu.edu.cn",
-      "phone": ""
+      "phone": "62232061; 62232015; 62235027"
     },
     {
       "name": "空间人工智能学院",
@@ -2366,7 +2366,7 @@
     {
       "name": "上海国际首席技术官学院",
       "url": "https://cto.ecnu.edu.cn/main.htm",
-      "email": "",
+      "email": "mem@cto.ecnu.edu.cn",
       "phone": "021-61911352"
     },
     {
@@ -2400,13 +2400,13 @@
     {
       "name": "植物科学技术学院",
       "url": "https://cpst.hzau.edu.cn",
-      "email": "",
+      "email": "shejing@mail.hzau.edu.cn; wangmin2015@mail.hzau.edu.cn; xia0302@mail.hzau.edu.cn",
       "phone": "027-87282130"
     },
     {
       "name": "资源与环境学院",
       "url": "https://zyhj.hzau.edu.cn",
-      "email": "",
+      "email": "hyq@mail.hzau.edu.cn; cp@mail.hzau.edu.cn; xhl@mail.hzau.edu.cn",
       "phone": "027-87282137"
     },
     {
@@ -2418,7 +2418,7 @@
     {
       "name": "食品科学技术学院",
       "url": "https://shipin.hzau.edu.cn",
-      "email": "",
+      "email": "xuchunya@mail.hzau.edu.cn; xuwei@163.com; hnsk@mail.hzau.edu.cn",
       "phone": "027-87282111"
     },
     {
@@ -2438,19 +2438,19 @@
     {
       "name": "心理学院",
       "url": "http://psych.ccnu.edu.cn/",
-      "email": "",
+      "email": "chengl@ccnu.edu.cn; x.cheng@ccnu.edu.cn; caizhihui922@ccnu.edu.cn",
       "phone": "027-67868680"
     },
     {
       "name": "数学与统计学学院",
       "url": "http://maths.ccnu.edu.cn/",
-      "email": "",
+      "email": "lixiangan@ccnu.edu.cn; jjdai@mail.ccnu.edu.cn; hilltower@163.com",
       "phone": ""
     },
     {
       "name": "物理科学与技术学院",
       "url": "http://phy.ccnu.edu.cn/",
-      "email": "",
+      "email": "xxhbgs@ccnu.edu.cn",
       "phone": "027-67867017"
     },
     {
@@ -2462,7 +2462,7 @@
     {
       "name": "生命科学学院",
       "url": "http://bio.ccnu.edu.cn/",
-      "email": "",
+      "email": "skyccnu@ccnu.edu.cn; czhgx@ccnu.edu.cn; zhangzc@mail.ccnu.edu.cn",
       "phone": "+86-27-67867221"
     },
     {
@@ -2512,7 +2512,7 @@
     {
       "name": "材料科学与工程学院",
       "url": "http://mat.hust.edu.cn/",
-      "email": "",
+      "email": "cuikun@hust.edu.cn",
       "phone": ""
     },
     {
@@ -2554,7 +2554,7 @@
     {
       "name": "未来技术学院",
       "url": "http://sft.hust.edu.cn/",
-      "email": "",
+      "email": "dinghan@hust.edu.cn; kurths@pik-potsdam.de; tangming@mail.hust.edu.cn",
       "phone": "027-87792225"
     },
     {
@@ -2646,20 +2646,20 @@
     {
       "name": "控制与计算机工程学院",
       "url": "https://cce.ncepu.edu.cn/",
-      "email": "",
+      "email": "jubao@people.cn; kf@people.cn; rmwjubao@people.cn",
       "phone": "010-61772568"
     },
     {
       "name": "新能源学院",
       "url": "https://xnyxy.ncepu.edu.cn/",
-      "email": "",
+      "email": "xny_dw@ncepu.edu.cn",
       "phone": "86-10-61772737"
     },
     {
       "name": "核科学与工程学院",
       "url": "https://snse.ncepu.edu.cn/",
       "email": "",
-      "phone": ""
+      "phone": "010-61771680"
     },
     {
       "name": "环境科学与工程学院",
@@ -2671,7 +2671,7 @@
       "name": "水利与水电工程学院",
       "url": "https://hydro.ncepu.edu.cn/index.htm",
       "email": "",
-      "phone": ""
+      "phone": "08926669324"
     },
     {
       "name": "数理学院",
@@ -2689,7 +2689,7 @@
       "name": "国家能源发展战略研究院",
       "url": "https://energy.ncepu.edu.cn/",
       "email": "",
-      "phone": ""
+      "phone": "010-61771768"
     },
     {
       "name": "国家能源交通融合发展研究院",
@@ -2708,7 +2708,7 @@
     {
       "name": "数学科学学院",
       "url": "http://maths.scnu.edu.cn/",
-      "email": "",
+      "email": "gw_hr1_math@scnu.edu.cn",
       "phone": "020-85213482"
     },
     {
@@ -2756,7 +2756,7 @@
     {
       "name": "物理学院",
       "url": "http://physics.scnu.edu.cn/",
-      "email": "",
+      "email": "wuyongbo@scnu.edu.cn; 20172332@m.scnu.edu.cn; zhjing522@aliyun.com",
       "phone": "023062103583"
     },
     {
@@ -2786,7 +2786,7 @@
     {
       "name": "环境研究院",
       "url": "http://seri.scnu.edu.cn",
-      "email": "",
+      "email": "eri@m.scnu.edu.cn",
       "phone": ""
     },
     {
@@ -2807,7 +2807,7 @@
       "name": "科学技术研究院",
       "url": "http://www2.scut.edu.cn/ist",
       "email": "",
-      "phone": ""
+      "phone": "010-58884335"
     },
     {
       "name": "机械与汽车工程学院",
@@ -2818,8 +2818,8 @@
     {
       "name": "建筑学院",
       "url": "http://www.scut.edu.cn/architecture/",
-      "email": "",
-      "phone": ""
+      "email": "x2jz@scut.edu.cn",
+      "phone": "020-87111321"
     },
     {
       "name": "土木与交通学院",
@@ -2830,19 +2830,19 @@
     {
       "name": "电子与信息学院",
       "url": "http://www2.scut.edu.cn/ee/",
-      "email": "",
+      "email": "x2dx@scut.edu.cn; eegw@scut.edu.cn",
       "phone": ""
     },
     {
       "name": "材料科学与工程学院",
       "url": "http://www2.scut.edu.cn/materials/",
-      "email": "",
-      "phone": ""
+      "email": "sfdu@scut.edu.cn; mstonghm@scut.edu.cn; linjing6@scut.edu.cn",
+      "phone": "026513798967; 87112846; 87114257"
     },
     {
       "name": "化学与化工学院",
       "url": "http://www2.scut.edu.cn/ce/",
-      "email": "",
+      "email": "ree911@scut.edu.cn; wujl@scut.edu.cn; xiaxf@scut.edu.cn",
       "phone": "+86-20-87112053"
     },
     {
@@ -2854,14 +2854,14 @@
     {
       "name": "食品科学与工程学院",
       "url": "http://www2.scut.edu.cn/sp/",
-      "email": "",
+      "email": "adxyfeng@scut.edu.cn; qiangh@scut.edu.cn; leeyun@scut.edu.cn",
       "phone": "020-87113126"
     },
     {
       "name": "数学学院",
       "url": "http://www2.scut.edu.cn/math/",
       "email": "scutb13@scut.edu.cn",
-      "phone": ""
+      "phone": "020-87112070"
     },
     {
       "name": "物理与光电学院",
@@ -2884,8 +2884,8 @@
     {
       "name": "电力学院",
       "url": "http://www.scut.edu.cn/ep/",
-      "email": "",
-      "phone": ""
+      "email": "x2dl@scut.edu.cn",
+      "phone": "020-87110613"
     },
     {
       "name": "生物科学与工程学院",
@@ -2896,20 +2896,20 @@
     {
       "name": "环境与能源学院",
       "url": "http://www.scut.edu.cn/environment/",
-      "email": "",
-      "phone": ""
+      "email": "lijiaqi@scut.edu.cn; ssshang@scut.edu.cn; botezhao@scut.edu.cn",
+      "phone": "02081182708; 02081182709; 02081182710"
     },
     {
       "name": "软件学院",
       "url": "http://www.scut.edu.cn/sse/",
-      "email": "",
-      "phone": ""
+      "email": "x2rj@scut.edu.cn",
+      "phone": "020-81182695"
     },
     {
       "name": "能源学院",
       "url": "http://www2.scut.edu.cn/energy/",
-      "email": "",
-      "phone": ""
+      "email": "kjrmyao@scut.edu.cn; zhenglj@scut.edu.cn; epyxhe@scut.edu.cn",
+      "phone": "020-87112636; 020-87110737--"
     },
     {
       "name": "吴贤铭智能工程学院",
@@ -2920,43 +2920,43 @@
     {
       "name": "华南软物质科学与技术高等研究院",
       "url": "https://www2.scut.edu.cn/aismst/",
-      "email": "",
-      "phone": ""
+      "email": "daian@scut.edu.cn; yangwu@scut.edu.cn; zhangbk@scut.edu.cn",
+      "phone": "020-81181706; 020-81181717; 020-81181708"
     },
     {
       "name": "先进材料国际化示范学院",
       "url": "http://www2.scut.edu.cn/advancedmaterials/",
-      "email": "",
+      "email": "mslyang@scut.edu.cn; zhangj66@scut.edu.cn; shend@scut.edu.cn",
       "phone": "020-87112581"
     },
     {
       "name": "微电子学院/集成电路学院",
       "url": "http://www2.scut.edu.cn/microelectronics/",
-      "email": "",
+      "email": "zhoucj@scut.edu.cn; eemjzhao@scut.edu.cn; chauson@scut.edu.cn",
       "phone": ""
     },
     {
       "name": "未来技术学院",
       "url": "http://www2.scut.edu.cn/ft/",
-      "email": "",
+      "email": "zflu@scut.edu.cn; wangss@scut.edu.cn; huangwenlu@scut.edu.cn",
       "phone": "020-81181684"
     },
     {
       "name": "海洋科学与工程学院",
       "url": "http://www2.scut.edu.cn/marine/",
-      "email": "",
+      "email": "liangcheng007@scut.edu.cn; fanth@scut.edu.cn; quyan@scut.edu.cn",
       "phone": "+86-20-81182150"
     },
     {
       "name": "国家卓越工程师学院",
       "url": "http://www2.scut.edu.cn/engineers/",
-      "email": "",
-      "phone": ""
+      "email": "zgxy@scut.edu.cn",
+      "phone": "020-87113601"
     },
     {
       "name": "广州现代产业技术研究院",
       "url": "https://www2.scut.edu.cn/cyy/",
-      "email": "",
+      "email": "cyy@scut.edu.cn; kjlgui@scut.edu.cn; zhwu@scut.edu.cn",
       "phone": ""
     }
   ],
@@ -2964,8 +2964,8 @@
     {
       "name": "大气物理学院",
       "url": "https://sap.nuist.edu.cn/",
-      "email": "",
-      "phone": ""
+      "email": "cf@nuist.edu.cn; clu@nuist.edu.cn; 001457@nuist.edu.cn",
+      "phone": "025-58699771; 58731261; 58699770"
     },
     {
       "name": "地理科学学院",
@@ -2994,8 +2994,8 @@
     {
       "name": "环境科学与工程学院",
       "url": "http://sese.nuist.edu.cn",
-      "email": "",
-      "phone": ""
+      "email": "290574649@qq.com; 850522@nuist.edu.cn; yangrongmin@nuist.edu.cn",
+      "phone": "025-58235545; 025-58731090; 025-58695609"
     },
     {
       "name": "自动化学院",
@@ -3038,7 +3038,7 @@
     {
       "name": "资源与环境科学学院",
       "url": "http://re.njau.edu.cn/",
-      "email": "",
+      "email": "lirong@njau.edu.cn; rfzhang@njau.edu.cn; sunxiaoyi@njau.edu.cn",
       "phone": "025-84395210"
     },
     {
@@ -3070,7 +3070,7 @@
     {
       "name": "科学研究院",
       "url": "https://kyy.njtech.edu.cn/",
-      "email": "",
+      "email": "kyb@njtech.edu.cn; kygl@njtech.edu.cn; cgpj@njtech.edu.cn",
       "phone": "025-58139220"
     }
   ],
@@ -3096,8 +3096,8 @@
     {
       "name": "土木工程学院",
       "url": "https://tumu.njfu.edu.cn/",
-      "email": "",
-      "phone": ""
+      "email": "nlxyb@njfu.edu.cn",
+      "phone": "025-85427009"
     },
     {
       "name": "信息科学技术学院、人工智能学院",
@@ -3108,25 +3108,25 @@
     {
       "name": "理学院",
       "url": "https://cos.njfu.edu.cn/",
-      "email": "",
+      "email": "penghj@njfu.edu.cn; panqing@njfu.edu.cn; zhumin@njfu.edu.cn",
       "phone": "025-85427703"
     },
     {
       "name": "轻工与食品学院",
       "url": "https://qg.njfu.edu.cn/",
-      "email": "",
+      "email": "94480368@qq.com; wzg@njfu.edu.cn; 476244456@qq.com",
       "phone": "025-85428692"
     },
     {
       "name": "汽车与交通工程学院",
       "url": "https://jty.njfu.edu.cn/",
-      "email": "",
+      "email": "lst@njfu.edu.cn; xxm120480@126.co; zhaoli@njfu.edu.cn",
       "phone": "025-85428131"
     },
     {
       "name": "生态与环境学院",
       "url": "https://cee.njfu.edu.cn/",
-      "email": "",
+      "email": "563619541@qq.com; maolingfeng2008@163.com; lzflying@njfu.edu.cn",
       "phone": "025-85427210"
     },
     {
@@ -3146,32 +3146,32 @@
     {
       "name": "能源与动力学院",
       "url": "http://cepe.nuaa.edu.cn/",
-      "email": "",
+      "email": "cwnuaa@nuaa.edu.cn; nuaazyn@163.com; qiujin@nuaa.edu.cn",
       "phone": "025-84893666"
     },
     {
       "name": "自动化学院",
       "url": "http://cae.nuaa.edu.cn/",
-      "email": "",
+      "email": "nhzdhdw@nuaa.edu.cn",
       "phone": "+86-25-84892368"
     },
     {
       "name": "电子信息工程学院",
       "url": "http://ceie.nuaa.edu.cn",
       "email": "ceie_public@nuaa.edu.cn",
-      "phone": ""
+      "phone": "025-84890911"
     },
     {
       "name": "材料科学与技术学院",
       "url": "http://msc.nuaa.edu.cn",
-      "email": "",
-      "phone": ""
+      "email": "imzjt@nuaa.edu.cn; wangjianfeng@nuaa.edu.cn; c_cheng@nuaa.edu.cn",
+      "phone": "52119533; 52112626; 52112904"
     },
     {
       "name": "数学学院",
       "url": "http://math.nuaa.edu.cn/",
       "email": "yunzired@nuaa.edu.cn",
-      "phone": ""
+      "phone": "025-52113807; 025-52119893; 025-52113709"
     },
     {
       "name": "航天学院",
@@ -3189,7 +3189,7 @@
       "name": "物理学院",
       "url": "https://physics.nuaa.edu.cn/",
       "email": "chenxw@nuaa.edu.cn; ywliu@nuaa.edu.cn",
-      "phone": ""
+      "phone": "025-52113853; 025-52119330; 025-52113704"
     }
   ],
   "南京邮电大学": [
@@ -3203,7 +3203,7 @@
       "name": "电子与光学工程学院、柔性电子（未来技术）学院",
       "url": "http://eoe.njupt.edu.cn/",
       "email": "dgxy@njupt.edu.cn",
-      "phone": ""
+      "phone": "025-85866401; 025-83492240; 025-85866295"
     },
     {
       "name": "计算机学院、软件学院、网络空间安全学院",
@@ -3226,8 +3226,8 @@
     {
       "name": "材料科学与工程学院",
       "url": "http://iam.njupt.edu.cn/",
-      "email": "",
-      "phone": ""
+      "email": "iamdirector@njupt.edu.cn",
+      "phone": "025-85866452; 025-83536017; 025-85866352"
     },
     {
       "name": "化学与生命科学学院",
@@ -3256,7 +3256,7 @@
     {
       "name": "工程实验教学部",
       "url": "https://deei.njupt.edu.cn/",
-      "email": "",
+      "email": "yangdl@njupt.edu.cn; xiaoj@njupt.edu.cn; zhuyp@njupt.edu.cn",
       "phone": "025-85866691"
     }
   ],
@@ -3289,12 +3289,12 @@
       "name": "生命科学学院",
       "url": "https://bio.sustech.edu.cn/?lang=zh-cn",
       "email": "lifs@sustech.edu.cn",
-      "phone": ""
+      "phone": "0755-88015415; 0755-88018449; 0755-88018430"
     },
     {
       "name": "前沿生物技术研究院",
       "url": "https://iab.sustech.edu.cn/",
-      "email": "",
+      "email": "iab@sutech.edu.cn; iab@sustech.edu.cn",
       "phone": ""
     },
     {
@@ -3387,7 +3387,7 @@
       "name": "建筑与设计学院",
       "url": "https://jzysjxy.ncu.edu.cn/",
       "email": "qianchen@ncu.edu.cn",
-      "phone": ""
+      "phone": "0791-83968609"
     },
     {
       "name": "工程建设学院",
@@ -3432,25 +3432,25 @@
     {
       "name": "机械工程学院",
       "url": "http://jxxy.hfut.edu.cn/",
-      "email": "",
-      "phone": ""
+      "email": "592258766@qq.com",
+      "phone": "0551-62901606; 0551-62919309; 0551-62903516"
     },
     {
       "name": "材料科学与工程学院",
       "url": "http://mse.hfut.edu.cn/",
-      "email": "",
+      "email": "luolaima@hfut.edu.cn; hfutbao@163.com; rlzhou@hfut.edu.cn",
       "phone": "050302000234"
     },
     {
       "name": "电气与自动化工程学院",
       "url": "http://ea.hfut.edu.cn",
-      "email": "",
-      "phone": ""
+      "email": "hhaihong741@126.co; hfwuhongbin@163.co; zhangdong@hfut.edu.cn",
+      "phone": "0551-62904435; 0551-62901847; 0551-62902521"
     },
     {
       "name": "计算机与信息学院",
       "url": "http://ci.hfut.edu.cn/",
-      "email": "",
+      "email": "hql@hfut.edu.cn; wenjingchu@hfut.edu.cn",
       "phone": "0551-62901380"
     },
     {
@@ -3463,7 +3463,7 @@
       "name": "化学与化工学院",
       "url": "http://hgxy.hfut.edu.cn/",
       "email": "hxhgxy@hfut.edu.cn",
-      "phone": ""
+      "phone": "0551-62901450; 0551-62901451; 0551-62901547"
     },
     {
       "name": "仪器科学与光电工程学院",
@@ -3474,7 +3474,7 @@
     {
       "name": "资源与环境工程学院",
       "url": "http://geoscience.hfut.edu.cn/",
-      "email": "",
+      "email": "info@hfut.edu.cn; yf_hfut@163.com; zzbngj@hfut.edu.cn",
       "phone": "0551-62901524"
     },
     {
@@ -3492,7 +3492,7 @@
     {
       "name": "微电子学院",
       "url": "http://wdzxy.hfut.edu.cn/",
-      "email": "",
+      "email": "gjxie8005@hfut.edu.cn; jubao@people.cn; kf@people.cn",
       "phone": "0551-62919106; 011102000080"
     },
     {
@@ -3504,20 +3504,20 @@
     {
       "name": "汽车与交通工程学院",
       "url": "http://qjxy.hfut.edu.cn/index.htm",
-      "email": "",
+      "email": "jianchenglong@hfut.edu.cn; qianyjian@163.com; zjw_hfut@hfut.edu.cn",
       "phone": "0551-62901960"
     },
     {
       "name": "智能软件工程学院",
       "url": "http://rjxy.hfut.edu.cn/",
-      "email": "",
+      "email": "fangbf@hfut.edu.cn; hfuthmy@qq.com",
       "phone": "0551-63837356"
     },
     {
       "name": "卓越工程师学院",
       "url": "http://eie.hfut.edu.cn/",
-      "email": "",
-      "phone": ""
+      "email": "zygcs@hfut.edu.cn",
+      "phone": "0551-62901833"
     },
     {
       "name": "集成电路创新学院",
@@ -3529,12 +3529,12 @@
       "name": "人工智能创新学院",
       "url": "https://iai.hfut.edu.cn/",
       "email": "",
-      "phone": ""
+      "phone": "0551-63831367"
     },
     {
       "name": "未来技术创新学院",
       "url": "http://aift.hfut.edu.cn",
-      "email": "",
+      "email": "jubao@people.cn; kf@people.cn; rmwjubao@people.cn",
       "phone": "0551-62901957"
     },
     {
@@ -3548,8 +3548,8 @@
     {
       "name": "数学学院",
       "url": "https://math.jlu.edu.cn/",
-      "email": "",
-      "phone": ""
+      "email": "lvpq@jlu.edu.cn; fqw@jlu.edu.cn; ligeng2016@jlu.edu.cn",
+      "phone": "0431-85168152; 0431-85168310; 0431-85166983"
     },
     {
       "name": "物理学院",
@@ -3579,7 +3579,7 @@
       "name": "汽车工程学院",
       "url": "https://auto.jlu.edu.cn/",
       "email": "cae@jlu.edu.cn",
-      "phone": ""
+      "phone": "0431-85095466; 0431-85095072; 0431-85094027"
     },
     {
       "name": "材料科学与工程学院",
@@ -3591,7 +3591,7 @@
       "name": "交通学院",
       "url": "https://jt.jlu.edu.cn/",
       "email": "",
-      "phone": ""
+      "phone": "85095186; 85095279; 85094515"
     },
     {
       "name": "生物与农业工程学院、仿生科学与工程学院",
@@ -3608,13 +3608,13 @@
     {
       "name": "电子科学与工程学院、集成电路学院",
       "url": "https://ee.jlu.edu.cn/",
-      "email": "",
-      "phone": ""
+      "email": "dzxb@jlu.edu.cn",
+      "phone": "0431-85168413; 85166268; 85168418"
     },
     {
       "name": "通信工程学院",
       "url": "https://dce.jlu.edu.cn/",
-      "email": "",
+      "email": "nicxxb@jlu.edu.cn",
       "phone": "0431-85152948"
     },
     {
@@ -3674,7 +3674,7 @@
     {
       "name": "食品科学与工程学院",
       "url": "https://spxy.jlu.edu.cn/",
-      "email": "",
+      "email": "gongjingyu@jlu.edu.cn; mashuang@jlu.edu.cn; 195661976@qq.com",
       "phone": "0431-87835760"
     },
     {
@@ -3700,7 +3700,7 @@
     {
       "name": "电子与信息工程学院",
       "url": "http://seie.hit.edu.cn/",
-      "email": "",
+      "email": "zqy@hit.edu.cn; wangyihit@hit.edu.cn; guyf@hit.edu.cn",
       "phone": "0451-86413408"
     },
     {
@@ -3718,7 +3718,7 @@
     {
       "name": "能源科学与工程学院",
       "url": "http://power.hit.edu.cn/",
-      "email": "",
+      "email": "sunlusl@hit.edu.cn; qilinlin@hit.edu.cn; hitlixiaoxu@hit.edu.cn",
       "phone": "0451-86413209"
     },
     {
@@ -3737,25 +3737,25 @@
       "name": "数学学院",
       "url": "http://math.hit.edu.cn/",
       "email": "HIT_math1987@163.com",
-      "phone": ""
+      "phone": "13351985997"
     },
     {
       "name": "物理学院",
       "url": "http://physics.hit.edu.cn/",
-      "email": "",
+      "email": "astafev-aleksandr@yandex.ru; yybu@hit.edu.cn; yycao@hit.edu.cn",
       "phone": "0451-86414109"
     },
     {
       "name": "土木工程学院",
       "url": "http://civil.hit.edu.cn/",
-      "email": "",
-      "phone": ""
+      "email": "pchzhang@hit.edu.cn; hitdxo@163.com; wangguanqi@hit.edu.cn",
+      "phone": "13703615525; 19891989198"
     },
     {
       "name": "环境学院",
       "url": "http://env.hit.edu.cn/",
       "email": "env@hit.edu.cn",
-      "phone": ""
+      "phone": "0451-86281609; 0451-86283787; 0451-86283082"
     },
     {
       "name": "建筑与设计学院",
@@ -3772,8 +3772,8 @@
     {
       "name": "网络空间安全学院",
       "url": "http://cys.hit.edu.cn/",
-      "email": "",
-      "phone": ""
+      "email": "fanwangbaofa@cac.gov.cn; law@cac.gov.cn; gqb@gqb.gov.cn",
+      "phone": "17901850521; 040102700108; 17899252072"
     },
     {
       "name": "计算机科学与技术学院",
@@ -3810,7 +3810,7 @@
     {
       "name": "船舶工程学院",
       "url": "http://sec.hrbeu.edu.cn/",
-      "email": "",
+      "email": "sunshili@hrbeu.edu.cn",
       "phone": "0451-82519910"
     },
     {
@@ -3840,7 +3840,7 @@
     {
       "name": "计算机科学与技术学院",
       "url": "http://cstc.hrbeu.edu.cn/",
-      "email": "",
+      "email": "chenchong98@hrbeu.edu.cn",
       "phone": "0451-82519610"
     },
     {
@@ -3852,19 +3852,19 @@
     {
       "name": "机电工程学院",
       "url": "http://meec.hrbeu.edu.cn/",
-      "email": "",
+      "email": "jiapeng@hrbeu.edu.cn; wangyujia@hrbeu.edu.cn; wnagping@hrbeu.edu.cn",
       "phone": "0451-82518454"
     },
     {
       "name": "信息与通信工程学院",
       "url": "https://icec.hrbeu.edu.cn",
-      "email": "",
+      "email": "xtzhb@hrbeu.edu.cn; xtxy@hrbeu.edu.cn",
       "phone": "0451-82519810"
     },
     {
       "name": "材料科学与化学工程学院",
       "url": "http://heucec.hrbeu.edu.cn/",
-      "email": "",
+      "email": "zhangjinchen@hrbeu.edu.cn; grz@hrbeu.edu.cn; lih1995@hrbeu.edu.cn",
       "phone": "0451-82569890"
     },
     {
@@ -3876,7 +3876,7 @@
     {
       "name": "物理与光电工程学院",
       "url": "http://ss.hrbeu.edu.cn/",
-      "email": "",
+      "email": "zhangjianzhong@hrbeu.edu.cn; mengting@hrbeu.edu.cn; liulijing@hrbeu.edu.cn",
       "phone": "0451-82519754"
     },
     {
@@ -3908,7 +3908,7 @@
     {
       "name": "食品学院",
       "url": "https://spxy.sicau.edu.cn/",
-      "email": "",
+      "email": "zhangqing@sicau.edu.cn",
       "phone": "0835-2882172; 028-86291780; 0835-2882187"
     },
     {
@@ -3920,7 +3920,7 @@
     {
       "name": "水利水电学院",
       "url": "https://slsd.sicau.edu.cn/",
-      "email": "",
+      "email": "caoying@sicau.edu.cn; nfq1965@163.com; qilij7@163.com",
       "phone": "0835-2883120"
     },
     {
@@ -3932,20 +3932,20 @@
     {
       "name": "环境学院",
       "url": "https://hjxy.sicau.edu.cn/",
-      "email": "",
+      "email": "2483143@qq.com; sdsb2006@163.com",
       "phone": "028-86291233（"
     },
     {
       "name": "农业工程学院",
       "url": "https://nygcxy.sicau.edu.cn/",
       "email": "",
-      "phone": ""
+      "phone": "010000000002"
     },
     {
       "name": "建筑与城乡规划学院",
       "url": "https://jg.sicau.edu.cn/",
       "email": "jcxy@sicau.edu.cn",
-      "phone": ""
+      "phone": "028-87120395; 028-87124217; 028-87124710"
     },
     {
       "name": "土木工程学院",
@@ -3959,7 +3959,7 @@
       "name": "数学学院",
       "url": "http://math.scu.edu.cn/",
       "email": "",
-      "phone": ""
+      "phone": "028-85412720"
     },
     {
       "name": "物理学院",
@@ -3977,19 +3977,19 @@
       "name": "生命科学学院",
       "url": "https://life.scu.edu.cn/",
       "email": "scu_life@163.com",
-      "phone": ""
+      "phone": "028-85418632; 028-85410034; 028-85412485"
     },
     {
       "name": "材料科学与工程学院",
       "url": "http://mse.scu.edu.cn/",
-      "email": "",
+      "email": "jubao@people.cn; kf@people.cn; rmwjubao@people.cn",
       "phone": "86-28-85416050"
     },
     {
       "name": "机械工程学院",
       "url": "http://msec.scu.edu.cn/",
-      "email": "",
-      "phone": ""
+      "email": "liteng@scu.edu.cn; scuzhizao@126.com; zhangyi_zz@scu.edu.cn",
+      "phone": "028-85405339; 028-85402455; 028-85405302"
     },
     {
       "name": "电气工程学院",
@@ -4001,7 +4001,7 @@
       "name": "计算机学院",
       "url": "https://cs.scu.edu.cn/",
       "email": "",
-      "phone": ""
+      "phone": "028-85469688; 028-85990972"
     },
     {
       "name": "建筑与环境学院",
@@ -4018,20 +4018,20 @@
     {
       "name": "化学工程学院",
       "url": "http://ce.scu.edu.cn/",
-      "email": "",
+      "email": "hgxy01@scu.edu.cn",
       "phone": "028-85405222"
     },
     {
       "name": "轻工科学与工程学院",
       "url": "http://qfsp.scu.edu.cn/",
       "email": "qgxyshuji@scu.edu.cn; qgxyyuanzhang@scu.edu.cn",
-      "phone": ""
+      "phone": "028-85461730; 028-85405836; 028-85403113"
     },
     {
       "name": "高分子科学与工程学院",
       "url": "http://cpse.scu.edu.cn/",
-      "email": "",
-      "phone": ""
+      "email": "gfzxy_scu@163.com; 285455505@qq.com; tqh_zjp@163.com",
+      "phone": "019980479701; 028-85408517; 028-85408518"
     },
     {
       "name": "空天科学与工程学院",
@@ -4042,7 +4042,7 @@
     {
       "name": "网络空间安全学院",
       "url": "http://ccs.scu.edu.cn/",
-      "email": "",
+      "email": "hxwang@scu.edu.cn; zhaohui@scu.edu.cn; liyizhou@scu.edu.cn",
       "phone": "028-85998668"
     },
     {
@@ -4075,19 +4075,19 @@
       "name": "计算机学院",
       "url": "https://www.nudt.edu.cn/yssz/jsjxy/index.htm",
       "email": "",
-      "phone": ""
+      "phone": "0731-84576114; 0731-87027137; 0731-87027139"
     },
     {
       "name": "电子科学学院",
       "url": "https://www.nudt.edu.cn/yssz/dzkxxy/index.htm",
       "email": "",
-      "phone": ""
+      "phone": "0731-84576114; 0731-87027137; 0731-87027139"
     },
     {
       "name": "前沿交叉学科学院",
       "url": "https://www.nudt.edu.cn/yssz/qyjcxkxy/index.htm",
       "email": "",
-      "phone": ""
+      "phone": "0731-84576114; 0731-87027137; 0731-87027139"
     },
     {
       "name": "智能科学学院",
@@ -4136,14 +4136,14 @@
     {
       "name": "生命科学学院",
       "url": "http://life.fudan.edu.cn/",
-      "email": "",
+      "email": "smdw@fudan.edu.cn; yw@fudan.edu.cn; cyamao@fudan.edu.cn",
       "phone": "08660525549"
     },
     {
       "name": "大数据学院",
       "url": "https://sds.fudan.edu.cn/",
-      "email": "",
-      "phone": ""
+      "email": "sds_school@fudan.edu.cn; sds_jw@fudan.edu.cn",
+      "phone": "021-65641036; 021-65648163; 021-65648770"
     },
     {
       "name": "集成电路与微纳电子创新学院",
@@ -4166,7 +4166,7 @@
     {
       "name": "智能材料与未来能源创新学院",
       "url": "https://icome.fudan.edu.cn/",
-      "email": "",
+      "email": "jietong@fudan.edu.cn; kunliu@fudan.edu.cn; tangbi@fudan.edu.cn",
       "phone": "021-65642379; 021-31243591; 021-31249935"
     },
     {
@@ -4186,8 +4186,8 @@
     {
       "name": "化工学院",
       "url": "http://chemeng.dlut.edu.cn/",
-      "email": "",
-      "phone": ""
+      "email": "liutao@dlut.edu.cn; zhangwz@dlut.edu.cn; wangxiaog@dlut.edu.cn",
+      "phone": "0411-84986101; 0411-84986102; 0411-84986103"
     },
     {
       "name": "环境学院",
@@ -4198,14 +4198,14 @@
     {
       "name": "生物工程学院",
       "url": "http://biotech.dlut.edu.cn",
-      "email": "",
+      "email": "xuxinao@dlut.edu.cn; jianghui@dlut.edu.cn; tangjl@dlut.edu.cn",
       "phone": "0411-84708083"
     },
     {
       "name": "机械工程学院",
       "url": "http://me.dlut.edu.cn",
       "email": "me@dlut.edu.cn",
-      "phone": ""
+      "phone": "0411-84706820; 0411-84708410; 0411-84708412"
     },
     {
       "name": "材料科学与工程学院",
@@ -4228,14 +4228,14 @@
     {
       "name": "电气工程学院",
       "url": "https://ee.dlut.edu.cn/",
-      "email": "",
-      "phone": ""
+      "email": "dutee@dlut.edu.cn; wxli@dlut.edu.cn; zhjs@dlut.edu.cn",
+      "phone": "0411-84706936"
     },
     {
       "name": "信息与通信工程学院",
       "url": "http://ice.dlut.edu.cn",
       "email": "bowang@dlut.edu.cn",
-      "phone": ""
+      "phone": "0411-84708472; 0411-84708473; 0411-84706939"
     },
     {
       "name": "控制科学与工程学院",
@@ -4246,8 +4246,8 @@
     {
       "name": "计算机科学与技术学院",
       "url": "http://cs.dlut.edu.cn",
-      "email": "",
-      "phone": ""
+      "email": "sunxm@dlut.edu.cn; hwge@dlut.edu.cn; houyq@dlut.edu.cn",
+      "phone": "84708471; 84708470; 0411-84708918"
     },
     {
       "name": "智能科学与技术研究院",
@@ -4270,20 +4270,20 @@
     {
       "name": "水利工程学院",
       "url": "http://she.dlut.edu.cn",
-      "email": "",
-      "phone": ""
+      "email": "zoudegao@dlut.edu.cn; kangfei@dlut.edu.cn; tangchong@dlut.edu.cn",
+      "phone": "84707549"
     },
     {
       "name": "港航与海洋工程学院",
       "url": "http://hoe.dlut.edu.cn/",
       "email": "ctr@dlut.edu.cn",
-      "phone": ""
+      "phone": "0411-84707115; 0411-84709902; 0411-84707174"
     },
     {
       "name": "交通运输学院",
       "url": "http://trans.dlut.edu.cn",
       "email": "ctr@dlut.edu.cn",
-      "phone": ""
+      "phone": "17670866403; 17670906622; 17670743662"
     },
     {
       "name": "运载工程与力学学部",
@@ -4294,25 +4294,25 @@
     {
       "name": "力学与航空航天学院",
       "url": "http://lihang.dlut.edu.cn/",
-      "email": "",
+      "email": "guoxu@dlut.edu.cn; gq.xia@dlut.edu.cn; bianyl@dlut.edu.cn",
       "phone": "0411-84707652"
     },
     {
       "name": "船舶工程学院",
       "url": "http://naoe.dlut.edu.cn/",
-      "email": "",
+      "email": "gyzhang@dlut.edu.cn; liugang@dlut.edu.cn; wangji@dlut.edu.cn",
       "phone": "0411-84708396"
     },
     {
       "name": "物理学院",
       "url": "http://physics.dlut.edu.cn/",
-      "email": "",
+      "email": "jidanhong86425@dlut.edu.cn; haoliren@dlut.edu.cn; xuxuan@dlut.edu.cn",
       "phone": "0411-84708370"
     },
     {
       "name": "数学科学学院",
       "url": "http://math.dlut.edu.cn/",
-      "email": "",
+      "email": "zhangjing@dlut.edu.cn; cmy@dlut.edu.cn; cuijiannan@dlut.edu.cn",
       "phone": "0411-84708354"
     },
     {
@@ -4351,25 +4351,25 @@
       "name": "电气自动化与信息工程学院",
       "url": "https://www.tju.edu.cn/info/1044/1250.htm",
       "email": "",
-      "phone": ""
+      "phone": "022-27405477"
     },
     {
       "name": "微电子学院",
       "url": "https://www.tju.edu.cn/info/1044/1249.htm",
       "email": "",
-      "phone": ""
+      "phone": "022-27405714"
     },
     {
       "name": "智能与计算学部-计算机科学与技术学院",
       "url": "https://www.tju.edu.cn/info/1044/1234.htm",
       "email": "",
-      "phone": ""
+      "phone": "022-27407657"
     },
     {
       "name": "智能与计算学部-网络安全学院",
       "url": "https://www.tju.edu.cn/info/1044/82252.htm",
       "email": "",
-      "phone": ""
+      "phone": "022-27407649"
     },
     {
       "name": "智能与计算学部-人工智能学院",
@@ -4381,25 +4381,25 @@
       "name": "智能与计算学部-软件学院",
       "url": "https://www.tju.edu.cn/info/1044/10147.htm",
       "email": "",
-      "phone": ""
+      "phone": "022-87401540"
     },
     {
       "name": "建筑工程学院",
       "url": "https://www.tju.edu.cn/info/1044/1248.htm",
       "email": "",
-      "phone": ""
+      "phone": "022-27404072"
     },
     {
       "name": "建筑学院",
       "url": "https://www.tju.edu.cn/info/1044/1247.htm",
       "email": "",
-      "phone": ""
+      "phone": "022-27404491"
     },
     {
       "name": "化工学院",
       "url": "https://www.tju.edu.cn/info/1044/1246.htm",
       "email": "",
-      "phone": ""
+      "phone": "022-27403389"
     },
     {
       "name": "材料科学与工程学院",
@@ -4411,55 +4411,55 @@
       "name": "环境科学与工程学院",
       "url": "https://www.tju.edu.cn/info/1044/1235.htm",
       "email": "",
-      "phone": ""
+      "phone": "022-87402072"
     },
     {
       "name": "理学院",
       "url": "https://www.tju.edu.cn/info/1044/1241.htm",
       "email": "",
-      "phone": ""
+      "phone": "022-27404118"
     },
     {
       "name": "数学学院",
       "url": "https://www.tju.edu.cn/info/1044/1240.htm",
-      "email": "",
-      "phone": ""
+      "email": "math@tju.edu.cn",
+      "phone": "022-60787827"
     },
     {
       "name": "海洋科学与技术学院",
       "url": "https://www.tju.edu.cn/info/1044/1231.htm",
-      "email": "",
-      "phone": ""
+      "email": "marine@tju.edu.cn",
+      "phone": "022-87370655"
     },
     {
       "name": "地球系统科学学院",
       "url": "https://www.tju.edu.cn/info/1044/1227.htm",
       "email": "",
-      "phone": ""
+      "phone": "022-27405051"
     },
     {
       "name": "能源学院",
       "url": "https://www.tju.edu.cn/info/1044/84282.htm",
-      "email": "",
-      "phone": ""
+      "email": "esse@tju.edu.cn",
+      "phone": "022-61158377"
     },
     {
       "name": "未来技术学院",
       "url": "https://www.tju.edu.cn/info/1044/82262.htm",
       "email": "",
-      "phone": ""
+      "phone": "022-85356258"
     },
     {
       "name": "国家卓越工程师学院、国际工程师学院",
       "url": "https://www.tju.edu.cn/info/1044/75642.htm",
       "email": "",
-      "phone": ""
+      "phone": "022-87370871"
     },
     {
       "name": "分子聚集态科学研究院",
       "url": "https://www.tju.edu.cn/info/1044/2254.htm",
-      "email": "",
-      "phone": ""
+      "email": "imas@tju.edu.cn",
+      "phone": "022-27893326"
     }
   ],
   "太原理工大学": [
@@ -4486,7 +4486,7 @@
     {
       "name": "数学统计学院",
       "url": "https://sxtj.nxu.edu.cn/",
-      "email": "",
+      "email": "nxdxbgs@nxu.edu.cn",
       "phone": "0951-2061024"
     },
     {
@@ -4522,7 +4522,7 @@
     {
       "name": "食品科学与工程学院",
       "url": "https://spxy.nxu.edu.cn/",
-      "email": "",
+      "email": "646056866@qq.com; 509925@qq.com; wangsonglei@nxu.edu.cn",
       "phone": "010502000131"
     },
     {
@@ -4535,24 +4535,24 @@
       "name": "土木与水利工程学院",
       "url": "https://tmsl.nxu.edu.cn/",
       "email": "",
-      "phone": ""
+      "phone": "0951-2062218; 0951-2062031; 0951-2062345"
     },
     {
       "name": "建筑学院",
       "url": "https://ndjz.nxu.edu.cn/index.htm",
-      "email": "",
+      "email": "337502081@qq.com; wangcaijun_201314@nxu.edu.cn; 625690276@qq.com",
       "phone": "0951-2077800"
     },
     {
       "name": "地理科学与规划学院",
       "url": "https://geo.nxu.edu.cn/",
-      "email": "",
+      "email": "chenjs@nxu.edu.cn; Wenq98@163.com; wyq0563@163.com",
       "phone": "（0951）2062327"
     },
     {
       "name": "生态环境学院",
       "url": "https://see.nxu.edu.cn/",
-      "email": "",
+      "email": "13909508266@163.com; 419363129@qq.com; WL8999@163.com",
       "phone": "0951-2077800"
     },
     {
@@ -4596,14 +4596,14 @@
     {
       "name": "物理科学与技术学院",
       "url": "http://phys.nbu.edu.cn/",
-      "email": "",
-      "phone": ""
+      "email": "dongchengqiong@nbu.edu.cn; liujinjun@nbu.edu.cn; shaoyiming@nbu.edu.cn",
+      "phone": "0574-87600725; 0574-87600744; 0574-87600887"
     },
     {
       "name": "数学与统计学院",
       "url": "http://math.nbu.edu.cn/",
-      "email": "",
-      "phone": ""
+      "email": "yanyue@nbu.edu.cn; huoyan@nbu.edu.cn; xusong@nbu.edu.cn",
+      "phone": "0574-87600795; 0574-87600620; 0574-87609976"
     },
     {
       "name": "材料科学与化学工程学院",
@@ -4620,13 +4620,13 @@
     {
       "name": "力学与工程科学学院",
       "url": "http://eng.nbu.edu.cn/",
-      "email": "",
+      "email": "wuke1@nbu.edu.cn; yangjiamin@nbu.edu.cn; jiangminqiang@nbu.edu.cn",
       "phone": "0574-87600302"
     },
     {
       "name": "机械工程与智能制造学院",
       "url": "https://me.nbu.edu.cn",
-      "email": "",
+      "email": "mengyingying@nbu.edu.cn; yangjiamin@nbu.edu.cn; wangzhiteng@nbu.edu.cn",
       "phone": "0574-87600302"
     },
     {
@@ -4638,8 +4638,8 @@
     {
       "name": "土木工程与未来城市学院",
       "url": "http://jgxy.nbu.edu.cn/",
-      "email": "",
-      "phone": ""
+      "email": "jgxy@nbu.edu.cn",
+      "phone": "87600311; 0574-87609509"
     },
     {
       "name": "海洋学院",
@@ -4650,7 +4650,7 @@
     {
       "name": "食品科学与工程学院",
       "url": "http://cfse.nbu.edu.cn/",
-      "email": "",
+      "email": "cfse@nbu.edu.cn",
       "phone": "0574-87604388"
     }
   ],
@@ -4690,7 +4690,7 @@
     {
       "name": "晶体材料研究院",
       "url": "https://jty.sdu.edu.cn/",
-      "email": "",
+      "email": "rcb@sdu.edu.cn; bianzhi@sdu.edu.cn; lzsb@sdu.edu.cn",
       "phone": "0531-88364864"
     },
     {
@@ -4703,7 +4703,7 @@
       "name": "人工智能学院",
       "url": "http://www.ai.sdu.edu.cn/",
       "email": "ai@sdu.edu.cn",
-      "phone": ""
+      "phone": "0531-88369882; 15064132787"
     },
     {
       "name": "国家卓越工程师学院",
@@ -4738,13 +4738,13 @@
     {
       "name": "核科学与能源动力学院",
       "url": "http://www.epe.sdu.edu.cn",
-      "email": "",
+      "email": "passadmin@sdu.edu.cn",
       "phone": "0531-88392701"
     },
     {
       "name": "电气工程学院",
       "url": "http://www.ee.sdu.edu.cn/",
-      "email": "",
+      "email": "passadmin@sdu.edu.cn",
       "phone": "0531-88392369"
     },
     {
@@ -4756,7 +4756,7 @@
     {
       "name": "软件学院",
       "url": "http://www.sc.sdu.edu.cn/",
-      "email": "",
+      "email": "passadmin@sdu.edu.cn",
       "phone": "531-88391516"
     },
     {
@@ -4792,7 +4792,7 @@
     {
       "name": "未来技术学院",
       "url": "https://sft.sdu.edu.cn/",
-      "email": "",
+      "email": "liubingeo@sdu.edu.cn; shishaoshuai@sdu.edu.cn; rentailiu@sdu.edu.cn",
       "phone": ""
     },
     {
@@ -4810,7 +4810,7 @@
     {
       "name": "海洋学院",
       "url": "https://mc.wh.sdu.edu.cn/",
-      "email": "",
+      "email": "gumin@sdu.edu.cn; jubao@people.cn; kf@people.cn",
       "phone": "0631-5688303"
     },
     {
@@ -4828,20 +4828,20 @@
     {
       "name": "信息科学与工程学院",
       "url": "http://www.ise.sdu.edu.cn",
-      "email": "",
+      "email": "jubao@people.cn; kf@people.cn; rmwjubao@people.cn",
       "phone": "0532-58630768"
     },
     {
       "name": "计算机科学与技术学院",
       "url": "http://www.cs.sdu.edu.cn/",
-      "email": "",
-      "phone": ""
+      "email": "zhangsh@sdu.edu.cn; phu@sdu.edu.cn; weixiaoke@sdu.edu.cn",
+      "phone": "0532-58630601; 0532-58630618; 0532-58630609"
     },
     {
       "name": "生命科学学院",
       "url": "https://lifesci.sdu.edu.cn/",
-      "email": "",
-      "phone": ""
+      "email": "passadmin@sdu.edu.cn; liuf@sdu.edu.cn; wangjilei@sdu.edu.cn",
+      "phone": "0531-88369882"
     },
     {
       "name": "环境科学与工程学院",
@@ -4859,7 +4859,7 @@
       "name": "网络空间安全学院",
       "url": "https://cst.qd.sdu.edu.cn/",
       "email": "cst@sdu.edu.cn",
-      "phone": ""
+      "phone": "0531-88369882"
     },
     {
       "name": "前沿交叉科学青岛研究院",
@@ -4871,7 +4871,7 @@
       "name": "微生物技术研究院",
       "url": "http://www.mbtechinst.qd.sdu.edu.cn/",
       "email": "wswyb@sdu.edu.cn",
-      "phone": ""
+      "phone": "0532-58631517; 0532-58631520; 0532-58631501"
     },
     {
       "name": "环境研究院",
@@ -4909,7 +4909,7 @@
       "name": "建筑与城市规划学院",
       "url": "https://arc.gdut.edu.cn",
       "email": "jzcgxy@gdut.edu.cn",
-      "phone": ""
+      "phone": "37627791; 37627592; 37627551"
     },
     {
       "name": "集成电路学院",
@@ -4933,13 +4933,13 @@
       "name": "土木与交通工程学院",
       "url": "https://tmjtxy.gdut.edu.cn",
       "email": "tmjwgl@gdut.edu.cn",
-      "phone": ""
+      "phone": "39322523; 39322522; 39322520"
     },
     {
       "name": "材料与能源学院",
       "url": "https://clnyxy.gdut.edu.cn",
       "email": "cnxy@gdut.edu.cn",
-      "phone": ""
+      "phone": "39322410"
     },
     {
       "name": "数学与统计学院",
@@ -4973,7 +4973,7 @@
     },
     {
       "name": "先进材料与技术研究院",
-      "url": "https://www.gdut.edu.cn/jgsz/kyjg.htm",
+      "url": "",
       "email": "",
       "phone": ""
     }
@@ -4982,7 +4982,7 @@
     {
       "name": "机械工程学院",
       "url": "https://me.gxu.edu.cn/",
-      "email": "",
+      "email": "jxxzb@gxu.edu.cn; jxxyjxb@126.com; xdjx3234980@163.com",
       "phone": "0771-3232294"
     },
     {
@@ -4994,8 +4994,8 @@
     {
       "name": "土木建筑工程学院",
       "url": "https://tmjz.gxu.edu.cn/",
-      "email": "",
-      "phone": ""
+      "email": "rmzk001@163.com; webmaster@gxu.edu.cn",
+      "phone": "0771-3233894; 010-65363526; 010-65363533"
     },
     {
       "name": "化学化工学院",
@@ -5069,19 +5069,19 @@
       "name": "地质与矿业工程学院",
       "url": "http://dkxy.xju.edu.cn/",
       "email": "",
-      "phone": ""
+      "phone": "0991-2111407; 0991-2111409; 007199254740"
     },
     {
       "name": "生命科学与技术学院",
       "url": "http://sky.xju.edu.cn",
       "email": "",
-      "phone": ""
+      "phone": "0991-8583451; 0991-8583452; 0991-8582500"
     },
     {
       "name": "材料科学与工程学院",
       "url": "https://clxy.xju.edu.cn/",
-      "email": "",
-      "phone": ""
+      "email": "wuzf@xju.edu.cn; wr@xju.edu.cn; cyh@xju.edu.cn",
+      "phone": "0991-2111083; 0991-2111081"
     },
     {
       "name": "电气工程学院",
@@ -5093,7 +5093,7 @@
       "name": "建筑工程学院",
       "url": "http://jzgcxy.xju.edu.cn/",
       "email": "",
-      "phone": ""
+      "phone": "0991-8592256（"
     },
     {
       "name": "化工学院",
@@ -5105,7 +5105,7 @@
       "name": "纺织与服装学院",
       "url": "http://ffxy.xju.edu.cn",
       "email": "",
-      "phone": ""
+      "phone": "0991-2111439; 0991-2111445; 0991-2111442"
     },
     {
       "name": "交通运输工程学院",
@@ -5116,7 +5116,7 @@
     {
       "name": "智能科学与技术学院",
       "url": "http://wljs.xju.edu.cn",
-      "email": "",
+      "email": "1606829274@qq.com; heliang@xju.edu; xezt@xju.edu.cn",
       "phone": "0991-2111610"
     },
     {
@@ -5143,7 +5143,7 @@
       "name": "生命科学技术学院",
       "url": "https://sky.jnu.edu.cn/",
       "email": "",
-      "phone": ""
+      "phone": "85224766"
     },
     {
       "name": "信息科学技术学院",
@@ -5160,7 +5160,7 @@
     {
       "name": "化学与材料学院",
       "url": "https://chemmat.jnu.edu.cn/",
-      "email": "",
+      "email": "ohcy@jnu.edu.cn",
       "phone": ""
     },
     {
@@ -5178,8 +5178,8 @@
     {
       "name": "包装工程学院",
       "url": "http://pack.jnu.edu.cn/",
-      "email": "",
-      "phone": ""
+      "email": "576025849@qq.com",
+      "phone": "13902865212; 15018867426; 13926956142"
     },
     {
       "name": "智能科学与工程学院/人工智能产业学院",
@@ -5303,7 +5303,7 @@
       "name": "土木建筑工程学院",
       "url": "http://civ.whu.edu.cn/",
       "email": "",
-      "phone": ""
+      "phone": "027-68772624; 027-68776310; 027-68772800"
     },
     {
       "name": "水利水电学院",
@@ -5376,7 +5376,7 @@
     {
       "name": "纺织科学与工程学院",
       "url": "http://ctc.jiangnan.edu.cn/",
-      "email": "",
+      "email": "ffyb@jiangnan.edu.cn",
       "phone": "0510-85912007"
     },
     {
@@ -5425,7 +5425,7 @@
       "name": "国家卓越工程师学院",
       "url": "https://giee.jiangnan.edu.cn/",
       "email": "zygcsxy@jiangnan.edu.cn",
-      "phone": ""
+      "phone": "0510-85910093; 0510-85913660; 0510-66618590"
     }
   ],
   "江苏大学": [
@@ -5450,14 +5450,14 @@
     {
       "name": "能源动力工程学部",
       "url": "https://www.ujs.edu.cn/jgsz.htm",
-      "email": "",
-      "phone": ""
+      "email": "zsb@ujs.edu.cn; xyh@ujs.edu.cn",
+      "phone": "0511-88788550; 0511-88789659; 0511-88787758"
     },
     {
       "name": "能源与动力工程学院",
       "url": "https://sepe.ujs.edu.cn/",
       "email": "sepe@ujs.edu.cn",
-      "phone": ""
+      "phone": "021088780215; 0511-88780210; 0511-88780215"
     },
     {
       "name": "汽车与交通工程学部",
@@ -5490,7 +5490,7 @@
       "phone": "0511-88788056"
     },
     {
-      "name": "卓越工程师学院，挂靠研究生院",
+      "name": "卓越工程师学院",
       "url": "https://yjsy.ujs.edu.cn/",
       "email": "yjsyzhb@ujs.edu.cn",
       "phone": ""
@@ -5501,13 +5501,13 @@
       "name": "电气工程学院",
       "url": "http://ee.hebut.edu.cn/",
       "email": "",
-      "phone": ""
+      "phone": "0705637648; 0424691117"
     },
     {
       "name": "材料科学与工程学院",
       "url": "http://clxy.hebut.edu.cn/",
-      "email": "",
-      "phone": ""
+      "email": "dean@scse.hebut.edu.cn; chhj@hebut.edu.cn",
+      "phone": "60204129"
     },
     {
       "name": "化工学院",
@@ -5518,26 +5518,26 @@
     {
       "name": "机械工程学院",
       "url": "http://mes.hebut.edu.cn/",
-      "email": "",
+      "email": "mes@hebut.edu.cn; jxzp@hebut.edu.cn",
       "phone": "022-60202050"
     },
     {
       "name": "土木与交通学院",
       "url": "http://tm.hebut.edu.cn/",
       "email": "",
-      "phone": ""
+      "phone": "0478188707"
     },
     {
       "name": "电子信息工程学院",
       "url": "http://eie.hebut.edu.cn/",
       "email": "",
-      "phone": ""
+      "phone": "15976171495"
     },
     {
       "name": "人工智能与数据科学学院",
       "url": "http://ai.hebut.edu.cn/",
       "email": "AI@hebut.edu.cn",
-      "phone": ""
+      "phone": "022-60435867; 022-60435865; 022-60435872"
     },
     {
       "name": "能源与环境工程学院",
@@ -5587,7 +5587,7 @@
       "name": "环境学院",
       "url": "http://hjxy.hhu.edu.cn/",
       "email": "hjxy@hhu.edu.cn",
-      "phone": ""
+      "phone": "025-83786696; 025-83786971; 025-83786697"
     },
     {
       "name": "电气与动力工程学院",
@@ -5628,19 +5628,19 @@
     {
       "name": "信息科学与工程学院",
       "url": "https://ise.hhu.edu.cn",
-      "email": "",
+      "email": "hanguangjie@gmail.com; wjzhang@hhu.edu.cn; huoguanying@hhu.edu.cn",
       "phone": "16070513727"
     },
     {
       "name": "人工智能与自动化学院",
       "url": "https://ai.hhu.edu.cn/",
-      "email": "",
-      "phone": ""
+      "email": "znybgs@hhu.edu.cn; znyky@hhu.edu.cn; znyym@hhu.edu.cn",
+      "phone": "0519-85195627; 0519-85195630; 0519-85195619"
     },
     {
       "name": "新能源学院",
       "url": "https://xny.hhu.edu.cn/",
-      "email": "",
+      "email": "gengst@hhu.edu.cn; yikai_wang@hhu.edu.cn; cuicc@hhu.edu.cn",
       "phone": ""
     },
     {
@@ -5664,19 +5664,19 @@
     {
       "name": "数学学院",
       "url": "https://math.hhu.edu.cn/",
-      "email": "",
+      "email": "jp@hhu.edu.cn; yyang@hhu.edu.cn; 20011565@hhu.edu.cn",
       "phone": "025-58099160"
     },
     {
       "name": "未来技术学院",
       "url": "https://ft.hhu.edu.cn/",
-      "email": "",
+      "email": "20252064@hhu.edu.cn; bin.hong@hhu.edu.cn; 20041665@hhu.edu.cn",
       "phone": "0519-85195763"
     },
     {
       "name": "卓越工程师学院",
       "url": "https://zygcsxy.hhu.edu.cn/",
-      "email": "",
+      "email": "zygcs@hhu.edu.cn",
       "phone": "025-83787521"
     }
   ],
@@ -5725,7 +5725,7 @@
       "name": "数学与统计学院",
       "url": "http://sms.hainanu.edu.cn",
       "email": "hdsxtj@hainanu.edu.cn",
-      "phone": ""
+      "phone": "0898-66250351"
     },
     {
       "name": "物理与光电工程学院",
@@ -5748,7 +5748,7 @@
     {
       "name": "机电工程学院",
       "url": "http://smee.hainanu.edu.cn",
-      "email": "",
+      "email": "zhangxr@hainanu.edu.cn; yangranbing@hainanu.edu.cn; wddly@hainanu.edu.cn",
       "phone": "0898-66267576; 0898-66271526; 0898-66267372"
     },
     {
@@ -5784,7 +5784,7 @@
     {
       "name": "土木建筑工程学院",
       "url": "http://scea.hainanu.edu.cn",
-      "email": "",
+      "email": "997107@hainanu.edu.cn; chenyunhappy@163.com; xindabo@hainanu.edu.cn",
       "phone": "0898-66279232"
     },
     {
@@ -5828,7 +5828,7 @@
     {
       "name": "数学科学学院",
       "url": "http://math.szu.edu.cn/",
-      "email": "",
+      "email": "chenbo@szu.edu.cn; cddmmm@ustc.edu; cff@szu.edu.cn",
       "phone": "0755-26534791"
     },
     {
@@ -5840,7 +5840,7 @@
     {
       "name": "化学与环境工程学院",
       "url": "http://chem.szu.edu.cn/",
-      "email": "",
+      "email": "yinyue@szu.edu.cn; zy2696@szu.edu.cn; guokai100@szu.edu.cn",
       "phone": "0755-26536141"
     },
     {
@@ -5852,7 +5852,7 @@
     {
       "name": "机电与控制工程学院",
       "url": "http://cmce.szu.edu.cn/",
-      "email": "",
+      "email": "laizh@szu.edu.cn; shuai.ren@szu.edu.cn; caoyy@szu.edu.cn",
       "phone": "0755-26536224"
     },
     {
@@ -5870,8 +5870,8 @@
     {
       "name": "计算机与软件学院",
       "url": "http://csse.szu.edu.cn/",
-      "email": "",
-      "phone": ""
+      "email": "ygh@szu.edu.cn; liaojh@szu.edu.cn; gdouhl@szu.edu.cn",
+      "phone": "2653-9662; 2690-7717; 2665-2044"
     },
     {
       "name": "人工智能学院",
@@ -5938,8 +5938,8 @@
     {
       "name": "软件学院",
       "url": "https://www.thss.tsinghua.edu.cn/",
-      "email": "",
-      "phone": ""
+      "email": "duyan@tsinghua.edu.cn; qimingtsing@tsinghua.edu.cn; dongchao116@tsinghua.edu.cn",
+      "phone": "010-62773279; 010-62773900; 010-62790864"
     },
     {
       "name": "人工智能学院",
@@ -5962,8 +5962,8 @@
     {
       "name": "安全科学学院",
       "url": "https://www.ssafs.tsinghua.edu.cn/",
-      "email": "",
-      "phone": ""
+      "email": "aqy@tsinghua.edu.cn; aqdw@tsinghua.edu.cn; aqky@tsinghua.edu.cn",
+      "phone": "010-62796917; 010-62797460; 010-62796323"
     },
     {
       "name": "生命科学学院",
@@ -6001,7 +6001,7 @@
       "name": "国家卓越工程师学院",
       "url": "http://ngcee.hnu.edu.cn/",
       "email": "zgxy@hnu.edu.cn",
-      "phone": ""
+      "phone": "0731-88821608; 0731-88823059; 0731-88822119"
     },
     {
       "name": "数学学院",
@@ -6012,7 +6012,7 @@
     {
       "name": "物理与微电子科学学院",
       "url": "http://spe.hnu.edu.cn/",
-      "email": "",
+      "email": "4428239@qq.com; scwen@hnu.edu.cn; 605069254@qq.com",
       "phone": "0731-88822332; 0731-88821986; 0731-88822627"
     },
     {
@@ -6024,26 +6024,26 @@
     {
       "name": "机械与运载工程学院",
       "url": "http://mve.hnu.edu.cn/",
-      "email": "",
+      "email": "zy@hnu.edu.cn; kfeng@hnu.edu.cn; xushiwei@hnu.edu.cn",
       "phone": "0731-88822825; 0731-88822826; 0731-88823120"
     },
     {
       "name": "材料科学与工程学院",
       "url": "http://clxy.hnu.edu.cn/",
-      "email": "",
+      "email": "lbgao@hnu.edu.cn; zhangsg@hnu.edu.cn; nigang8@hnu.edu.cn",
       "phone": "0731-88821727"
     },
     {
       "name": "电气与信息工程学院",
       "url": "http://eeit.hnu.edu.cn/",
-      "email": "",
+      "email": "szk@hnu.edu.cn; zhangxg@hnu.edu; Wanghl123@hnu.edu.cn",
       "phone": "0731-88822224"
     },
     {
       "name": "网络空间安全学院",
       "url": "http://cst.hnu.edu.cn/",
       "email": "xiaoban@hnu.edu.cn",
-      "phone": ""
+      "phone": "350211646"
     },
     {
       "name": "人工智能与机器人学院",
@@ -6054,8 +6054,8 @@
     {
       "name": "建筑与规划学院",
       "url": "http://arch.hnu.edu.cn/",
-      "email": "",
-      "phone": ""
+      "email": "jjjc229@hnu.edu.cn; hnuoffice@hnu.edu.cn; jubao@people.cn",
+      "phone": "0731-88821680; 88821680; 0731-88822745"
     },
     {
       "name": "土木工程学院",
@@ -6067,7 +6067,7 @@
       "name": "环境科学与工程学院",
       "url": "http://ee.hnu.edu.cn/",
       "email": "hgx@hnu.edu.cn",
-      "phone": ""
+      "phone": "0731-88822829; 0731-88822424; 0731-88822462"
     },
     {
       "name": "未来技术学院",
@@ -6123,7 +6123,7 @@
       "name": "信息科学与工程学院",
       "url": "http://cise.hunnu.edu.cn",
       "email": "641381226@qq.com",
-      "phone": ""
+      "phone": "0731-88872206("
     }
   ],
   "电子科技大学": [
@@ -6136,8 +6136,8 @@
     {
       "name": "电子科学与工程学院",
       "url": "http://www.ese.uestc.edu.cn/",
-      "email": "",
-      "phone": ""
+      "email": "yuanyuan@uestc.edu.cn; liyunbo@uestc.edu.cn; wangguan@uestc.edu.cn",
+      "phone": "028-61830054; 028-61838139; （028-61834789）"
     },
     {
       "name": "材料与能源学院",
@@ -6148,68 +6148,68 @@
     {
       "name": "机械与电气工程学院",
       "url": "http://www.smee.uestc.edu.cn/",
-      "email": "",
-      "phone": ""
+      "email": "dukes@uestc.edu.cn; heqiao@uestc.edu.cn; sili@uestc.edu.cn",
+      "phone": "028-61830229; 028-61830241; 028-61830236"
     },
     {
       "name": "光电科学与工程学院",
       "url": "http://sose.uestc.edu.cn/",
       "email": "",
-      "phone": ""
+      "phone": "028-61831330; 019002000280"
     },
     {
       "name": "自动化工程学院",
       "url": "http://www.auto.uestc.edu.cn/",
-      "email": "",
-      "phone": ""
+      "email": "lylan@uestc.edu.cn; zhangjq@uestc.edu.cn; fanghe@uestc.edu.cn",
+      "phone": "028-61830097; 028-61831610; 028-61831690"
     },
     {
       "name": "资源与环境学院",
       "url": "http://www.sre.uestc.edu.cn/",
-      "email": "",
-      "phone": ""
+      "email": "hgm@uestc.edu.cn; wangy2012@uestc.edu.cn; zhaoq@uestc.edu.cn",
+      "phone": "028-61831571; 028-61831694"
     },
     {
       "name": "航空航天学院",
       "url": "https://www.iaa.uestc.edu.cn/",
-      "email": "",
-      "phone": ""
+      "email": "ktxy@uestc.edu.cn",
+      "phone": "019002000280; (028)61831887"
     },
     {
       "name": "数学科学学院",
       "url": "https://www.math.uestc.edu.cn/",
       "email": "",
-      "phone": ""
+      "phone": "028-61831280（; 61831280; 61831686）"
     },
     {
       "name": "物理学院",
       "url": "https://www.sp.uestc.edu.cn/",
-      "email": "",
-      "phone": ""
+      "email": "25215872@qq.com; 984199391@qq.com",
+      "phone": "028-61831798）; 028-61831728）; 028-61831783）"
     },
     {
       "name": "生命科学与技术学院",
       "url": "https://www.life.uestc.edu.cn/",
-      "email": "",
-      "phone": ""
+      "email": "huanglu@uestc.edu.cn",
+      "phone": "028-61830867; 028-83208238; 028-61831832"
     },
     {
       "name": "电子科技大学（深圳）高等研究院",
       "url": "https://sias.uestc.edu.cn/",
-      "email": "",
-      "phone": ""
+      "email": "ky_sias@uestc.edu.cn; hr_sias@uestc.edu.cn; py_sias@uestc.edu.cn",
+      "phone": "0755-21031879; 0755-21031091; 0755-21033107"
     },
     {
       "name": "国家卓越工程师学院",
       "url": "https://ngcee.uestc.edu.cn/",
-      "email": "",
-      "phone": ""
+      "email": "yhcheng@uestc.edu.cn; linyuan@uestc.edu.cn; znwang@uestc.edu.cn",
+      "phone": "019002000280; 028-61830140; 028-61830387"
     },
     {
       "name": "电子科学技术研究院",
       "url": "https://www.riest.uestc.edu.cn/",
       "email": "",
-      "phone": ""
+      "phone": "028-61831153; 019002000280"
     },
     {
       "name": "电子科技大学广东电子信息工程研究院",
@@ -6220,20 +6220,20 @@
     {
       "name": "电子科技大学成都研究院",
       "url": "https://www.cdyjy.uestc.edu.cn/",
-      "email": "",
-      "phone": ""
+      "email": "cdyjy@cdyjy.uestc.edu.cn",
+      "phone": "028-85870734"
     },
     {
       "name": "先进毫米波技术集成攻关研究院",
       "url": "https://mmw.uestc.edu.cn/",
       "email": "",
-      "phone": ""
+      "phone": "028-61834018; 028-61834068; 2023-07-03"
     },
     {
       "name": "智能计算研究院",
       "url": "https://icct.uestc.edu.cn/",
-      "email": "",
-      "phone": ""
+      "email": "icctzhb@uestc.edu.cn; liuyupeng@uestc.edu.cn; icchr@uestc.edu.cn",
+      "phone": "02861832981; 02861838644; 02861831661"
     },
     {
       "name": "电子科技大学绛溪研究院",
@@ -6251,7 +6251,7 @@
       "name": "电子科技大学重庆微电子产业技术研究院",
       "url": "https://cq.uestc.edu.cn/",
       "email": "",
-      "phone": ""
+      "phone": "15000000092; 001030200081"
     }
   ],
   "福州大学": [
@@ -6381,12 +6381,12 @@
       "name": "化学与材料学院",
       "url": "http://chem.fjnu.edu.cn",
       "email": "fjnuhuacai@fjnu.edu.cn",
-      "phone": ""
+      "phone": "06122867062; 01622867058; 0591-22867115"
     },
     {
       "name": "生命科学学院",
       "url": "http://life.fjnu.edu.cn",
-      "email": "",
+      "email": "79371048@qq.com; 414718252@qq.com; zllonline@163.com",
       "phone": ""
     }
   ],
@@ -6394,34 +6394,34 @@
     {
       "name": "科学技术研究院",
       "url": "https://scit.suda.edu.cn/",
-      "email": "",
+      "email": "yli11@suda.edu.cn; wangjingjing@suda.edu.cn; chge@suda.edu.cn",
       "phone": "0512-67163260"
     },
     {
       "name": "产业技术研究院",
       "url": "https://indt.suda.edu.cn/",
-      "email": "",
-      "phone": ""
+      "email": "ljyan@suda.edu.cn; zhangxy@suda.edu.cn; liminjie529@suda.edu.cn",
+      "phone": "0512-65883187; 0512-67504018; 0512-67504017"
     }
   ],
   "西北工业大学": [
     {
       "name": "航空学院",
       "url": "https://hangkong.nwpu.edu.cn/",
-      "email": "",
+      "email": "weibinbin@nwpu.edu.cn; hansq@nwpu.edu.cn; xysun@nwpu.edu.cn",
       "phone": "029-88493671"
     },
     {
       "name": "航天学院",
       "url": "https://hangtian.nwpu.edu.cn/",
-      "email": "",
+      "email": "pfhuang@nwpu.edu.cn; huangyue@nwpu.edu.cn; ningxin@nwpu.edu.cn",
       "phone": "029-88430053"
     },
     {
       "name": "材料学院",
       "url": "https://cailiao.nwpu.edu.cn/",
       "email": "yuan4@nwpu.edu.cn",
-      "phone": ""
+      "phone": "079558436704"
     },
     {
       "name": "力学与交通运载工程学院",
@@ -6432,7 +6432,7 @@
     {
       "name": "动力与能源学院",
       "url": "https://dongneng.nwpu.edu.cn/",
-      "email": "",
+      "email": "lisiwen@nwpu.edu.cn; jiaojing@nwpu.edu.cn; yanli@nwpu.edu.cn",
       "phone": "029-88431112"
     },
     {
@@ -6486,7 +6486,7 @@
     {
       "name": "生命科学与技术学院",
       "url": "https://life.nwpu.edu.cn",
-      "email": "",
+      "email": "qiuqiang@nwpu.edu.cn; lbduan@nwpu.edu.cn; niuweining@nwpu.edu.cn",
       "phone": "029-88430186"
     },
     {
@@ -6511,12 +6511,12 @@
       "name": "国家卓越工程师学院",
       "url": "https://eliteengineering.nwpu.edu.cn/",
       "email": "npu_neie@nwpu.edu.cn",
-      "phone": ""
+      "phone": "88492671; 88492651; 88493550"
     },
     {
       "name": "西北工业大学伦敦玛丽女王大学工程学院",
       "url": "https://qm.nwpu.edu.cn/",
-      "email": "",
+      "email": "wajyx88@nwpu.edu.cn; yy@nwpu.edu.cn; zhaocy0601@nwpu.edu.cn",
       "phone": "029-88431985"
     }
   ],
@@ -6536,8 +6536,8 @@
     {
       "name": "电气工程学院",
       "url": "http://dqxy.swjtu.edu.cn/",
-      "email": "",
-      "phone": ""
+      "email": "dqxydw@swjtu.cn",
+      "phone": "028-66366733; 028-66366713; 028-66367960"
     },
     {
       "name": "信息科学与技术学院",
@@ -6549,7 +6549,7 @@
       "name": "计算机与人工智能学院",
       "url": "https://scai.swjtu.edu.cn",
       "email": "",
-      "phone": ""
+      "phone": "028-66368201; 028-66368219; 028-66368226"
     },
     {
       "name": "交通运输与物流学院",
@@ -6573,12 +6573,12 @@
       "name": "环境科学与工程学院",
       "url": "https://ese.swjtu.edu.cn/",
       "email": "ese@swjtu.edu.cn",
-      "phone": ""
+      "phone": "13808088634"
     },
     {
       "name": "建筑学院",
       "url": "http://jzxy.swjtu.edu.cn/",
-      "email": "",
+      "email": "jzysjxy@swjtu.edu.cn",
       "phone": "(028)66366683"
     },
     {
@@ -6602,14 +6602,14 @@
     {
       "name": "力学与航空航天学院",
       "url": "http://lixue.swjtu.edu.cn",
-      "email": "",
-      "phone": ""
+      "email": "lx2518@126.com; jwbgs@swjtu.edu.cn",
+      "phone": "028-66366799; 028-66368215; 028-87600853"
     },
     {
       "name": "数学学院",
       "url": "http://maths.swjtu.edu.cn/",
       "email": "",
-      "phone": ""
+      "phone": "09866367135"
     },
     {
       "name": "国家卓越工程师学院",
@@ -6626,8 +6626,8 @@
     {
       "name": "国际老龄科学研究院",
       "url": "https://niia.swjtu.edu.cn",
-      "email": "",
-      "phone": ""
+      "email": "yfyang@swjtu.cn; service@hmo.gov.cn",
+      "phone": "（010）58122043; 13882237533; 13980976123"
     },
     {
       "name": "前沿科学研究院",
@@ -6653,13 +6653,13 @@
       "name": "心理学部",
       "url": "http://psy.swu.edu.cn/",
       "email": "psych@swu.edu.cn",
-      "phone": ""
+      "phone": "023-68252983"
     },
     {
       "name": "化学化工学院",
       "url": "http://chemistry.swu.edu.cn/",
-      "email": "",
-      "phone": ""
+      "email": "hxhgjw@126.com",
+      "phone": "023-68367661; 023-68254851"
     },
     {
       "name": "物理科学与技术学院",
@@ -6688,7 +6688,7 @@
     {
       "name": "工程技术学院",
       "url": "http://gcjsxy.swu.edu.cn/",
-      "email": "",
+      "email": "gongxy@swu.edu.cn",
       "phone": "023-68251265"
     },
     {
@@ -6706,7 +6706,7 @@
     {
       "name": "计算机与信息科学学院 软件学院",
       "url": "http://cis.swu.edu.cn",
-      "email": "",
+      "email": "jyyipeng@swu.edu.cn; luoxin@swu.edu.cn; ground@swu.edu.cn",
       "phone": "023-68252352"
     },
     {
@@ -6730,7 +6730,7 @@
     {
       "name": "动物科学技术学院",
       "url": "http://dwkj.swu.edu.cn",
-      "email": "",
+      "email": "dwkx6588@163.com",
       "phone": "023-46751588"
     },
     {
@@ -6817,7 +6817,7 @@
       "name": "国家卓越工程师学院",
       "url": "https://www.xjtu.edu.cn/xynr.jsp?urltype=tree.TreeTempUrl&wbtreeid=2227",
       "email": "yangqingyu@mail.xjtu.edu.cn",
-      "phone": ""
+      "phone": "029-82655011; 82655008; 82655003"
     }
   ],
   "西安电子科技大学": [
@@ -6836,20 +6836,20 @@
     {
       "name": "电子工程学院",
       "url": "https://see.xidian.edu.cn/",
-      "email": "",
+      "email": "yanggw5@126.com; ding@xidian.edu.cn; hcao888@sina.com",
       "phone": "029-81891663; 029-88201703"
     },
     {
       "name": "机电工程学院",
       "url": "http://eme.xidian.edu.cn/",
-      "email": "",
-      "phone": ""
+      "email": "yuzhao@xidian.edu.cn; wangfei@xidian.edu.cn; nsu@xidian.edu.cn",
+      "phone": "029-88203115; 029-81891656; 029-88204736"
     },
     {
       "name": "光电工程学院",
       "url": "https://soe.xidian.edu.cn/",
-      "email": "",
-      "phone": ""
+      "email": "guoshedu@163.com; xuhuailiang@xidian.edu.cn; xqhuang@mail.xidian.edu.cn",
+      "phone": "86-29-88202551; 86-29-88202554; 86-29-88202552"
     },
     {
       "name": "物理学院",
@@ -6872,31 +6872,31 @@
     {
       "name": "集成电路学部",
       "url": "https://sme.xidian.edu.cn/index.html",
-      "email": "",
+      "email": "gxiao@xidian.edu.cn; zmyh@263.com; xfzheng@mail.xidian.edu.cn",
       "phone": "029-81891633; 029-88201768"
     },
     {
       "name": "集成电路学院",
       "url": "https://jcdlyjy.xidian.edu.cn/",
-      "email": "",
-      "phone": ""
+      "email": "zhangmingzhu@xidian.edu.cn; lxliu@mail.xidian.edu.cn; yiliu@mail.xidian.edu.cn",
+      "phone": "029-88203577"
     },
     {
       "name": "生命科学技术学院",
       "url": "http://life.xidian.edu.cn/",
-      "email": "",
-      "phone": ""
+      "email": "life@xidian.edu.cn; lanzhao@xidian.edu.cn; wangyafeng@xidian.edu.cn",
+      "phone": "029-81891032; 029-81891070"
     },
     {
       "name": "空间科学与技术学院",
       "url": "http://sast.xidian.edu.cn/",
-      "email": "",
+      "email": "sast@xidian.edu.cn; sastyz@xidian.edu.cn; wzhu@xidian.edu.cn",
       "phone": "029-81891034"
     },
     {
       "name": "先进材料与纳米科技学院",
       "url": "http://amn.xidian.edu.cn/",
-      "email": "",
+      "email": "gfsong@mail.xidian.edu.cn; lyang-xd@xidian.edu.cn; fengchen@xidian.edu.cn",
       "phone": "029-81891149"
     },
     {
@@ -6914,25 +6914,25 @@
     {
       "name": "人工智能学院",
       "url": "http://sai.xidian.edu.cn/",
-      "email": "",
-      "phone": ""
+      "email": "xddzb@xidian.edu.cn; sheke@nopss.gov.cn; yzhang@xidian.edu.cn",
+      "phone": "029-81892414; 029-81892459; 029-81892413"
     },
     {
       "name": "信息力学与感知工程学院",
       "url": "https://imse.xidian.edu.cn/",
-      "email": "",
+      "email": "xddzb@xidian.edu.cn",
       "phone": ""
     },
     {
       "name": "信息交叉学部",
       "url": "https://inforx.xidian.edu.cn/",
-      "email": "",
-      "phone": ""
+      "email": "tzhu@xidian.edu.cn; inforx@xidian.edu.cn; fhe@xidian.edu.cn",
+      "phone": "029-81892653; 029-88202705; 81892653"
     },
     {
       "name": "数学与交叉科学研究院",
       "url": "https://imis.xidian.edu.cn/",
-      "email": "",
+      "email": "zlwang@xidian.edu.cn; aair@xidian.edu.cn",
       "phone": "029-81892653; 029-88201000"
     },
     {
@@ -6944,8 +6944,8 @@
     {
       "name": "国家卓越工程师学院",
       "url": "https://ncee.xidian.edu.cn/",
-      "email": "",
-      "phone": ""
+      "email": "xyzhao10@mail.xidian.edu.cn; xjma@xidian.edu.cn; man@xiidan.edu.cn",
+      "phone": "0571-22828365"
     }
   ],
   "贵州大学": [
@@ -6982,7 +6982,7 @@
     {
       "name": "计算机科学与技术学院",
       "url": "http://cs.gzu.edu.cn/",
-      "email": "",
+      "email": "long-huiyun@qq.com; gwshen@gzu.edu.cn; fhe@gzu.edu.cn",
       "phone": "011102002224"
     },
     {
@@ -7050,14 +7050,14 @@
     {
       "name": "理学部",
       "url": "http://science.cqu.edu.cn/",
-      "email": "",
-      "phone": ""
+      "email": "lixuebu@cqu.edu.cn",
+      "phone": "+86（23）-65678577"
     },
     {
       "name": "工程学部",
       "url": "http://www.fe.cqu.edu.cn/",
-      "email": "",
-      "phone": ""
+      "email": "gcxb@cqu.edu.cn",
+      "phone": "023-65106655"
     },
     {
       "name": "建筑学部",
@@ -7069,7 +7069,7 @@
       "name": "信息学部",
       "url": "http://fis.cqu.edu.cn/",
       "email": "",
-      "phone": ""
+      "phone": "023-65678766"
     }
   ],
   "长安大学": [
@@ -7094,7 +7094,7 @@
     {
       "name": "信息工程学院",
       "url": "https://it.chd.edu.cn/",
-      "email": "",
+      "email": "xxyb@chd.edu.cn; chenjp@chd.edu.cn; xuzhigang@chd.edu.cn",
       "phone": "01811391013; 01811326310; 01811217064"
     },
     {
@@ -7112,7 +7112,7 @@
     {
       "name": "土木工程与智能建造学院",
       "url": "https://jzgc.chd.edu.cn/",
-      "email": "",
+      "email": "tmxybgs@chd.edu.cn",
       "phone": ""
     },
     {
@@ -7154,7 +7154,7 @@
     {
       "name": "理学院",
       "url": "https://lxy.chd.edu.cn/",
-      "email": "",
+      "email": "525169547@qq.com; xlsung@chd.edu.cn; chunlongxu@chd.edu.cn",
       "phone": "029-62805006"
     },
     {
@@ -7172,7 +7172,7 @@
     {
       "name": "数据科学与人工智能研究院",
       "url": "https://dsai.chd.edu.cn/",
-      "email": "",
+      "email": "huacui@chd.edu.cn; gtnwpu@126.com; grandy@chd.edu.cn",
       "phone": "029-82334939"
     }
   ],
@@ -7210,7 +7210,7 @@
     {
       "name": "生命科学学院",
       "url": "http://lifesci.snnu.edu.cn/",
-      "email": "",
+      "email": "skybgs@snnu.edu.cn",
       "phone": "029-85310266"
     },
     {
@@ -7273,7 +7273,7 @@
       "name": "地质工程学院",
       "url": "http://dzgc.qhu.edu.cn",
       "email": "",
-      "phone": ""
+      "phone": "010502000029"
     },
     {
       "name": "计算机技术与应用学院",
@@ -7298,31 +7298,31 @@
     {
       "name": "动物科学技术学院",
       "url": "http://cast1.cau.edu.cn/",
-      "email": "",
+      "email": "wangjj@cau.edu.cn; gxx5818@cau.edu.cn; liujf@cau.edu.cn",
       "phone": "010-62732227"
     },
     {
       "name": "食品科学与营养工程学院",
       "url": "http://spxy.cau.edu.cn/",
-      "email": "",
+      "email": "fsnetuanwei@163.com",
       "phone": ""
     },
     {
       "name": "信息与电气工程学院",
       "url": "http://ciee.cau.edu.cn/",
-      "email": "",
-      "phone": ""
+      "email": "eic@cau.edu.cn; chenyingyi@cau.edu.cn; cauzm@cau.edu.cn",
+      "phone": "010-62736746; 62736755; 62737188"
     },
     {
       "name": "水利与智能工程学院",
       "url": "http://water.cau.edu.cn/",
-      "email": "",
+      "email": "guoliqun@cau.edu.cn; yunkai@cau.edu.cn; gotowchy@cau.edu.cn",
       "phone": "010-62736533"
     },
     {
       "name": "理学院",
       "url": "http://sci.cau.edu.cn/",
-      "email": "",
+      "email": "lxyxqb@cau.edu.cn; pestici@cau.edu.cn; rxj@cau.edu.cn",
       "phone": "060818191213; 070718074305; 041916152065"
     },
     {
@@ -7334,19 +7334,19 @@
     {
       "name": "草业科学与技术学院",
       "url": "http://cgst.cau.edu.cn/",
-      "email": "",
+      "email": "jingfa@cau.edu.cn; zhangyj@cau.edu.cn; duling@cau.edu.cn",
       "phone": "010-62733381; 010-62732272"
     },
     {
       "name": "未来技术学院",
       "url": "https://cft.cau.edu.cn/",
-      "email": "",
+      "email": "cft@cau.edu.cn",
       "phone": "010-62732363"
     },
     {
       "name": "科学技术发展研究院",
       "url": "http://kyy.cau.edu.cn/",
-      "email": "",
+      "email": "sheke@nopss.gov.cn; yanwenwen2008@cau.edu.cn; lhx@cau.edu.cn",
       "phone": "62734140"
     }
   ],
@@ -7354,7 +7354,7 @@
     {
       "name": "科学技术研究院",
       "url": "https://scit.nju.edu.cn/main.htm",
-      "email": "",
+      "email": "liuhao@nju.edu.cn; wangfeihao@nju.edu.cn; yjq@nju.edu.cn",
       "phone": "025-89683081"
     },
     {
@@ -7366,8 +7366,8 @@
     {
       "name": "物理学院",
       "url": "http://physics.nju.edu.cn/",
-      "email": "",
-      "phone": ""
+      "email": "zhangwj@nju.edu.cn",
+      "phone": "025-83592756"
     },
     {
       "name": "天文与空间科学学院",
@@ -7378,7 +7378,7 @@
     {
       "name": "化学学院",
       "url": "http://chem.nju.edu.cn/",
-      "email": "",
+      "email": "cjzhu@nju.edu.cn; shuhua@nju.edu.cn; wuke@nju.edu.cn",
       "phone": "86-25-89682304; 025-89681639"
     },
     {
@@ -7415,19 +7415,19 @@
       "name": "环境学院",
       "url": "http://hjxy.nju.edu.cn/",
       "email": "hydw@nju.edu.cn",
-      "phone": ""
+      "phone": "17738823630; 17738826290; 17639650240"
     },
     {
       "name": "地球科学与工程学院",
       "url": "http://es.nju.edu.cn/",
-      "email": "",
+      "email": "tangxq@nju.edu.cn; yaojing@nju.edu.cn; yyzhou@nju.edu.cn",
       "phone": "025-89680700"
     },
     {
       "name": "地理与海洋科学学院",
       "url": "http://sgos.nju.edu.cn/",
       "email": "",
-      "phone": ""
+      "phone": "89683186"
     },
     {
       "name": "大气科学学院",
@@ -7438,8 +7438,8 @@
     {
       "name": "生命科学学院",
       "url": "http://life.nju.edu.cn/",
-      "email": "",
-      "phone": ""
+      "email": "jiyong@nju.edu.cn; zhoufang@nju.edu.cn; cyzhang@nju.edu.cn",
+      "phone": "2026-05-11"
     },
     {
       "name": "建筑与城市规划学院",
@@ -7450,7 +7450,7 @@
     {
       "name": "智能科学与技术学院",
       "url": "https://is.nju.edu.cn/main.htm",
-      "email": "",
+      "email": "gaoy@nju.edu.cn; yaoyao@nju.edu.cn; beibei.wang@nju.edu.cn",
       "phone": "0149189000; 0512-68768090; 0512-68768091"
     },
     {
@@ -7468,7 +7468,7 @@
     {
       "name": "能源与资源学院",
       "url": "https://sser.nju.edu.cn/",
-      "email": "",
+      "email": "zhouluying@nju.edu.cn; jiazhu@nju.edu.cn; zhaoliang@nju.edu.cn",
       "phone": "0512-68768002"
     },
     {
@@ -7500,8 +7500,8 @@
     {
       "name": "建筑与城市规划学院",
       "url": "http://caup.tongji.edu.cn/",
-      "email": "",
-      "phone": ""
+      "email": "wus@tongji.edu.cn; zhendong@tongji.edu.cn; philipyuan007@tongji.edu.cn",
+      "phone": "+86216598-1429"
     },
     {
       "name": "土木工程学院",
@@ -7518,8 +7518,8 @@
     {
       "name": "环境科学与工程学院",
       "url": "https://sese.tongji.edu.cn/",
-      "email": "",
-      "phone": ""
+      "email": "tjwenwu@tongji.edu.cn; zwwang@tongji.edu.cn; 11099@tongji.edu.cn",
+      "phone": "021-65982592; 021-65982689; 021-65982687"
     },
     {
       "name": "生命科学与技术学院",
@@ -7542,7 +7542,7 @@
     {
       "name": "汽车与能源学院",
       "url": "https://auto.tongji.edu.cn/",
-      "email": "",
+      "email": "net@tongji.edu.cn",
       "phone": "021-69583764; 021-69589204; 021-69589841"
     },
     {
@@ -7573,12 +7573,12 @@
       "name": "化学科学与工程学院",
       "url": "https://chemweb.tongji.edu.cn/",
       "email": "",
-      "phone": ""
+      "phone": "021-65988860; 021-65981547; 021-65988570"
     },
     {
       "name": "数学科学学院",
       "url": "http://math.tongji.edu.cn/",
-      "email": "",
+      "email": "suns@tongji.edu.cn; zhonghua_li@tongji.edu.cn; binyu1980@163.com",
       "phone": "86-21-65981384"
     },
     {
@@ -7604,7 +7604,7 @@
     {
       "name": "资源环境学院",
       "url": "http://zhxy.nwafu.edu.cn/",
-      "email": "",
+      "email": "txhong@nwsuaf.edu.cn; jiahz@nwafu.edu.cn; chengyuan@nwafu.edu.cn",
       "phone": "029-87080055"
     },
     {
@@ -7622,19 +7622,19 @@
     {
       "name": "食品科学与工程学院",
       "url": "http://food.nwafu.edu.cn/",
-      "email": "",
+      "email": "sgl@nwafu.edu.cn; xinlu@nwsuaf.edu.cn; wyy10421@163.com",
       "phone": "029-87092206"
     },
     {
       "name": "生命科学学院",
       "url": "https://life.nwafu.edu.cn/",
-      "email": "",
-      "phone": ""
+      "email": "israel.ausin@nwafu.edu.cn; lijunan@nwsuaf.edu.cn; caos135@nwafu.edu.cn",
+      "phone": "029-87092262"
     },
     {
       "name": "理学院",
       "url": "http://lxy.nwafu.edu.cn/",
-      "email": "",
+      "email": "niehai@nwafu.edu.cn; sxxawyh08@nwafu.edu.cn; xiemary@nwafu.edu.cn",
       "phone": "029-87092226"
     },
     {
@@ -7649,19 +7649,19 @@
       "name": "数学科学学院",
       "url": "http://math.nankai.edu.cn/",
       "email": "",
-      "phone": ""
+      "phone": "2026-03-26; 23508182; 23508372"
     },
     {
       "name": "物理科学学院",
       "url": "http://physics.nankai.edu.cn/",
-      "email": "",
+      "email": "gaomin@nankai.edu.cn; zhengyl@nankai.edu.cn; wangna@nankai.edu.cn",
       "phone": "037654054221"
     },
     {
       "name": "化学学院",
       "url": "http://chem.nankai.edu.cn",
       "email": "hxxy@nankai.edu.cn",
-      "phone": ""
+      "phone": "022-23501348; 23508841; 022-23505121"
     },
     {
       "name": "生命科学学院",
@@ -7678,8 +7678,8 @@
     {
       "name": "电子信息与光学工程学院",
       "url": "http://ceo.nankai.edu.cn/",
-      "email": "",
-      "phone": ""
+      "email": "hubb@nankai.edu.cn",
+      "phone": "22928973"
     },
     {
       "name": "材料科学与工程学院",
@@ -7690,19 +7690,19 @@
     {
       "name": "计算机学院",
       "url": "http://cc.nankai.edu.cn/",
-      "email": "",
-      "phone": ""
+      "email": "nkgaoqi@nankai.edu.cn; liuzheli@nankai.edu.cn; liuxguang@nankai.edu.cn",
+      "phone": "23502758; 85358026; 23504780"
     },
     {
       "name": "密码与网络空间安全学院",
       "url": "http://cyber.nankai.edu.cn/",
-      "email": "",
-      "phone": ""
+      "email": "senchen@nankai.edu.cn; dingdan@nankai.edu.cn; gongxiaoli@nankai.edu.cn",
+      "phone": "13501265572; 13612109237; 23502758"
     },
     {
       "name": "人工智能学院",
       "url": "http://ai.nankai.edu.cn",
-      "email": "",
+      "email": "jliu@nankai.edu.cn; chenjz@nankai.edu.cn; wychen@nankai.edu.cn",
       "phone": "022-23500526"
     },
     {
@@ -7842,7 +7842,7 @@
     {
       "name": "健康科学与工程学院",
       "url": "http://jiankang.usst.edu.cn/",
-      "email": "",
+      "email": "weihang@usst.edu.cn; jkhr@usst.edu.cn; jkdw@usst.edu.cn",
       "phone": "021-55270818"
     },
     {
@@ -7868,7 +7868,7 @@
     {
       "name": "生命科学与技术学院",
       "url": "http://life.kust.edu.cn/",
-      "email": "",
+      "email": "zhangcm@pku.edu.cn; yangye@kust.edu.cn; chenyc@lpbr.cn",
       "phone": "0871-65920570"
     },
     {
@@ -7886,7 +7886,7 @@
     {
       "name": "机电工程学院",
       "url": "http://jdxy.kust.edu.cn/",
-      "email": "",
+      "email": "jubao@people.cn; kf@people.cn; rmwjubao@people.cn",
       "phone": "0871-65933119"
     },
     {
@@ -7916,7 +7916,7 @@
     {
       "name": "民航与航空学院",
       "url": "http://mhhk.kmust.edu.cn/",
-      "email": "",
+      "email": "34079781@qq.com",
       "phone": "0871-65919580; 0871-65950023; 0871-65919842"
     },
     {
@@ -7928,7 +7928,7 @@
     {
       "name": "食品科学与工程学院",
       "url": "http://spxy.kust.edu.cn/",
-      "email": "",
+      "email": "775432024@qq.com; 1347477749@qq.com; 541465439@qq.com",
       "phone": "0871-65916836"
     },
     {
@@ -7949,7 +7949,7 @@
     {
       "name": "建筑学院",
       "url": "https://www.cafa.edu.cn/sp/2022clinks/?cs=1207",
-      "email": "",
+      "email": "xfjb@cafa.edu.cn",
       "phone": "+86-10-64771114"
     }
   ],
@@ -7994,13 +7994,13 @@
       "name": "国际文化学院",
       "url": "http://cie.cnu.edu.cn/",
       "email": "cie@cnu.edu.cn; info@cnu.edu.cn",
-      "phone": ""
+      "phone": "+86-10-68902651(; +86-10-68902656（; +86-10-68901908("
     },
     {
       "name": "交叉科学研究院",
       "url": "http://ams.cnu.edu.cn",
       "email": "info@cnu.edu.cn",
-      "phone": ""
+      "phone": "0301461483"
     }
   ],
   "成都中医药大学": [
@@ -8022,7 +8022,7 @@
       "name": "地球科学与技术学院",
       "url": "http://www.swpu.edu.cn/dky",
       "email": "",
-      "phone": ""
+      "phone": "028-83032308; 0817-2641016"
     },
     {
       "name": "机电工程学院",
@@ -8043,7 +8043,7 @@
       "phone": "028-83037406"
     },
     {
-      "name": "/光伏新能源现代产业学院",
+      "name": "光伏新能源现代产业学院",
       "url": "https://www.swpu.edu.cn/ipv/",
       "email": "",
       "phone": "028-83037406"
@@ -8063,7 +8063,7 @@
     {
       "name": "土木工程与测绘学院",
       "url": "http://www.swpu.edu.cn/tcy/",
-      "email": "",
+      "email": "1942849293@qq.com; 2238304262@qq.com",
       "phone": "028-83037605; 09142641289; 09122641290"
     },
     {
@@ -8095,70 +8095,70 @@
     {
       "name": "材料科学与工程学部",
       "url": "https://fmse.ahu.edu.cn/",
-      "email": "",
-      "phone": ""
+      "email": "jubao@people.cn; kf@people.cn; rmwjubao@people.cn",
+      "phone": "06707244479; 0551-63866020; 010-65363263"
     },
     {
       "name": "数学科学学院",
       "url": "http://math.ahu.edu.cn/",
-      "email": "",
-      "phone": ""
+      "email": "math@ahu.edu.cn",
+      "phone": "091140797540; 0794995909; 0551-63861484"
     },
     {
       "name": "光电科学与工程学院",
       "url": "http://ose.ahu.edu.cn/",
-      "email": "",
-      "phone": ""
+      "email": "gdkxygc@ahu.edu.cn; gdkxygcxy@ahu.edu.cn",
+      "phone": "0551-63865104; 0551-63865105; 0551-63862013"
     },
     {
       "name": "化学化工学院",
       "url": "http://chem.ahu.edu.cn/",
-      "email": "",
-      "phone": ""
+      "email": "ahuchemparty@126.com; ahuhgxy@126.com; ahuchemoffice@126.com",
+      "phone": "0551-63861261; 0551-63861332; +86-10-82449177"
     },
     {
       "name": "材料科学与工程学院",
       "url": "http://mse.ahu.edu.cn",
-      "email": "",
-      "phone": ""
+      "email": "P22416@ahu.edu.cn; clxy@ahu.edu.cn; 09049@ahu.edu.cn",
+      "phone": "0551-63861172"
     },
     {
       "name": "人工智能学院",
       "url": "http://ai.ahu.edu.cn",
-      "email": "",
-      "phone": ""
+      "email": "dszx@ahu.edu.cn",
+      "phone": "0551-63861073; 0551-63861401; 0551-63861415"
     },
     {
       "name": "集成电路学院",
       "url": "http://ic.ahu.edu.cn/",
-      "email": "",
-      "phone": ""
+      "email": "ic@ahu.edu.cn; ahuicbk@ahu.edu.cn; icsj@ahu.edu.cn",
+      "phone": "0551-63861481; 0551-63861024; 63861685"
     },
     {
       "name": "大数据与统计学院",
       "url": "http://ds.ahu.edu.cn/",
-      "email": "",
+      "email": "ahudsjdw@163.com",
       "phone": ""
     },
     {
       "name": "资源与环境工程学院",
       "url": "http://zhxy.ahu.edu.cn/",
       "email": "",
-      "phone": ""
+      "phone": "63861723; 0551-63861441; 0551-63861441--"
     },
     {
       "name": "中法工程师学院",
       "url": "http://eisf.ahu.edu.cn/",
-      "email": "",
-      "phone": ""
+      "email": "p23493@ahu.edu.cn; kf@people.cn; rmwjubao@people.cn",
+      "phone": "0551-63861427; 0551-63861457; 010-65363636"
     }
   ],
   "安徽农业大学": [
     {
       "name": "食品与营养学院",
       "url": "https://spyyyxy.ahau.edu.cn",
-      "email": "",
-      "phone": ""
+      "email": "zhangzhen@ahau.edu.cn",
+      "phone": "0551-65780292; 0551-65786316; 0551-65780674"
     },
     {
       "name": "生物制造学院、生命科学学院",
@@ -8181,8 +8181,8 @@
     {
       "name": "材料与化学学院",
       "url": "https://clyhxxy.ahau.edu.cn",
-      "email": "",
-      "phone": ""
+      "email": "qianhui@ahau.edu.cn; dingchaoyang@ahau.edu.cn; xuyunhui@ahau.edu.cn",
+      "phone": "0551-65787312; 0551-65786097; 0551-65786277"
     },
     {
       "name": "人工智能学院",
@@ -8237,8 +8237,8 @@
     {
       "name": "智能材料与未来能源学院",
       "url": "https://future.ahnu.edu.cn/",
-      "email": "",
-      "phone": ""
+      "email": "jwjcc@ahnu.edu.cn; XUNCHB@AHNU.EDU.CN",
+      "phone": "0553-5910027(; 0553-5910017; 0553-5910407"
     },
     {
       "name": "智能信息与先进制造学院",
@@ -8251,37 +8251,37 @@
     {
       "name": "资源与环境学院",
       "url": "https://zihuan.sdau.edu.cn",
-      "email": "",
-      "phone": ""
+      "email": "zhugeyp@sdau.edu.cn; yangyc@sdau.edu.cn; chengliang_li11@163.com",
+      "phone": "17801234709; 15054591900; 02815802354"
     },
     {
       "name": "园艺科学与工程学院",
       "url": "https://yyxy.sdau.edu.cn",
-      "email": "",
-      "phone": ""
+      "email": "tianbz@sdau.edu.cn; duanqh@sdau.edu.cn; wqc@sdau.edu.cn",
+      "phone": "09614023315; 09612103117"
     },
     {
       "name": "机械与电子工程学院",
       "url": "https://jdxy.sdau.edu.cn",
-      "email": "",
+      "email": "fcj2007@sdau.edu.cn; jinxingw@163.com; dht@sdau.edu.cn",
       "phone": ""
     },
     {
       "name": "食品科学与工程学院",
       "url": "https://food.sdau.edu.cn",
       "email": "webmaster@sdau.edu.cn",
-      "phone": ""
+      "phone": "0538-8242975; 0538-8246028; 0538-8242263"
     },
     {
       "name": "生命科学学院",
       "url": "https://life.sdau.edu.cn/",
       "email": "webmaster@sdau.edu.cn",
-      "phone": ""
+      "phone": "03839246895; 03873772917"
     },
     {
       "name": "水利土木工程学院",
       "url": "https://shuitu.sdau.edu.cn/",
-      "email": "",
+      "email": "quanqili@sdau.edu.cn; yinzihui@sdau.edu.cn; gp@sdau.edu.cn",
       "phone": ""
     },
     {
@@ -8337,7 +8337,7 @@
     {
       "name": "电子信息工程学院",
       "url": "https://dxxy.sdust.edu.cn/",
-      "email": "",
+      "email": "skddzxytw@163.com",
       "phone": "0532-86057768"
     },
     {
@@ -8406,13 +8406,13 @@
       "name": "生命科学学院",
       "url": "https://smkx.qdu.edu.cn",
       "email": "",
-      "phone": ""
+      "phone": "0532-85955399; 0532-85953227; 0532-85956199"
     },
     {
       "name": "机电工程学院",
       "url": "https://jdxy.qdu.edu.cn",
       "email": "",
-      "phone": ""
+      "phone": "83780700; 85953682; 85953579"
     },
     {
       "name": "材料科学与工程学院",
@@ -8430,7 +8430,7 @@
       "name": "电气工程学院",
       "url": "https://ee.qdu.edu.cn",
       "email": "",
-      "phone": ""
+      "phone": "85951980; 85951981; 85951990"
     },
     {
       "name": "电子信息学院",
@@ -8509,13 +8509,13 @@
     {
       "name": "数学学院",
       "url": "http://math.nuc.edu.cn/",
-      "email": "",
+      "email": "baiyp666@163.com; ybgao@nuc.edu.cn; hhp92@163.com",
       "phone": "14010002001"
     },
     {
       "name": "软件学院",
       "url": "http://ss.nuc.edu.cn/",
-      "email": "",
+      "email": "weiyuejuan@nuc.edu.cn; fudonglai@nuc.edu.cn",
       "phone": "0351-3924579"
     },
     {
@@ -8638,7 +8638,7 @@
       "name": "机械工程学院",
       "url": "https://sme.ntu.edu.cn/",
       "email": "",
-      "phone": ""
+      "phone": "005387634349"
     },
     {
       "name": "纺织服装学院",
@@ -8687,7 +8687,7 @@
     {
       "name": "能源与动力学院",
       "url": "http://sepe.just.edu.cn",
-      "email": "",
+      "email": "ndxy@just.edu.cn; wanc@just.edu.cn; 497940497@qq.com",
       "phone": "0511-84411906"
     },
     {
@@ -8741,7 +8741,7 @@
     {
       "name": "海洋装备研究院",
       "url": "http://justmeti.just.edu.cn/",
-      "email": "",
+      "email": "Meti_just2023@163.com; hzy_gzy@yeah.net",
       "phone": "0511-84401505"
     }
   ],
@@ -8779,7 +8779,7 @@
     {
       "name": "化学工程学院",
       "url": "https://hgxy.jxnu.edu.cn/",
-      "email": "",
+      "email": "xlzhang@jxnu.edu.cn; slchenjxnu@jxnu.edu.cn; yannan104@163.com",
       "phone": "0791-88122539"
     },
     {
@@ -8792,7 +8792,7 @@
       "name": "人工智能学院",
       "url": "https://sai.jxnu.edu.cn/",
       "email": "rgznxy@jxnu.edu.cn",
-      "phone": ""
+      "phone": "0791-88120857; 0791-88120429; 0793-7932581"
     },
     {
       "name": "科学技术学院",
@@ -8817,7 +8817,7 @@
     {
       "name": "电气工程学院",
       "url": "http://iee.ysu.edu.cn/",
-      "email": "",
+      "email": "dyjwk@ysu.edu.cn; dykyk@ysu.edu.cn; dqxy@ysu.edu.cn",
       "phone": "0335-8072979"
     },
     {
@@ -8880,7 +8880,7 @@
       "name": "化学与材料科学学院",
       "url": "http://chem.hbu.cn/",
       "email": "",
-      "phone": ""
+      "phone": "0312-5079361"
     },
     {
       "name": "生命科学学院",
@@ -8891,13 +8891,13 @@
     {
       "name": "电子信息工程学院",
       "url": "http://ceie.hbu.cn/",
-      "email": "",
+      "email": "zhangzhaoyan@hbu.edu.cn; xiaosci@sina.com; xiongde.youxiang@163.com",
       "phone": "13060310001"
     },
     {
       "name": "建筑工程学院",
       "url": "http://cea.hbu.edu.cn/",
-      "email": "",
+      "email": "zsl9668@163.com; ysq0999@163.com; shedan@hbu.edu.cn",
       "phone": ""
     },
     {
@@ -8936,7 +8936,7 @@
       "name": "食品科学技术学院",
       "url": "http://spxy.henau.edu.cn/",
       "email": "",
-      "phone": ""
+      "phone": "0371-63558150; 0371-63558165"
     },
     {
       "name": "资源与环境学院",
@@ -8955,7 +8955,7 @@
     {
       "name": "数学与统计学院",
       "url": "https://maths.henu.edu.cn/",
-      "email": "",
+      "email": "zhk@henu.edu.cn; hdxb@henu.edu.cn; zwcao@henu.edu.cn",
       "phone": "0371-23881696"
     },
     {
@@ -9003,7 +9003,7 @@
     {
       "name": "计算机与信息工程学院",
       "url": "https://cs.henu.edu.cn/",
-      "email": "",
+      "email": "zzm@henu.edu.cn; zhangdashuai@vip.henu.edu.cn; duwy@henu.edu.cn",
       "phone": "0371-23883088"
     },
     {
@@ -9059,7 +9059,7 @@
     {
       "name": "信息科学与技术学院",
       "url": "http://hise.hznu.edu.cn/",
-      "email": "",
+      "email": "xinxikexue@hznu.edu.cn; sie@hznu.edu.cn; zyhnzz@hznu.edu.cn",
       "phone": "011002011919; 004472000001; 004472000006"
     }
   ],
@@ -9106,7 +9106,7 @@
       "name": "生命与环境科学学院",
       "url": "http://shxy.wzu.edu.cn/",
       "email": "yanxiufeng@wzu.edu.cn",
-      "phone": ""
+      "phone": "15167666643"
     },
     {
       "name": "机电工程学院",
@@ -9149,38 +9149,38 @@
     {
       "name": "理学院",
       "url": "http://sci.zstu.edu.cn/",
-      "email": "",
-      "phone": ""
+      "email": "lxb@zstu.edu.cn",
+      "phone": "0571-86845302"
     },
     {
       "name": "材料科学与工程学院",
       "url": "http://mse.zstu.edu.cn/",
-      "email": "",
+      "email": "mat@zstu.edu.cn; zlclmedia@163.com; clxyjw@zstu.edu.cn",
       "phone": ""
     },
     {
       "name": "机械工程学院",
       "url": "http://mechanical.zstu.edu.cn",
-      "email": "",
+      "email": "webmaster@zstu.edu.cn",
       "phone": ""
     },
     {
       "name": "建筑工程学院",
       "url": "http://jiangong.zstu.edu.cn/",
-      "email": "",
-      "phone": ""
+      "email": "yingyue3535@163.com",
+      "phone": "0571-86845411; 0571-86843672"
     },
     {
       "name": "化学与化工学院",
       "url": "https://scce.zstu.edu.cn/",
-      "email": "",
+      "email": "cce@zstu.edu.cn",
       "phone": ""
     },
     {
       "name": "国际时装技术学院",
       "url": "http://gjy.zstu.edu.cn/",
-      "email": "",
-      "phone": ""
+      "email": "gjxy@zstu.edu.cn; oliverfu@zstu.edu.cn; koala@zstu.edu.cn",
+      "phone": "011802000517; 86843693; 0571-86705388"
     },
     {
       "name": "工业人工智能研究院",
@@ -9223,7 +9223,7 @@
     {
       "name": "资源环境学院",
       "url": "http://zhxy.hubu.edu.cn/",
-      "email": "",
+      "email": "pengyu@hubu.edu.cn; lizhq@hubu.edu.cn; sparassidae@aliyun.com",
       "phone": "027-88661699"
     },
     {
@@ -9241,8 +9241,8 @@
     {
       "name": "集成电路学院",
       "url": "http://sme.hubu.edu.cn/",
-      "email": "",
-      "phone": ""
+      "email": "20210049@hubu.edu; 20240053@hubu.edu.cn; 20250071@hubu.edu.cn",
+      "phone": "027-88660442; 027-88733900"
     },
     {
       "name": "人工智能学院",
@@ -9291,7 +9291,7 @@
     {
       "name": "城市与环境学院",
       "url": "http://env.nwu.edu.cn/",
-      "email": "",
+      "email": "chxy@nwu.edu.cn",
       "phone": "029-88308427"
     },
     {
@@ -9347,56 +9347,56 @@
     {
       "name": "机电工程学院",
       "url": "https://www.xauat.edu.cn/zzjg2/jxjg/jdgcxy.htm",
-      "email": "",
-      "phone": ""
+      "email": "news@xauat.edu.cn",
+      "phone": "82202535"
     },
     {
       "name": "冶金工程学院",
       "url": "https://www.xauat.edu.cn/zzjg2/jxjg/yjgcxy.htm",
-      "email": "",
+      "email": "news@xauat.edu.cn",
       "phone": ""
     },
     {
       "name": "人工智能与机器人学院",
       "url": "https://www.xauat.edu.cn/zzjg2/jxjg/rgznyjqrxy1.htm",
-      "email": "",
+      "email": "news@xauat.edu.cn",
       "phone": ""
     },
     {
       "name": "计算机与信息工程学院",
       "url": "https://www.xauat.edu.cn/zzjg2/jxjg/jsjyxxgcxy.htm",
-      "email": "",
-      "phone": ""
+      "email": "news@xauat.edu.cn",
+      "phone": "029-82203787"
     },
     {
       "name": "理学院",
       "url": "https://www.xauat.edu.cn/zzjg2/jxjg/lxy.htm",
-      "email": "",
+      "email": "news@xauat.edu.cn",
       "phone": ""
     },
     {
       "name": "资源工程学院",
       "url": "https://www.xauat.edu.cn/zzjg2/jxjg/zygcxy.htm",
-      "email": "",
-      "phone": ""
+      "email": "news@xauat.edu.cn",
+      "phone": "029-82203408"
     },
     {
       "name": "化学与化工学院",
       "url": "https://www.xauat.edu.cn/zzjg2/jxjg/hxyhgxy.htm",
-      "email": "",
-      "phone": ""
+      "email": "news@xauat.edu.cn",
+      "phone": "029-82203377"
     },
     {
       "name": "城市发展与现代交通学院",
       "url": "https://www.xauat.edu.cn/zzjg2/jxjg/csfzyxdjtxy.htm",
-      "email": "",
-      "phone": ""
+      "email": "news@xauat.edu.cn",
+      "phone": "（029）82202540"
     },
     {
       "name": "未来技术学院",
       "url": "https://www.xauat.edu.cn/zzjg2/jxjg/wljsxy.htm",
-      "email": "",
-      "phone": ""
+      "email": "wljsxy@xauat.edu.cn; news@xauat.edu.cn",
+      "phone": "029-82202097"
     }
   ],
   "武汉科技大学": [
@@ -9422,7 +9422,7 @@
       "name": "计算机科学与技术学院",
       "url": "https://jsjkx.wust.edu.cn/",
       "email": "",
-      "phone": ""
+      "phone": "（027）688933662; （027）688932933; （027）688932404"
     },
     {
       "name": "机械工程学院",
@@ -9475,7 +9475,7 @@
   ],
   "华侨大学": [
     {
-      "name": "/ 国家安全研究院",
+      "name": "国家安全研究院",
       "url": "https://inss.hqu.edu.cn/",
       "email": "cir@hqu.edu.cn",
       "phone": "0592-6162101"
@@ -9507,7 +9507,7 @@
     {
       "name": "计算机科学与技术学院",
       "url": "http://cst.hqu.edu.cn/",
-      "email": "",
+      "email": "cstyzb@hqu.edu.cn",
       "phone": "0592-6162556"
     },
     {
@@ -9531,7 +9531,7 @@
     {
       "name": "制造工程研究院",
       "url": "http://ime.hqu.edu.cn/",
-      "email": "",
+      "email": "xpxu@hqu.edu.cn; huangh@hqu.edu.cn; smarthgq@hqu.edu.cn",
       "phone": "86-592-6162359"
     },
     {
@@ -9551,20 +9551,20 @@
     {
       "name": "通信与信息工程学院",
       "url": "https://scie.cqupt.edu.cn/",
-      "email": "",
+      "email": "wucw@cqupt.edu.cn; ningzl@cqupt.edu.cn; jiangying@cqupt.edu.cn",
       "phone": "023-62461410"
     },
     {
       "name": "自动化学院/工业互联网学院",
       "url": "https://ac.cqupt.edu.cn/",
-      "email": "",
+      "email": "liukui@cqupt.edu.cn; liyongfu@cqupt.edu.cn; dengap@cqupt.edu.cn",
       "phone": "023-62471304"
     },
     {
       "name": "电子科学与工程学院",
       "url": "https://ee.cqupt.edu.cn/",
       "email": "",
-      "phone": ""
+      "phone": "0769230769"
     },
     {
       "name": "生命健康信息科学与工程学院",
@@ -9575,7 +9575,7 @@
     {
       "name": "数学与统计学院",
       "url": "https://math.cqupt.edu.cn/",
-      "email": "",
+      "email": "luoyh@cqupt.edu.cn; chenliux@cqupt.edu.cn",
       "phone": "023-62471796"
     }
   ],
@@ -9619,7 +9619,7 @@
     {
       "name": "电子信息与人工智能学院",
       "url": "http://dianzhi.www.sust.edu.cn/",
-      "email": "",
+      "email": "lvwenhua@sust.edu.cn; malingkun@sust.edu.cn; yanweiqing@sust.edu.cn",
       "phone": "(029)86168633"
     },
     {
@@ -9631,13 +9631,13 @@
     {
       "name": "数学与数据科学学院",
       "url": "http://sx.sust.edu.cn/",
-      "email": "",
+      "email": "wangzhidong@sust.edu.cn; caohui@sust.edu.cn; songpei@sust.edu.cn",
       "phone": "（029）86168352"
     },
     {
       "name": "物理与信息科学学院",
       "url": "http://wl.sust.edu.cn/",
-      "email": "",
+      "email": "wlxyjw@sust.edu.cn",
       "phone": "029-86168320"
     }
   ],
@@ -9663,7 +9663,7 @@
     {
       "name": "土木建筑工程学院",
       "url": "https://tmjz.xaut.edu.cn/",
-      "email": "",
+      "email": "liufeng@xaut.edu.cn; zhaoqin6688@xaut.edu.cn; ghc-1209@163.com",
       "phone": "029-82312116"
     },
     {
@@ -9675,7 +9675,7 @@
     {
       "name": "数学学院",
       "url": "https://math.xaut.edu.cn/",
-      "email": "",
+      "email": "myfrd@xaut.edu.cn; xqshen@xaut.edu.cn; liudong@xaut.edu.cn",
       "phone": "029-82066369; 029-82066375"
     },
     {
@@ -9693,7 +9693,7 @@
     {
       "name": "卓越工程师学院",
       "url": "https://zgy.xaut.edu.cn/",
-      "email": "",
+      "email": "zygcs@xaut.edu.cn",
       "phone": "029-61278022"
     },
     {
@@ -9705,7 +9705,7 @@
     {
       "name": "高科学院",
       "url": "https://www.xthtc.com/",
-      "email": "",
+      "email": "jubao@people.cn; kf@people.cn; rmwjubao@people.cn",
       "phone": "0502000102"
     }
   ],
@@ -9713,13 +9713,13 @@
     {
       "name": "数学与计算科学学院",
       "url": "https://math.xtu.edu.cn",
-      "email": "",
+      "email": "yangyinxtu@xtu.edu.cn; 18024390@qq.com; 389352864@qq.com",
       "phone": "0731-58292194"
     },
     {
       "name": "人工智能与统计学院",
       "url": "https://ai.xtu.edu.cn/",
-      "email": "",
+      "email": "tan_mao@xtu.edu.cn; zoujuan@xtu.edu.cn; 250334871@qq.com",
       "phone": "1376223576; 030202001058"
     },
     {
@@ -9737,25 +9737,25 @@
     {
       "name": "材料科学与工程学院",
       "url": "https://clxy.xtu.edu.cn/",
-      "email": "",
+      "email": "jbwang@xtu.edu.cn; huyiwei@xtu.edu; huyiwei@xtu.edu.cn",
       "phone": "0731-58298119"
     },
     {
       "name": "化工学院",
       "url": "http://hgxy.xtu.edu.cn/",
-      "email": "",
+      "email": "nengguotao@126.com; yinqiuxiang83@xtu.edu.cn; yizm@xtu.edu.cn",
       "phone": "0731-58298171"
     },
     {
       "name": "环境与资源学院",
       "url": "http://hjzy.xtu.edu.cn",
-      "email": "",
+      "email": "cbliu_environ@xtu.edu.cn; 543158940@qq.com; xtuhy@163.com",
       "phone": "58298873); 0731-58298873"
     },
     {
       "name": "机械工程与力学学院",
       "url": "http://jxgc.xtu.edu.cn/",
-      "email": "",
+      "email": "zhouyouhang@xtu.edu.cn; 26634833@qq.com; zhaoguorong@xtu.edu.cn",
       "phone": "0731-58292209("
     },
     {
@@ -9767,8 +9767,8 @@
     {
       "name": "计算机学院",
       "url": "http://jwxy.xtu.edu.cn",
-      "email": "",
-      "phone": ""
+      "email": "jsjxy@xtu.edu.cn; chengqing@xtu.edu.cn; jkb@xtu.edu.cn",
+      "phone": "0731-58292892; 0731-58291236; 0731-58293899"
     },
     {
       "name": "土木工程学院",
@@ -9812,7 +9812,7 @@
       "name": "电气与信息工程学院",
       "url": "http://www5.zzu.edu.cn/eie/",
       "email": "",
-      "phone": ""
+      "phone": "0371-67780000; 0371-67762001; 0371-63887041"
     },
     {
       "name": "计算机与人工智能学院、软件学院",
@@ -9898,7 +9898,7 @@
       "name": "机械与动力工程学院",
       "url": "http://me.sjtu.edu.cn",
       "email": "mengqi_liu.77@sjtu.edu.cn; sjtume@sjtu.edu.cn",
-      "phone": ""
+      "phone": "021-34205503; 021-34205884; 021-34205881"
     },
     {
       "name": "电子信息与电气工程学院",
@@ -9921,8 +9921,8 @@
     {
       "name": "材料科学与工程学院",
       "url": "http://smse.sjtu.edu.cn",
-      "email": "",
-      "phone": ""
+      "email": "service@sjtu.edu.cn; lzsun@sjtu.edu.cn; daiqing@sjtu.edu.cn",
+      "phone": "02134206060; 021-62812991; 021-34202524"
     },
     {
       "name": "环境科学与工程学院",
@@ -9939,7 +9939,7 @@
     {
       "name": "数学科学学院",
       "url": "http://www.math.sjtu.edu.cn",
-      "email": "",
+      "email": "talentgirl.jane@sjtu.edu.cn; yaxuan.zhang@sjtu.edu.cn; yujiaojoy@sjtu.edu.cn",
       "phone": "(86-21)54740227; (+86-21)54740227"
     },
     {
@@ -9951,31 +9951,31 @@
     {
       "name": "海洋学院",
       "url": "http://soo.sjtu.edu.cn/",
-      "email": "",
+      "email": "meng.zhou@sjtu.edu.cn; wli@sjtu.edu.cn; bingxuetian@sjtu.edu.cn",
       "phone": "021-54741709"
     },
     {
       "name": "生命科学技术学院",
       "url": "http://life.sjtu.edu.cn",
-      "email": "",
+      "email": "mml@sjtu.edu.cn",
       "phone": "0622586757"
     },
     {
       "name": "巴黎卓越工程师学院",
       "url": "http://speit.sjtu.edu.cn",
       "email": "xxx@nies.edu.cn",
-      "phone": ""
+      "phone": "021-34202941; 021-34208384"
     },
     {
       "name": "智慧能源创新学院",
       "url": "http://www.senergy.sjtu.edu.cn/",
-      "email": "",
+      "email": "xueguangze@sjtu.edu.cn; SJTUliweiwei@sjtu.edu.cn",
       "phone": "13407585486; 18018759668; 8621-64355111"
     },
     {
       "name": "溥渊未来技术学院",
       "url": "https://gift.sjtu.edu.cn/",
-      "email": "",
+      "email": "gift.admission@sjtu.edu.cn",
       "phone": "021-54741175"
     },
     {
@@ -10011,8 +10011,8 @@
     {
       "name": "医疗机器人研究院",
       "url": "https://imr.sjtu.edu.cn/",
-      "email": "",
-      "phone": ""
+      "email": "gurui213@sjtu.edu.cn; zhangli820@sjtu.edu.cn; yushanwu0311@sjtu.edu.cn",
+      "phone": "34208200; 34204293; 34204311"
     },
     {
       "name": "人工智能研究院",
@@ -10024,13 +10024,13 @@
       "name": "元知机器人研究院",
       "url": "https://mri.sjtu.edu.cn/",
       "email": "sjturi@sjtu.edu.cn",
-      "phone": ""
+      "phone": "021-54740059"
     },
     {
       "name": "国家卓越工程师学院",
       "url": "https://ngcee.sjtu.edu.cn/",
       "email": "gs.zjb@sjtu.edu.cn; rara@sjtu.edu.cn; fangjing@sjtu.edu.cn",
-      "phone": ""
+      "phone": "021-34206842; 021-54740296"
     },
     {
       "name": "科学技术发展研究院",
@@ -10125,8 +10125,8 @@
     {
       "name": "物理学院",
       "url": "https://physics.zju.edu.cn/",
-      "email": "",
-      "phone": ""
+      "email": "phymayt@zju.edu.cn; huangqixian@zju.edu.cn; hqlin@zju.edu.cn",
+      "phone": "0571-87078953; 0571-87953917; 0571-87075238"
     },
     {
       "name": "地球科学学院",
@@ -10143,8 +10143,8 @@
     {
       "name": "材料科学与工程学院",
       "url": "https://mse.zju.edu.cn/",
-      "email": "",
-      "phone": ""
+      "email": "shiyang45@zju.edu.cn; zhutj@zju.edu.cn; hrq@zju.edu.cn",
+      "phone": "(0571)88982758; 0571-88982758; 0571-88982300"
     },
     {
       "name": "能源工程学院",
@@ -10173,20 +10173,20 @@
     {
       "name": "海洋学院",
       "url": "http://oc.zju.edu.cn/",
-      "email": "",
-      "phone": ""
+      "email": "fangzheng@zju.ed; jimqufz@zju.edu.cn; xqhan@sio.org.cn",
+      "phone": "0580-2092277（; 0580-2092988; 0580-2092618"
     },
     {
       "name": "航空航天学院",
       "url": "http://saa.zju.edu.cn/",
-      "email": "",
-      "phone": ""
+      "email": "jqian@zju.edu.cn; yll@zju.edu.cn; gfwang@zju.edu.cn",
+      "phone": "17319477861; 16831293900; 0571-87952570"
     },
     {
       "name": "光电科学与工程学院",
       "url": "http://opt.zju.edu.cn/",
-      "email": "",
-      "phone": ""
+      "email": "optzju@zju.edu.cn",
+      "phone": "0571-87951197; 0571-87952411; 0571-87952215"
     },
     {
       "name": "信息与电子工程学院",
@@ -10197,8 +10197,8 @@
     {
       "name": "控制科学与工程学院",
       "url": "http://cse.zju.edu.cn/",
-      "email": "",
-      "phone": ""
+      "email": "sunyx@zju.edu.cn; lunarheart@zju.edu.cn; fg@zju.edu.cn",
+      "phone": "0571-87951669"
     },
     {
       "name": "计算机科学与技术学院",
@@ -10227,14 +10227,14 @@
     {
       "name": "集成电路学院",
       "url": "https://ic.zju.edu.cn/",
-      "email": "",
-      "phone": ""
+      "email": "gxwang@zju.edu.cn; yangjy@zju.edu.cn; minhaoyu@zju.edu.cn",
+      "phone": "82959808; 82359116; 82196326"
     },
     {
       "name": "人工智能学院",
       "url": "https://ai.zju.edu.cn/",
-      "email": "",
-      "phone": ""
+      "email": "zjuai@zju.edu.cn",
+      "phone": "0571-88206955"
     },
     {
       "name": "生命科学学院",
@@ -10271,7 +10271,7 @@
     {
       "name": "数学与统计学院",
       "url": "http://math.sxu.edu.cn/",
-      "email": "",
+      "email": "chenzt@sxu.edu.cn; yanzg@sxu.edu.cn; zhaoxn@sxu.edu.cn",
       "phone": "0351-7010555"
     },
     {
@@ -10313,7 +10313,7 @@
     {
       "name": "自动化与软件学院",
       "url": "http://zdhse.sxu.edu.cn/",
-      "email": "",
+      "email": "shuji@sxu.edu.cn; xiaozhang@sxu.edu.cn",
       "phone": "0351-7120256"
     },
     {
@@ -10328,19 +10328,19 @@
       "name": "生命科学学院",
       "url": "http://skxy.fafu.edu.cn",
       "email": "",
-      "phone": ""
+      "phone": "0591-83789458; 0591-83703802; 0591-83789362"
     },
     {
       "name": "动物科学学院",
       "url": "http://dkxy.fafu.edu.cn/",
-      "email": "",
+      "email": "dkxyjw@fafu.edu.cn",
       "phone": "15980321913; 13774625193"
     },
     {
       "name": "海洋学院",
       "url": "http://hyxy.fafu.edu.cn/",
       "email": "zyffst@163.com; chenxinhua@tio.org.cn",
-      "phone": ""
+      "phone": "0591-83571866; 0591-83571533; 0591-83571578"
     },
     {
       "name": "资源与环境学院",
@@ -10382,7 +10382,7 @@
       "name": "人工智能学院",
       "url": "http://fafucai.fafu.edu.cn",
       "email": "",
-      "phone": ""
+      "phone": "0591-83789170; 0591-83789171; 0591-83789172"
     },
     {
       "name": "海洋研究院",
@@ -10401,7 +10401,7 @@
     {
       "name": "交通学院",
       "url": "https://www.csust.edu.cn/jtysgcxy/",
-      "email": "",
+      "email": "ysb@csust.edu.cn",
       "phone": "0731-85258575"
     },
     {
@@ -10431,7 +10431,7 @@
     {
       "name": "水利与海洋工程学院",
       "url": "https://www.csust.edu.cn/slgc/index.htm",
-      "email": "",
+      "email": "chenjie166@163.com; 468228624@qq.com; 249474274@qq.com",
       "phone": "0731-85258438"
     },
     {
@@ -10444,7 +10444,7 @@
       "name": "能源与动力工程学院",
       "url": "https://www.csust.edu.cn/ndxy/index.htm",
       "email": "ndxyyb@163.com",
-      "phone": ""
+      "phone": "0731-85258409; 0731-85258408; 0731-85258407"
     },
     {
       "name": "计算机学院",
@@ -10579,8 +10579,8 @@
     {
       "name": "生命与环境科学学院",
       "url": "https://cles.muc.edu.cn/",
-      "email": "",
-      "phone": ""
+      "email": "cles@muc.edu.cn",
+      "phone": "86-10-68932241"
     },
     {
       "name": "理学院",
@@ -10641,7 +10641,7 @@
   ],
   "中国美术学院": [
     {
-      "name": "－工业设计学院",
+      "name": "工业设计学院",
       "url": "https://www.caa.edu.cn/xy/jxjg/gysjxy.htm",
       "email": "gysjsdsf@caa.edu.cn",
       "phone": "057187164609; 17562033630"
@@ -10679,7 +10679,7 @@
     {
       "name": "科学研究院",
       "url": "http://kyc.gzhu.edu.cn/",
-      "email": "",
+      "email": "sheke@nopss.gov.cn",
       "phone": "39366239"
     }
   ],
@@ -10718,7 +10718,7 @@
       "name": "计算机科学技术学院",
       "url": "http://cs.cust.edu.cn/",
       "email": "",
-      "phone": ""
+      "phone": "85582570"
     },
     {
       "name": "人工智能学院、人工智能研究院",
@@ -10736,7 +10736,7 @@
       "name": "化学与环境工程学院",
       "url": "http://hxhj.cust.edu.cn/",
       "email": "",
-      "phone": ""
+      "phone": "85583008"
     },
     {
       "name": "数学与统计学院",
@@ -10770,7 +10770,7 @@
       "name": "资源环境学院",
       "url": "https://zyhjxy.scau.edu.cn/",
       "email": "zyhjxy@scau.edu.cn",
-      "phone": ""
+      "phone": "020-85288312; 020-85285852; 020-85283380"
     },
     {
       "name": "海洋学院",
@@ -10781,7 +10781,7 @@
     {
       "name": "生命科学学院",
       "url": "https://life.scau.edu.cn/",
-      "email": "",
+      "email": "lvjianhong@scau.edu.cn; anna511@scau.edu.cn; jkwen@scau.edu.cn",
       "phone": "020-85282180; 020-85280185"
     },
     {
@@ -10811,7 +10811,7 @@
     {
       "name": "人工智能与低空技术学院",
       "url": "https://dzxy.scau.edu.cn/",
-      "email": "",
+      "email": "2427649254@qq.com; linweibo@scau.edu.cn; lizhen@scau.edu.cn",
       "phone": "020-85283400; 020-85283522; 020-85285066"
     },
     {
@@ -10849,7 +10849,7 @@
     {
       "name": "生命科学院",
       "url": "http://lifesci.lnu.edu.cn/",
-      "email": "",
+      "email": "378871963@qq.com",
       "phone": "024-62202232"
     },
     {
@@ -10863,13 +10863,13 @@
     {
       "name": "轮机工程学院",
       "url": "http://mec.dlmu.edu.cn/",
-      "email": "",
-      "phone": ""
+      "email": "zhppeter@dlmu.edu.cn; wuguitao@dlmu.edu.cn; xuxin@dlmu.edu.cn",
+      "phone": "0411-84729326; 0411-84729349; 0411-84728931"
     },
     {
       "name": "船舶电气工程学院",
       "url": "http://cbdq.dlmu.edu.cn/",
-      "email": "",
+      "email": "zhpeng@dlmu.edu.cn; zhangshujia@dlmu.edu.cn; ks2727@dlmu.edu.cn",
       "phone": "0411-84727620"
     },
     {
@@ -10919,26 +10919,26 @@
     {
       "name": "材料科学与工程学院",
       "url": "https://cailiao.nefu.edu.cn/",
-      "email": "",
-      "phone": ""
+      "email": "cailiaozs@nefu.edu.cn",
+      "phone": "0451-82191076"
     },
     {
       "name": "机电工程学院",
       "url": "https://cmee.nefu.edu.cn/",
-      "email": "",
+      "email": "zhulk@nefu.edu.cn; ycmnefu@126.com; yaoxiangli@nefu.edu.cn",
       "phone": "0451-82190397"
     },
     {
       "name": "生命科学学院",
       "url": "https://life.nefu.edu.cn/",
       "email": "lyhshen@126.com; xuezhy@126.com",
-      "phone": ""
+      "phone": "0451-82191892; 0451-82191793; 0451-82191737"
     },
     {
       "name": "土木与交通学院",
       "url": "https://civil.nefu.edu.cn/",
-      "email": "",
-      "phone": ""
+      "email": "qufae@nefu.edu.cn; rayear@163.com; duxuejing99@163.com",
+      "phone": "0451-82190404; 0451-82191845; 0451-82190891"
     },
     {
       "name": "计算机与人工智能学院",
@@ -10949,8 +10949,8 @@
     {
       "name": "理学院",
       "url": "https://science.nefu.edu.cn/",
-      "email": "",
-      "phone": ""
+      "email": "anyong@nefu.edu.cn; zzyb811@nefu.edu.cn; cjg@nefu.edu.cn",
+      "phone": "0451-82190613; 0451-82190405; 0451-82190406"
     },
     {
       "name": "化学化工与资源利用学院",
@@ -10982,7 +10982,7 @@
       "name": "科学技术研究院",
       "url": "https://kxjsc.neau.edu.cn/",
       "email": "",
-      "phone": ""
+      "phone": "55190253"
     },
     {
       "name": "资源与环境学院",
@@ -11105,7 +11105,7 @@
     {
       "name": "材料科学与工程学院",
       "url": "http://smse.whut.edu.cn/",
-      "email": "",
+      "email": "mse@whut.edu.cn",
       "phone": "027-87651779"
     },
     {
@@ -11142,13 +11142,13 @@
       "name": "资源与环境工程学院",
       "url": "http://sree.whut.edu.cn/",
       "email": "",
-      "phone": ""
+      "phone": "027-87651473; 027-87212127; 027-87162433"
     },
     {
       "name": "信息工程学院",
       "url": "http://wutinfo.whut.edu.cn/",
       "email": "",
-      "phone": ""
+      "phone": "027-87154292; 027-87651351; 027-87290847"
     },
     {
       "name": "人工智能学院",
@@ -11245,7 +11245,7 @@
     {
       "name": "土木工程与力学学院",
       "url": "https://gxy.lzu.edu.cn/",
-      "email": "",
+      "email": "wangshc@lzu.edu.cn; liujie@lzu.edu.cn; wyzkr@lzu.edu.cn",
       "phone": "0931-8914560"
     },
     {
@@ -11276,14 +11276,14 @@
       "name": "空天科学与工程学院",
       "url": "https://aer.lzu.edu.cn/",
       "email": "ktxy@lzu.edu.cn",
-      "phone": ""
+      "phone": "010502048729; 0120180018; 0052569099"
     }
   ],
   "扬州大学": [
     {
       "name": "数学学院",
       "url": "https://sxxy.yzu.edu.cn/",
-      "email": "",
+      "email": "zhling@yzu.edu.cn; lai.zhang@yzu.edu.cn; zhouf@yzu.edu.cn",
       "phone": "0514-87975509"
     },
     {
@@ -11369,14 +11369,14 @@
     {
       "name": "网络空间安全学院",
       "url": "http://scss.bupt.edu.cn/",
-      "email": "",
-      "phone": ""
+      "email": "jubao@people.cn; kf@people.cn; rmwjubao@people.cn",
+      "phone": "010-65363263; 010-65363636"
     },
     {
       "name": "人工智能学院",
       "url": "https://ai.bupt.edu.cn/",
       "email": "",
-      "phone": ""
+      "phone": "010-62280876; 010-62280612"
     },
     {
       "name": "智能工程与自动化学院",
@@ -11586,7 +11586,7 @@
       "name": "海洋科学与工程学院",
       "url": "http://hy.njnu.edu.cn/",
       "email": "sun@njnu.edu.cn",
-      "phone": ""
+      "phone": "025-85898552"
     },
     {
       "name": "食品与制药工程学院",
@@ -11599,6 +11599,56 @@
       "url": "http://energy.njnu.edu.cn",
       "email": "",
       "phone": "025-85481124--"
+    }
+  ],
+  "石河子大学": [
+    {
+      "name": "化学化工学院",
+      "url": "http://hgxy.shzu.edu.cn",
+      "email": "",
+      "phone": "0993-2057272"
+    },
+    {
+      "name": "机械电气工程学院",
+      "url": "http://jdxy.shzu.edu.cn",
+      "email": "",
+      "phone": "0993-2057219; 0993-2058966; 0993-2058080"
+    },
+    {
+      "name": "水利建筑工程学院",
+      "url": "http://sjxy.shzu.edu.cn",
+      "email": "",
+      "phone": "0993-2057205"
+    },
+    {
+      "name": "食品学院",
+      "url": "http://spxy.shzu.edu.cn",
+      "email": "",
+      "phone": "2057399; 0993-2057399; 2058093"
+    },
+    {
+      "name": "生命科学学院",
+      "url": "http://skxy.shzu.edu.cn",
+      "email": "",
+      "phone": "0993-2058500; 2057262; 0993-2057263"
+    },
+    {
+      "name": "理学院",
+      "url": "http://lxy.shzu.edu.cn",
+      "email": "zsb@shzu.edu.cn; XXX@shzu.edu.cn",
+      "phone": "0993-2055655; 0993-2057005"
+    },
+    {
+      "name": "能源与材料学院",
+      "url": "https://ncxy.shzu.edu.cn/",
+      "email": "",
+      "phone": "0993-2055212; 0993-2055055"
+    },
+    {
+      "name": "城市与环境学院",
+      "url": "http://chxy.shzu.edu.cn",
+      "email": "shzmsm@126.com",
+      "phone": "000000055016"
     }
   ]
 }
