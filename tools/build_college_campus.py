@@ -73,7 +73,9 @@ class School:
         # Composite locations and general descriptions cannot receive the whole row.
         if key(name) in {"学校", "校本部", "校区", "主校区", "学校本部", "本部", "待定"}:
             return None
-        if any(char in name for char in "/、；;，,+＋|—→") or re.search(r"(?:[一二三四1234]年级|大[一二三四]|分别|前[一二三四]年|后[一二三四]年|之间)", name):
+        if (any(char in name for char in "/、；;，,+＋|—→")
+                or re.search(r"(?:[一二三四1234]年级|大[一二三四]|分别|前[一二三四]年|后[一二三四]年|之间)", name)
+                or re.search(r"(?:校区|校园)(?:和|及|与|或|至|到).*(?:校区|校园)", name)):
             return None
         if re.search(r"(?:校区|校园|校本部|分校|教学点|院区)$", name):
             return name.strip()
@@ -117,10 +119,15 @@ class School:
         campus = self.campus(row.get("campus"))
         major = key(row.get("major"))
         kind = row.get("kind") or "校方分布"
+        scope = row.get("scope") or kind
+        provinces = row.get("provinces") or []
+        if not provinces and re.search(r"(?:广东(?:省)?(?:招生|普通|综合|本科|生源|艺术|地方|计划)|在粤|粤生)", scope):
+            provinces = ["广东"]
         rule = {
             "name": title, "campus": campus, "source": source, "kind": kind,
             "use_campus": row.get("allocation") is True and kind in PLACE_TYPES,
             "major_source": row.get("major_source") or source,
+            "provinces": provinces,
         }
         for year in years:
             if major:
@@ -128,7 +135,7 @@ class School:
             elif rule["use_campus"] and campus:
                 self.college_rules[(year, title)].append(rule)
         if row.get("campus"):
-            entry = {"campus": campus or row["campus"], "scope": row.get("scope") or kind,
+            entry = {"campus": campus or row["campus"], "scope": scope,
                      "kind": kind, "source": source}
             if years:
                 entry["years"] = sorted(set(years))
@@ -146,7 +153,7 @@ class School:
         for row in data.get("placements", []):
             self.placement(row)
 
-    def use_plan(self, year, plan, official):
+    def use_plan(self, year, plan, official, province="广东"):
         refs = sources(plan.get("source"))
         if not refs:
             raise ValueError(f"Plan {year} has no valid source")
@@ -157,7 +164,13 @@ class School:
                 raise ValueError(f"Invalid admission row {year}: {row}")
             annual["rows"] += 1
             annual["rows_total"] += count
-            major_rules = self.major_rules.get((year, key(row["major"])), [])
+            major = key(row["major"])
+            plain_major = re.sub(r"\((?:包含专业|含专业|办学地点|就读地点|培养地点|学习地点)[:：].*\)$", "", major)
+            qualifier = re.match(r"\([^()]{1,60}\)", key(row.get("major_note")))
+            qualified = self.major_rules.get((year, major + qualifier[0]), []) if qualifier else []
+            same_name_rules = qualified or self.major_rules.get((year, major)) or self.major_rules.get((year, plain_major), [])
+            major_rules = [rule for rule in same_name_rules
+                           if not rule["provinces"] or province in rule["provinces"]]
             names = {rule["name"] for rule in major_rules}
             title = self.college(row["college"], row.get("college_source") or refs[0]) if row.get("college") else None
             if title:
@@ -171,7 +184,8 @@ class School:
                 self.college_quota[title][year] += count
                 annual["college_mapped"] += count
             rule_set = [rule for rule in [*major_rules, *self.college_rules.get((year, title), [])]
-                        if rule["name"] == title and rule["campus"] and rule["use_campus"]]
+                        if rule["name"] == title and rule["campus"] and rule["use_campus"]
+                        and (not rule["provinces"] or province in rule["provinces"])]
             major_campuses = {r["campus"] for r in rule_set if r in major_rules}
             rule_campuses = major_campuses or {r["campus"] for r in rule_set}
             campus = self.campus(row.get("campus"))
@@ -274,22 +288,12 @@ class School:
         }
 
 
-def build(args):
-    data = args.dataset
+def load_directory(data, mapping_paths, rosters, additional_names=()):
     contact = load(data / "index.json")
-    names = {row["name"] for row in contact}
+    map_names = {row["name"] for row in contact}
+    names = map_names | set(additional_names)
     schools = defaultdict(School)
-    official_plans = defaultdict(dict)
-    for filepath in args.plans:
-        for name, record in load(filepath)["schools"].items():
-            names.add(name)
-            for year, plan in record["years"].items():
-                year = int(year)
-                if year in official_plans[name]:
-                    raise ValueError(f"{name} {year} official plan specified twice")
-                if year in YEARS:
-                    official_plans[name][year] = plan
-    mappings = [load(filepath)["schools"] for filepath in args.mappings]
+    mappings = [load(filepath)["schools"] for filepath in mapping_paths]
     names.update(name for mapping in mappings for name in mapping)
     for name, campus in load(data / "campus_locations.json")["schools"].items():
         for point in campus.get("campuses", []):
@@ -315,8 +319,8 @@ def build(args):
         if name in names:
             for row in records:
                 schools[name].college(row["name"], row.get("url"))
-    if args.rosters:
-        for line in args.rosters.read_text(encoding="utf-8").splitlines():
+    if rosters:
+        for line in rosters.read_text(encoding="utf-8").splitlines():
             name, rows, _ = json.loads(line)
             if name in names:
                 for row in rows:
@@ -324,7 +328,20 @@ def build(args):
                         continue
                     schools[name].college(row["name"], row.get("source"), row.get("unit_url"))
                     schools[name].roster_sources += sources([row.get("source")])
+    return schools, names, map_names
 
+
+def build(args):
+    official_plans = defaultdict(dict)
+    for filepath in args.plans:
+        for name, record in load(filepath)["schools"].items():
+            for year, plan in record["years"].items():
+                year = int(year)
+                if year in official_plans[name]:
+                    raise ValueError(f"{name} {year} official plan specified twice")
+                if year in YEARS:
+                    official_plans[name][year] = plan
+    schools, names, map_names = load_directory(args.dataset, args.mappings, args.rosters, official_plans)
     references = load(args.reference)["schools"] if args.reference else {}
     details = []
     output = {}
@@ -337,7 +354,7 @@ def build(args):
                 for row in school.use_plan(year, plan, official):
                     details.append(dict(school=name, **row))
         output[name] = school.summary()
-    return {"years": YEARS, "schools": output}, details, {row["name"] for row in contact}
+    return {"years": YEARS, "schools": output}, details, map_names
 
 
 def csv_table(path, rows, header):
