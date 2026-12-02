@@ -1,0 +1,4386 @@
+{
+  "retrieved_on": "2026-12-02",
+  "schools": {
+    "上海中医药大学": {
+      "campuses": [],
+      "institution_address": {
+        "location": "上海市蔡伦路1200号",
+        "source": "https://www.shutcm.edu.cn/6537/list.htm",
+        "retrieved_on": "2026-12-02",
+        "source_file": "原网页/上海中医药大学_1.html"
+      }
+    },
+    "上海交通大学": {
+      "campuses": [
+        {
+          "location": "上海市闵行区东川路800号",
+          "source": "https://plan.sjtu.edu.cn/info/1025/1212.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/上海交通大学_核验_64cc96dc48.html",
+          "name": "闵行校区",
+          "prior_location": "上海市闵行区东川路800号",
+          "address_review": "已有地址复核相符"
+        },
+        {
+          "location": "上海市徐汇区华山路1954号",
+          "source": "https://isc.sjtu.edu.cn/kindeditor/Upload/file/20250630/20250630113023_0237.pdf#page=42",
+          "retrieved_on": "2026-12-02",
+          "name": "徐汇校区",
+          "prior_location": "上海市徐汇区华山路1954号",
+          "address_review": "已有地址复核相符"
+        },
+        {
+          "location": "上海市黄浦区重庆南路227号",
+          "source": "https://gk.sjtu.edu.cn/Phone/List/bxdd",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/上海交通大学_核验_a95b8af2f7.html",
+          "name": "黄浦校区",
+          "aliases": [
+            "卢湾校区"
+          ],
+          "prior_location": "上海市黄浦区重庆南路227号",
+          "address_review": "已有地址复核相符"
+        },
+        {
+          "location": "上海市长宁区法华镇路535号",
+          "source": "https://gk.sjtu.edu.cn/Phone/List/bxdd",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/上海交通大学_核验_a95b8af2f7.html",
+          "name": "长宁校区",
+          "aliases": [
+            "法华校区"
+          ],
+          "prior_location": "上海市长宁区法华镇路535号",
+          "address_review": "已有地址复核相符"
+        },
+        {
+          "location": "上海市闵行区七莘路2678号（西门）",
+          "source": "https://xygl.sjtu.edu.cn/info/1016/2364.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/上海交通大学_核验_0c3f1cce9b.html",
+          "name": "七宝校区",
+          "prior_location": "上海市闵行区七莘路2678号（西门）",
+          "address_review": "已有地址复核相符"
+        }
+      ],
+      "main_campus": "闵行校区",
+      "main_campus_source": "https://plan.sjtu.edu.cn/info/1025/1212.htm"
+    },
+    "上海体育学院": {
+      "campuses": [
+        {
+          "location": "上海市杨浦区清源环路650号",
+          "source": "https://fzgh.sus.edu.cn/info/1065/1021.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/上海体育学院_核验_1bf51b337f.html",
+          "name": "杨浦校区",
+          "address_review": "本次补录校区地址"
+        },
+        {
+          "location": "上海市徐汇区百色路1333号",
+          "source": "https://tyj.sh.gov.cn/cmsres/3b/3be078b661d64f1f8fe19323ed452c8d/45bb19c456e03eb59983962d4ac70223.pdf#page=183",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/上海体育学院_核验_efc2097efd.pdf",
+          "name": "徐汇校区",
+          "address_review": "本次补录校区地址"
+        },
+        {
+          "location": "上海市松江区文翔路2000号",
+          "source": "https://tyj.sh.gov.cn/cmsres/3b/3be078b661d64f1f8fe19323ed452c8d/45bb19c456e03eb59983962d4ac70223.pdf#page=183",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/上海体育学院_核验_efc2097efd.pdf",
+          "name": "松江校区",
+          "address_review": "本次补录校区地址"
+        }
+      ]
+    },
+    "上海外国语大学": {
+      "campuses": [
+        {
+          "location": "上海市虹口区大连西路550号",
+          "source": "https://www.shisu.edu.cn/about/university-statutes/index.html",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/上海外国语大学_核验_ab1a4bfb8d.html",
+          "name": "虹口校区",
+          "address_review": "本次补录校区地址"
+        },
+        {
+          "location": "上海市松江区文翔路1550号",
+          "source": "https://www.shisu.edu.cn/about/university-statutes/index.html",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/上海外国语大学_核验_ab1a4bfb8d.html",
+          "name": "松江校区",
+          "address_review": "本次补录校区地址"
+        }
+      ]
+    },
+    "上海大学": {
+      "campuses": [
+        {
+          "location": "上海市宝山区上大路99号",
+          "source": "https://www.shu.edu.cn/xxgk/sdzc.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/上海大学_核验_032cd23acd.html",
+          "name": "宝山校区",
+          "aliases": [
+            "校本部"
+          ],
+          "prior_location": "上海市",
+          "address_review": "已核对校方地址并保留原文"
+        },
+        {
+          "location": "上海市静安区延长路149号",
+          "source": "https://www.shu.edu.cn/fk.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/上海大学_核验_08079c1f49.html",
+          "name": "延长校区",
+          "prior_location": "上海市",
+          "address_review": "已核对校方地址并保留原文"
+        },
+        {
+          "location": "上海市嘉定区城中路20号",
+          "source": "https://www.shu.edu.cn/fk.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/上海大学_核验_08079c1f49.html",
+          "name": "嘉定校区",
+          "prior_location": "上海市",
+          "address_review": "已核对校方地址并保留原文"
+        }
+      ],
+      "main_campus": "宝山校区",
+      "main_campus_source": "https://www.shu.edu.cn/xxgk/sdzc.htm"
+    },
+    "上海师范大学": {
+      "campuses": [
+        {
+          "location": "上海市徐汇区桂林路100号",
+          "source": "https://www.shnu.edu.cn/30331/list.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/上海师范大学_1.html",
+          "name": "徐汇校区",
+          "prior_location": "上海市徐汇区",
+          "address_review": "已核对校方地址并保留原文"
+        },
+        {
+          "location": "上海市奉贤区海思路100号",
+          "source": "https://www.shnu.edu.cn/30331/list.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/上海师范大学_1.html",
+          "name": "奉贤校区",
+          "prior_location": "上海市奉贤区",
+          "address_review": "已核对校方地址并保留原文"
+        }
+      ]
+    },
+    "上海海洋大学": {
+      "campuses": [
+        {
+          "location": "上海市浦东新区沪城环路999号",
+          "source": "https://www.shou.edu.cn/xxgk_93/list.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/上海海洋大学_1.html",
+          "name": "沪城环路校区",
+          "aliases": [
+            "临港新城校区",
+            "临港校区"
+          ],
+          "prior_location": "上海市浦东新区沪城环路999号",
+          "address_review": "已有地址复核相符"
+        },
+        {
+          "location": "上海市杨浦区军工路318号",
+          "source": "https://www.shou.edu.cn/xxgk_93/list.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/上海海洋大学_1.html",
+          "name": "军工路校区",
+          "prior_location": "上海市杨浦区军工路318号",
+          "address_review": "已有地址复核相符"
+        }
+      ]
+    },
+    "上海理工大学": {
+      "campuses": [
+        {
+          "location": "上海市杨浦区军工路516号",
+          "source": "https://www.usst.edu.cn/dxzc/list.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/上海理工大学_3.html",
+          "name": "军工路516号校区",
+          "aliases": [
+            "军工路校区"
+          ],
+          "address_review": "本次补录校区地址"
+        },
+        {
+          "location": "上海市杨浦区军工路334号",
+          "source": "https://www.usst.edu.cn/dxzc/list.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/上海理工大学_3.html",
+          "name": "军工路334号校区",
+          "address_review": "本次补录校区地址"
+        },
+        {
+          "location": "上海市杨浦区军工路1100号",
+          "source": "https://www.usst.edu.cn/dxzc/list.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/上海理工大学_3.html",
+          "name": "军工路1100号校区",
+          "address_review": "本次补录校区地址"
+        },
+        {
+          "location": "上海市复兴中路1195号",
+          "source": "https://www.usst.edu.cn/dxzc/list.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/上海理工大学_3.html",
+          "name": "复兴路校区",
+          "address_review": "本次补录校区地址"
+        }
+      ],
+      "main_campus": "军工路516号校区",
+      "main_campus_source": "https://www.usst.edu.cn/dxzc/list.htm"
+    },
+    "上海科技大学": {
+      "campuses": [
+        {
+          "location": "上海市徐汇区岳阳路319号8号楼",
+          "source": "https://www.shanghaitech.edu.cn/1054/main.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/上海科技大学_1.html",
+          "name": "岳阳路校区",
+          "address_review": "本次补录校区地址"
+        }
+      ],
+      "institution_address": {
+        "location": "上海市浦东新区华夏中路393号",
+        "source": "https://www.shanghaitech.edu.cn/1054/main.htm",
+        "retrieved_on": "2026-12-02",
+        "source_file": "原网页/上海科技大学_1.html"
+      }
+    },
+    "上海财经大学": {
+      "campuses": [
+        {
+          "location": "上海市国定路777号",
+          "source": "https://www.sufe.edu.cn/xxzc/list.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/上海财经大学_2.html",
+          "name": "主校区",
+          "aliases": [
+            "国定路校区"
+          ],
+          "address_review": "本次补录校区地址"
+        },
+        {
+          "location": "上海市中山北一路369号",
+          "source": "https://www.sufe.edu.cn/xxzc/list.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/上海财经大学_2.html",
+          "name": "中山北一路校区",
+          "address_review": "本次补录校区地址"
+        },
+        {
+          "location": "上海市昆山路146号",
+          "source": "https://www.sufe.edu.cn/xxzc/list.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/上海财经大学_2.html",
+          "name": "昆山路校区",
+          "address_review": "本次补录校区地址"
+        }
+      ],
+      "main_campus": "主校区",
+      "main_campus_source": "https://www.sufe.edu.cn/xxzc/list.htm"
+    },
+    "上海音乐学院": {
+      "campuses": [
+        {
+          "location": "上海市徐汇区汾阳路20号",
+          "source": "https://www.shcmusic.edu.cn/",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/上海音乐学院_1.html",
+          "name": "汾阳路校区",
+          "address_review": "本次补录校区地址"
+        },
+        {
+          "location": "上海市徐汇区零陵路520号",
+          "source": "https://www.shcmusic.edu.cn/",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/上海音乐学院_1.html",
+          "name": "零陵路校区",
+          "address_review": "本次补录校区地址"
+        }
+      ]
+    },
+    "东北农业大学": {
+      "campuses": [],
+      "institution_address": {
+        "location": "黑龙江省哈尔滨市香坊区长江路600号",
+        "source": "https://www.neau.edu.cn/xygk/xxzc.htm",
+        "retrieved_on": "2026-12-02",
+        "source_file": "原网页/东北农业大学_2.html"
+      }
+    },
+    "东北大学": {
+      "campuses": [
+        {
+          "location": "辽宁省沈阳市和平区文化路三号巷11号",
+          "source": "https://www.neu.edu.cn/xygk/xxjj.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/东北大学_1.html",
+          "name": "南湖校区",
+          "prior_location": "辽宁省沈阳市",
+          "address_review": "已核对校方地址并保留原文"
+        },
+        {
+          "location": "辽宁省沈阳市浑南区创新路195号",
+          "source": "https://www.neu.edu.cn/xygk/xxjj.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/东北大学_1.html",
+          "name": "浑南校区",
+          "prior_location": "辽宁省沈阳市",
+          "address_review": "已核对校方地址并保留原文"
+        },
+        {
+          "location": "辽宁省沈阳市沈河区文化东路89号",
+          "source": "https://www.neu.edu.cn/xygk/xxjj.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/东北大学_1.html",
+          "name": "沈河校区",
+          "prior_location": "辽宁省沈阳市",
+          "address_review": "已核对校方地址并保留原文"
+        },
+        {
+          "location": "河北省秦皇岛市经济技术开发区泰山路143号",
+          "source": "https://www.neu.edu.cn/xygk/xxjj.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/东北大学_1.html",
+          "name": "秦皇岛分校",
+          "address_review": "本次补录校区地址"
+        }
+      ]
+    },
+    "东北师范大学": {
+      "campuses": [
+        {
+          "location": "吉林省长春市人民大街5268号",
+          "source": "https://www.nenu.edu.cn/xxgk/dxzc.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/东北师范大学_2.html",
+          "name": "人民大街校区",
+          "prior_location": "长春市",
+          "address_review": "已核对校方地址并保留原文"
+        },
+        {
+          "location": "吉林省长春市净月大街2555号",
+          "source": "https://www.nenu.edu.cn/xxgk/dxzc.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/东北师范大学_2.html",
+          "name": "净月大街校区",
+          "prior_location": "长春市",
+          "address_review": "已核对校方地址并保留原文"
+        }
+      ]
+    },
+    "东北林业大学": {
+      "campuses": [],
+      "institution_address": {
+        "location": "黑龙江省哈尔滨市香坊区和兴路26号",
+        "source": "https://www.nefu.edu.cn/xxgk/xxjj.htm",
+        "retrieved_on": "2026-12-02",
+        "source_file": "原网页/东北林业大学_1.html"
+      }
+    },
+    "东华大学": {
+      "campuses": [
+        {
+          "location": "上海市松江区人民北路2999号",
+          "source": "https://www.dhu.edu.cn/xxzc/list.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/东华大学_3.html",
+          "name": "松江校区",
+          "prior_location": "上海市松江区人民北路2999号",
+          "address_review": "已有地址复核相符"
+        },
+        {
+          "location": "上海市长宁区延安西路1882号",
+          "source": "https://www.dhu.edu.cn/xxzc/list.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/东华大学_3.html",
+          "name": "延安路校区",
+          "prior_location": "上海市长宁区延安西路1882号",
+          "address_review": "已有地址复核相符"
+        }
+      ]
+    },
+    "东南大学": {
+      "campuses": [
+        {
+          "location": "江苏省南京市玄武区四牌楼2号",
+          "source": "https://www.seu.edu.cn/",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/东南大学_1.html",
+          "name": "四牌楼校区",
+          "prior_location": "南京市玄武区四牌楼2号",
+          "address_review": "已核对校方地址并保留原文"
+        },
+        {
+          "location": "江苏省南京市江宁区东南大学路2号",
+          "source": "https://www.seu.edu.cn/",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/东南大学_1.html",
+          "name": "九龙湖校区",
+          "prior_location": "南京市江宁区东南大学路2号",
+          "address_review": "已核对校方地址并保留原文"
+        },
+        {
+          "location": "江苏省南京市鼓楼区湖南路丁家桥87号",
+          "source": "https://www.seu.edu.cn/",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/东南大学_1.html",
+          "name": "丁家桥校区",
+          "prior_location": "南京市鼓楼区丁家桥87号",
+          "address_review": "已核对校方地址并保留原文"
+        },
+        {
+          "location": "江苏省无锡市滨湖区状元路5号",
+          "source": "https://www.seu.edu.cn/",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/东南大学_1.html",
+          "name": "无锡校区",
+          "prior_location": "无锡市滨湖区山水城",
+          "address_review": "已核对校方地址并保留原文"
+        },
+        {
+          "location": "江苏省苏州市独墅湖科教创新区林泉街399号",
+          "source": "https://www.seu.edu.cn/",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/东南大学_1.html",
+          "name": "苏州校区",
+          "prior_location": "苏州市工业园区独墅湖高教区林泉街399号",
+          "address_review": "已核对校方地址并保留原文"
+        },
+        {
+          "location": "江苏省南京市江北新区东大路2号",
+          "source": "https://www.seu.edu.cn/",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/东南大学_1.html",
+          "name": "江北校区",
+          "address_review": "本次补录校区地址"
+        }
+      ]
+    },
+    "中北大学": {
+      "campuses": [],
+      "institution_address": {
+        "location": "山西省太原市学院路3号",
+        "source": "https://zbxxgk.nuc.edu.cn/info/1117/1317.htm",
+        "retrieved_on": "2026-12-02",
+        "source_file": "原网页/中北大学_核验_9432747dcc.html"
+      }
+    },
+    "中南大学": {
+      "campuses": [],
+      "institution_address": {
+        "location": "湖南省长沙市麓山南路932号",
+        "source": "https://www.csu.edu.cn/zjzn/xxgk.htm",
+        "retrieved_on": "2026-12-02",
+        "source_file": "原网页/中南大学_1.html"
+      }
+    },
+    "中南财经政法大学": {
+      "campuses": [
+        {
+          "location": "湖北省武汉市东湖新技术开发区南湖大道182号",
+          "source": "https://www.zuel.edu.cn/",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/中南财经政法大学_1.html",
+          "name": "南湖校区",
+          "prior_location": "湖北省武汉市，南湖附近",
+          "address_review": "已核对校方地址并保留原文"
+        }
+      ]
+    },
+    "中国人民公安大学": {
+      "campuses": [
+        {
+          "location": "北京市西城区木樨地南里1号",
+          "source": "https://www.ppsuc.edu.cn/xxgk/xxjj.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/中国人民公安大学_1.html",
+          "name": "木樨地校区",
+          "prior_location": "北京市",
+          "address_review": "已核对校方地址并保留原文"
+        }
+      ]
+    },
+    "中国人民大学": {
+      "campuses": [
+        {
+          "location": "北京市海淀区中关村大街59号",
+          "source": "https://www.ruc.edu.cn/",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/中国人民大学_2.html",
+          "name": "中关村校区",
+          "address_review": "本次补录校区地址"
+        },
+        {
+          "location": "北京市通州区运河东大街37号",
+          "source": "https://www.ruc.edu.cn/",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/中国人民大学_2.html",
+          "name": "通州校区",
+          "address_review": "本次补录校区地址"
+        },
+        {
+          "location": "江苏省苏州市工业园区仁爱路158号",
+          "source": "https://www.ruc.edu.cn/",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/中国人民大学_2.html",
+          "name": "苏州校区",
+          "address_review": "本次补录校区地址"
+        },
+        {
+          "location": "北京市东城区张自忠路3号",
+          "source": "https://www.ruc.edu.cn/",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/中国人民大学_2.html",
+          "name": "张自忠路校区",
+          "address_review": "本次补录校区地址"
+        }
+      ]
+    },
+    "中国传媒大学": {
+      "campuses": [],
+      "institution_address": {
+        "location": "北京市朝阳区定福庄东街1号",
+        "source": "https://zhaosheng.cuc.edu.cn/",
+        "retrieved_on": "2026-12-02",
+        "source_file": "原网页/中国传媒大学_2.html"
+      }
+    },
+    "中国农业大学": {
+      "campuses": [
+        {
+          "location": "北京市海淀区清华东路17号",
+          "source": "https://www.cau.edu.cn/xxgk/dxzc/index.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/中国农业大学_2.html",
+          "name": "东校区",
+          "address_review": "本次补录校区地址"
+        },
+        {
+          "location": "北京市海淀区圆明园西路2号",
+          "source": "https://www.cau.edu.cn/xxgk/dxzc/index.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/中国农业大学_2.html",
+          "name": "西校区",
+          "address_review": "本次补录校区地址"
+        }
+      ]
+    },
+    "中国地质大学（北京）": {
+      "campuses": [],
+      "institution_address": {
+        "location": "北京市海淀区学院路29号",
+        "source": "https://www.cugb.edu.cn/xxzc.jhtml",
+        "retrieved_on": "2026-12-02",
+        "source_file": "原网页/中国地质大学（北京）_2.html"
+      }
+    },
+    "中国地质大学（武汉）": {
+      "campuses": [
+        {
+          "location": "湖北省武汉市洪山区鲁磨路388号",
+          "source": "https://www.cug.edu.cn/xxgk/lxwm.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/中国地质大学（武汉）_1.html",
+          "name": "南望山校区",
+          "prior_location": "湖北省武汉市东湖之畔、南望山麓",
+          "address_review": "已核对校方地址并保留原文"
+        },
+        {
+          "location": "湖北省武汉市东湖新技术开发区锦程街68号",
+          "source": "https://www.cug.edu.cn/xxgk/lxwm.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/中国地质大学（武汉）_1.html",
+          "name": "未来城校区",
+          "prior_location": "湖北省武汉新城中心片区",
+          "address_review": "已核对校方地址并保留原文"
+        }
+      ]
+    },
+    "中国政法大学": {
+      "campuses": [
+        {
+          "location": "北京市昌平区府学路27号",
+          "source": "https://xwgk.cupl.edu.cn/__local/0/17/78/C4006A0CFE2286983E731BF9A49_D1495F1F_48159.pdf?e=.pdf#page=2",
+          "retrieved_on": "2026-12-02",
+          "name": "昌平校区",
+          "address_review": "本次补录校区地址"
+        },
+        {
+          "location": "北京市海淀区西土城路25号",
+          "source": "https://xwgk.cupl.edu.cn/__local/0/17/78/C4006A0CFE2286983E731BF9A49_D1495F1F_48159.pdf?e=.pdf#page=2",
+          "retrieved_on": "2026-12-02",
+          "name": "学院路校区",
+          "address_review": "本次补录校区地址"
+        }
+      ]
+    },
+    "中国海洋大学": {
+      "campuses": [
+        {
+          "location": "山东省青岛市松岭路238号",
+          "source": "https://bkzs.ouc.edu.cn/2026/0526/c7210a531292/page.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/中国海洋大学_核验_f52c9ed08d.html",
+          "name": "崂山校区",
+          "as_of": "2026年本科招生章程",
+          "prior_location": "青岛市",
+          "address_review": "已核对校方地址并保留原文"
+        },
+        {
+          "location": "山东省青岛市鱼山路5号",
+          "source": "https://bkzs.ouc.edu.cn/2026/0526/c7210a531292/page.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/中国海洋大学_核验_f52c9ed08d.html",
+          "name": "鱼山校区",
+          "as_of": "2026年本科招生章程",
+          "prior_location": "青岛市",
+          "address_review": "已核对校方地址并保留原文"
+        },
+        {
+          "location": "山东省青岛市香港东路23号",
+          "source": "https://bkzs.ouc.edu.cn/2026/0526/c7210a531292/page.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/中国海洋大学_核验_f52c9ed08d.html",
+          "name": "浮山校区",
+          "as_of": "2026年本科招生章程",
+          "prior_location": "青岛市",
+          "address_review": "已核对校方地址并保留原文"
+        },
+        {
+          "location": "山东省青岛市三沙路1299号",
+          "source": "https://bkzs.ouc.edu.cn/2026/0526/c7210a531292/page.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/中国海洋大学_核验_f52c9ed08d.html",
+          "name": "西海岸校区",
+          "as_of": "2026年本科招生章程",
+          "prior_location": "青岛市",
+          "address_review": "已核对校方地址并保留原文"
+        }
+      ],
+      "institution_address": {
+        "location": "山东省青岛市松岭路238号",
+        "source": "https://www.ouc.edu.cn/31000/list.htm",
+        "retrieved_on": "2026-12-02",
+        "source_file": "原网页/中国海洋大学_1.html"
+      }
+    },
+    "中国石油大学（北京）": {
+      "campuses": [
+        {
+          "location": "北京市昌平区府学路18号",
+          "source": "https://www.cup.edu.cn/xxgk/xxzc/index.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/中国石油大学（北京）_2.html",
+          "name": "北京本部",
+          "aliases": [
+            "北京校区"
+          ],
+          "prior_location": "北京市",
+          "address_review": "已核对校方地址并保留原文"
+        },
+        {
+          "location": "新疆维吾尔自治区克拉玛依市安定路355号",
+          "source": "https://www.cup.edu.cn/xxgk/xxzc/index.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/中国石油大学（北京）_2.html",
+          "name": "克拉玛依校区",
+          "prior_location": "新疆维吾尔自治区克拉玛依市",
+          "address_review": "已核对校方地址并保留原文"
+        }
+      ],
+      "main_campus": "北京本部",
+      "main_campus_source": "https://www.cup.edu.cn/xxgk/xxzc/index.htm"
+    },
+    "中国石油大学（华东）": {
+      "campuses": [
+        {
+          "location": "山东省青岛市黄岛区长江西路66号",
+          "source": "https://www.upc.edu.cn/",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/中国石油大学（华东）_1.html",
+          "name": "唐岛湾校区",
+          "prior_location": "山东省青岛市唐岛湾",
+          "address_review": "已核对校方地址并保留原文"
+        },
+        {
+          "location": "山东省青岛市黄岛区三沙路1006号",
+          "source": "https://www.upc.edu.cn/",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/中国石油大学（华东）_1.html",
+          "name": "古镇口校区",
+          "prior_location": "古镇口",
+          "address_review": "已核对校方地址并保留原文"
+        }
+      ]
+    },
+    "中国矿业大学": {
+      "campuses": [
+        {
+          "location": "江苏省徐州市大学路1号",
+          "source": "https://www.cumt.edu.cn/",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/中国矿业大学_2.html",
+          "name": "南湖校区",
+          "address_review": "本次补录校区地址"
+        }
+      ]
+    },
+    "中国矿业大学（北京）": {
+      "campuses": [
+        {
+          "location": "北京市海淀区学院路丁11号",
+          "source": "https://www.cumtb.edu.cn/xxgk/xxgk.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/中国矿业大学（北京）_1.html",
+          "name": "学院路校区",
+          "prior_location": "北京市海淀区学院路",
+          "address_review": "已核对校方地址并保留原文"
+        },
+        {
+          "location": "北京市昌平区沙河高教园区",
+          "source": "https://www.cumtb.edu.cn/xxgk/xxgk.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/中国矿业大学（北京）_1.html",
+          "name": "沙河校区",
+          "prior_location": "北京市昌平区沙河高教园区",
+          "address_review": "已有地址复核相符"
+        }
+      ]
+    },
+    "中国科学技术大学": {
+      "campuses": [
+        {
+          "location": "安徽省合肥市金寨路96号",
+          "source": "https://gradschool.ustc.edu.cn/article/3387",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/中国科学技术大学_核验_0ade4f24af.html",
+          "name": "东区",
+          "aliases": [
+            "东校区"
+          ],
+          "prior_location": "安徽省合肥市金寨路96号",
+          "address_review": "已有地址复核相符"
+        },
+        {
+          "location": "安徽省合肥市黄山路443号",
+          "source": "https://gradschool.ustc.edu.cn/article/3387",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/中国科学技术大学_核验_0ade4f24af.html",
+          "name": "西区",
+          "aliases": [
+            "西校区"
+          ],
+          "prior_location": "安徽省合肥市黄山路443号",
+          "address_review": "已有地址复核相符"
+        },
+        {
+          "location": "安徽省合肥市徽州大道1129号",
+          "source": "https://gradschool.ustc.edu.cn/article/3387",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/中国科学技术大学_核验_0ade4f24af.html",
+          "name": "南区",
+          "aliases": [
+            "南校区"
+          ],
+          "prior_location": "安徽省合肥市徽州大道1129号",
+          "address_review": "已有地址复核相符"
+        },
+        {
+          "location": "安徽省合肥市金寨路与黄山路交口",
+          "source": "https://gradschool.ustc.edu.cn/article/3387",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/中国科学技术大学_核验_0ade4f24af.html",
+          "name": "北区",
+          "aliases": [
+            "北校区"
+          ],
+          "prior_location": "安徽省合肥市金寨路与黄山路交口",
+          "address_review": "已有地址复核相符"
+        },
+        {
+          "location": "安徽省合肥市黄山路373号",
+          "source": "https://gradschool.ustc.edu.cn/article/3387",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/中国科学技术大学_核验_0ade4f24af.html",
+          "name": "中区",
+          "aliases": [
+            "中校区"
+          ],
+          "prior_location": "安徽省合肥市黄山路373号",
+          "address_review": "已有地址复核相符"
+        },
+        {
+          "location": "安徽省合肥市高新区复兴路100号",
+          "source": "https://gradschool.ustc.edu.cn/article/3387",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/中国科学技术大学_核验_0ade4f24af.html",
+          "name": "高新校区",
+          "prior_location": "安徽省合肥市高新区复兴路100号",
+          "address_review": "已有地址复核相符"
+        }
+      ]
+    },
+    "中国科学院大学": {
+      "campuses": [
+        {
+          "location": "北京市怀柔区雁栖湖东路1号",
+          "source": "https://www.ucas.ac.cn/",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/中国科学院大学_2.html",
+          "name": "雁栖湖校区",
+          "prior_location": "北京市",
+          "address_review": "已核对校方地址并保留原文"
+        },
+        {
+          "location": "北京市石景山区玉泉路19号甲",
+          "source": "https://www.ucas.ac.cn/",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/中国科学院大学_2.html",
+          "name": "玉泉路校区",
+          "prior_location": "北京市",
+          "address_review": "已核对校方地址并保留原文"
+        },
+        {
+          "location": "北京市海淀区中关村东路80号",
+          "source": "https://www.ucas.ac.cn/",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/中国科学院大学_2.html",
+          "name": "中关村校区",
+          "prior_location": "北京市",
+          "address_review": "已核对校方地址并保留原文"
+        },
+        {
+          "location": "北京市朝阳区大屯路甲3号",
+          "source": "https://www.ucas.ac.cn/",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/中国科学院大学_2.html",
+          "name": "奥运村校区",
+          "prior_location": "北京市",
+          "address_review": "已核对校方地址并保留原文"
+        }
+      ]
+    },
+    "中国美术学院": {
+      "campuses": [
+        {
+          "location": "浙江省杭州市上城区南山路218号",
+          "source": "https://www.caa.edu.cn/xy/lxwm1/nsxq.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/中国美术学院_核验_78695bbc97.html",
+          "name": "南山校区",
+          "prior_location": "杭州市上城区南山路218号",
+          "address_review": "已核对校方地址并保留原文"
+        },
+        {
+          "location": "浙江省杭州市西湖区转塘镇象山352号",
+          "source": "https://www.caa.edu.cn/xy/lxwm1/xsxq.htm",
+          "retrieved_on": "2026-12-02",
+          "name": "象山校区",
+          "prior_location": "杭州市西湖区转塘镇象山352号",
+          "address_review": "已核对校方地址并保留原文"
+        },
+        {
+          "location": "浙江省杭州市余杭区古墩路2849号",
+          "source": "https://www.caa.edu.cn/xy/lxwm1/lzxq.htm",
+          "retrieved_on": "2026-12-02",
+          "name": "良渚校区",
+          "prior_location": "杭州市余杭区良渚街道古墩路2849号",
+          "address_review": "已核对校方地址并保留原文"
+        },
+        {
+          "location": "浙江省杭州市萧山区溪东线湘湖金融小镇",
+          "source": "https://xac.caa.edu.cn/aqxy/3.htm",
+          "retrieved_on": "2026-12-02",
+          "name": "湘湖校区",
+          "aliases": [
+            "湘湖国学院"
+          ],
+          "prior_location": "杭州市湘湖",
+          "address_review": "已核对校方地址并保留原文"
+        },
+        {
+          "location": "上海市浦东新区张江开发区",
+          "source": "https://www.caa.edu.cn/info/29771/451912.htm",
+          "retrieved_on": "2026-12-02",
+          "name": "张江校区",
+          "prior_location": "上海市浦东张江开发区",
+          "address_review": "已核对校方地址并保留原文"
+        }
+      ]
+    },
+    "中国药科大学": {
+      "campuses": [
+        {
+          "location": "江苏省南京市鼓楼区童家巷24号",
+          "source": "https://www.cpu.edu.cn/xxgk_11458/list.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/中国药科大学_1.html",
+          "name": "玄武门校区",
+          "address_review": "本次补录校区地址"
+        },
+        {
+          "location": "江苏省南京市江宁区龙眠大道639号",
+          "source": "https://www.cpu.edu.cn/xxgk_11458/list.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/中国药科大学_1.html",
+          "name": "江宁校区",
+          "address_review": "本次补录校区地址"
+        }
+      ]
+    },
+    "中国音乐学院": {
+      "campuses": [],
+      "institution_address": {
+        "location": "北京市朝阳区安翔路1号",
+        "source": "https://cmj.ccmusic.edu.cn/zh/info/11923/",
+        "retrieved_on": "2026-12-02",
+        "source_file": "原网页/中国音乐学院_核验_cb201836fe.html"
+      }
+    },
+    "中央戏剧学院": {
+      "campuses": [
+        {
+          "location": "北京市东城区东棉花胡同39号",
+          "source": "https://www.chntheatre.edu.cn/cn/recruit/gong/detail/20035.html",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/中央戏剧学院_核验_7d980edd1e.html",
+          "name": "东城校区",
+          "address_review": "本次补录校区地址"
+        },
+        {
+          "location": "北京市昌平区宏福中路4号",
+          "source": "https://www.chntheatre.edu.cn/cn/recruit/gong/detail/20035.html",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/中央戏剧学院_核验_7d980edd1e.html",
+          "name": "昌平校区",
+          "address_review": "本次补录校区地址"
+        }
+      ]
+    },
+    "中央民族大学": {
+      "campuses": [
+        {
+          "location": "北京市海淀区中关村南大街27号",
+          "source": "https://www.muc.edu.cn/xxgk1.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/中央民族大学_1.html",
+          "name": "海淀校区",
+          "prior_location": "北京市海淀区中关村南大街27号",
+          "address_review": "已有地址复核相符"
+        },
+        {
+          "location": "北京市丰台区魏各庄路27号",
+          "source": "https://www.muc.edu.cn/xxgk1.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/中央民族大学_1.html",
+          "name": "丰台校区",
+          "prior_location": "北京市丰台区魏各庄路27号",
+          "address_review": "已有地址复核相符"
+        },
+        {
+          "location": "海南省陵水黎安国际教育创新试验区",
+          "source": "https://www.muc.edu.cn/xxgk1.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/中央民族大学_1.html",
+          "name": "海南校区",
+          "prior_location": "海南省陵水黎安国际教育创新试验区",
+          "address_review": "已有地址复核相符"
+        }
+      ]
+    },
+    "中央美术学院": {
+      "campuses": [
+        {
+          "location": "北京市朝阳区花家地南街8号",
+          "source": "https://www.cafa.edu.cn/st/2026/80233585.htm",
+          "retrieved_on": "2026-12-02",
+          "name": "望京校区",
+          "as_of": "2026年本科招生章程",
+          "address_review": "本次补录校区地址"
+        },
+        {
+          "location": "河北省三河市燕郊经济开发区燕顺路177号",
+          "source": "https://www.cafa.edu.cn/st/2026/80233585.htm",
+          "retrieved_on": "2026-12-02",
+          "name": "燕郊校区",
+          "as_of": "2026年本科招生章程",
+          "address_review": "本次补录校区地址"
+        },
+        {
+          "location": "上海市浦东新区临港新城环湖南二路1099号",
+          "source": "https://www.cafa.edu.cn/st/2026/80233585.htm",
+          "retrieved_on": "2026-12-02",
+          "name": "上海校区",
+          "as_of": "2026年本科招生章程",
+          "address_review": "本次补录校区地址"
+        }
+      ]
+    },
+    "中央财经大学": {
+      "campuses": [
+        {
+          "location": "北京市海淀区学院南路39号",
+          "source": "https://www.cufe.edu.cn/xxgk/xxjj.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/中央财经大学_1.html",
+          "name": "学院南路校区",
+          "address_review": "本次补录校区地址"
+        },
+        {
+          "location": "北京市昌平区顺沙路沙河段1号",
+          "source": "https://www.cufe.edu.cn/xxgk/xxjj.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/中央财经大学_1.html",
+          "name": "沙河校区",
+          "address_review": "本次补录校区地址"
+        }
+      ]
+    },
+    "中央音乐学院": {
+      "campuses": [],
+      "institution_address": {
+        "location": "北京市西城区鲍家街43号",
+        "source": "https://zhaoban.ccom.edu.cn/login",
+        "retrieved_on": "2026-12-02",
+        "source_file": "原网页/中央音乐学院_1.html"
+      }
+    },
+    "中山大学": {
+      "campuses": [
+        {
+          "location": "广东省广州市海珠区新港西路135号",
+          "source": "https://www.sysu.edu.cn/xxg/zdxq.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/中山大学_核验_c2781c28b8.html",
+          "name": "广州校区南校园",
+          "aliases": [
+            "南校园"
+          ],
+          "prior_location": "广州市海珠区新港西路135号",
+          "address_review": "已核对校方地址并保留原文"
+        },
+        {
+          "location": "广东省广州市越秀区中山二路74号",
+          "source": "https://www.sysu.edu.cn/xxg/zdxq.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/中山大学_核验_c2781c28b8.html",
+          "name": "广州校区北校园",
+          "aliases": [
+            "北校园"
+          ],
+          "prior_location": "广州市越秀区中山二路74号",
+          "address_review": "已核对校方地址并保留原文"
+        },
+        {
+          "location": "广东省广州市番禺区大学城外环东路132号",
+          "source": "https://www.sysu.edu.cn/xxg/zdxq.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/中山大学_核验_c2781c28b8.html",
+          "name": "广州校区东校园",
+          "aliases": [
+            "东校园"
+          ],
+          "prior_location": "广州市番禺区大学城外环东路132号",
+          "address_review": "已核对校方地址并保留原文"
+        },
+        {
+          "location": "广东省珠海市香洲区唐家湾",
+          "source": "https://www.sysu.edu.cn/xxg/zdxq.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/中山大学_核验_c2781c28b8.html",
+          "name": "珠海校区",
+          "prior_location": "珠海市香洲区唐家湾",
+          "address_review": "已核对校方地址并保留原文"
+        },
+        {
+          "location": "广东省深圳市光明区公常路66号",
+          "source": "https://www.sysu.edu.cn/xxg/zdxq.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/中山大学_核验_c2781c28b8.html",
+          "name": "深圳校区",
+          "prior_location": "深圳市光明区公常路66号",
+          "address_review": "已核对校方地址并保留原文"
+        }
+      ]
+    },
+    "云南大学": {
+      "campuses": [
+        {
+          "location": "云南省昆明市呈贡区大学城东外环南路",
+          "source": "https://www.ynu.edu.cn/xxgk/dxzc1.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/云南大学_2.html",
+          "name": "呈贡校区",
+          "aliases": [
+            "云南大学主校区"
+          ],
+          "prior_location": "昆明市",
+          "address_review": "已核对校方地址并保留原文"
+        },
+        {
+          "location": "云南省昆明市五华区翠湖北路2号",
+          "source": "https://www.ynu.edu.cn/xxgk/dxzc1.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/云南大学_2.html",
+          "name": "东陆校区",
+          "prior_location": "昆明市",
+          "address_review": "已核对校方地址并保留原文"
+        }
+      ],
+      "main_campus": "呈贡校区",
+      "main_campus_source": "https://www.ynu.edu.cn/xxgk/dxzc1.htm"
+    },
+    "兰州大学": {
+      "campuses": [
+        {
+          "location": "甘肃省兰州市天水南路222号",
+          "source": "https://fgc.lzu.edu.cn/fgcnew/upload/files/N20180703090904.pdf#page=3",
+          "retrieved_on": "2026-12-02",
+          "name": "城关校区",
+          "aliases": [
+            "校本部"
+          ],
+          "address_review": "本次补录校区地址"
+        },
+        {
+          "location": "甘肃省兰州市榆中县夏官营镇",
+          "source": "https://yuzhong.lzu.edu.cn/xiaoquzonglan/xiaoqugaikuang/2018/1227/213887.html",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/兰州大学_核验_3de1208f60.html",
+          "name": "榆中校区",
+          "address_review": "本次补录校区地址"
+        }
+      ]
+    },
+    "内蒙古大学": {
+      "campuses": [],
+      "institution_address": {
+        "location": "内蒙古自治区呼和浩特市大学西路235号",
+        "source": "https://www.imu.edu.cn/",
+        "retrieved_on": "2026-12-02",
+        "source_file": "原网页/内蒙古大学_1.html"
+      }
+    },
+    "北京中医药大学": {
+      "campuses": [
+        {
+          "location": "北京市朝阳区北三环东路11号",
+          "source": "https://www.bucm.edu.cn/",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/北京中医药大学_2.html",
+          "name": "和平街校区",
+          "prior_location": "北京市",
+          "address_review": "已核对校方地址并保留原文"
+        }
+      ]
+    },
+    "北京交通大学": {
+      "campuses": [
+        {
+          "location": "山东省威海市南海新区现代路69号",
+          "source": "https://bjtu.edu.cn/xxgkw/xxgk_xxgkml/jbxx/jbxx_zczd/zczd_gzzd/a804eb307d3940c786b2059a6047f6dc.htm",
+          "retrieved_on": "2026-12-02",
+          "name": "威海校区",
+          "address_review": "本次补录校区地址"
+        }
+      ],
+      "institution_address": {
+        "location": "北京市海淀区西直门外上园村3号",
+        "source": "https://www.bjtu.edu.cn/xxgk/xxzc/index.htm",
+        "retrieved_on": "2026-12-02"
+      }
+    },
+    "北京体育大学": {
+      "campuses": [],
+      "institution_address": {
+        "location": "北京市海淀区信息路48号",
+        "source": "https://www.bsu.edu.cn/xxgk/xxjj/index.htm",
+        "retrieved_on": "2026-12-02",
+        "source_file": "原网页/北京体育大学_1.html"
+      }
+    },
+    "北京化工大学": {
+      "campuses": [],
+      "institution_address": {
+        "location": "北京市朝阳区北三环东路15号",
+        "source": "https://www.buct.edu.cn/main.htm",
+        "retrieved_on": "2026-12-02",
+        "source_file": "原网页/北京化工大学_1.html"
+      }
+    },
+    "北京协和医学院": {
+      "campuses": [],
+      "institution_address": {
+        "location": "北京市东城区东单三条9号",
+        "source": "https://www.pumc.edu.cn/",
+        "retrieved_on": "2026-12-02",
+        "source_file": "原网页/北京协和医学院_1.html"
+      }
+    },
+    "北京外国语大学": {
+      "campuses": [],
+      "institution_address": {
+        "location": "北京市海淀区西三环北路2号、19号",
+        "source": "https://www.bfsu.edu.cn/xxgk/bwjj.htm",
+        "retrieved_on": "2026-12-02",
+        "source_file": "原网页/北京外国语大学_1.html"
+      }
+    },
+    "北京大学": {
+      "campuses": [
+        {
+          "location": "北京市海淀区颐和园路5号",
+          "source": "https://www.xsg.pku.edu.cn/campus.html",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/北京大学_核验_011c9015d2.html",
+          "name": "燕园校区（校本部）",
+          "aliases": [
+            "燕园校区",
+            "校本部"
+          ],
+          "prior_location": "北京市海淀区颐和园路5号",
+          "address_review": "已有地址复核相符"
+        },
+        {
+          "location": "北京市海淀区学院路38号",
+          "source": "https://www.xsg.pku.edu.cn/campus.html",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/北京大学_核验_011c9015d2.html",
+          "name": "医学部校区",
+          "prior_location": "北京市海淀区学院路38号",
+          "address_review": "已有地址复核相符"
+        },
+        {
+          "location": "北京市昌平区十三陵镇西山口村",
+          "source": "https://www.xsg.pku.edu.cn/campus.html",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/北京大学_核验_011c9015d2.html",
+          "name": "昌平新校区",
+          "prior_location": "北京市昌平区十三陵镇西山口村",
+          "address_review": "已有地址复核相符"
+        },
+        {
+          "location": "北京市大兴工业开发区金苑路24号",
+          "source": "https://www.xsg.pku.edu.cn/campus.html",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/北京大学_核验_011c9015d2.html",
+          "name": "大兴校区",
+          "address_review": "本次补录校区地址"
+        },
+        {
+          "location": "广东省深圳市南山区西丽镇丽水路深圳大学城",
+          "source": "https://www.xsg.pku.edu.cn/campus.html",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/北京大学_核验_011c9015d2.html",
+          "name": "深圳研究生院",
+          "address_review": "本次补录校区地址"
+        },
+        {
+          "location": "江苏省无锡市滨湖区雪浪街道大学城",
+          "source": "https://www.xsg.pku.edu.cn/campus.html",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/北京大学_核验_011c9015d2.html",
+          "name": "无锡校区",
+          "prior_location": "无锡市滨湖区雪浪街道大学城",
+          "address_review": "已核对校方地址并保留原文"
+        }
+      ],
+      "main_campus": "燕园校区（校本部）",
+      "main_campus_source": "https://www.xsg.pku.edu.cn/campus.html"
+    },
+    "北京工业大学": {
+      "campuses": [
+        {
+          "location": "北京市朝阳区平乐园100号",
+          "source": "https://www.bjut.edu.cn/xxgk/xxjj1.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/北京工业大学_1.html",
+          "name": "校本部",
+          "aliases": [
+            "平乐园校区"
+          ],
+          "address_review": "本次补录校区地址"
+        },
+        {
+          "location": "北京市通州区潞苑南大街89号",
+          "source": "https://www.bjut.edu.cn/xxgk/xxjj1.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/北京工业大学_1.html",
+          "name": "通州校区",
+          "address_review": "本次补录校区地址"
+        },
+        {
+          "location": "北京市朝阳区管庄西里20号",
+          "source": "https://www.bjut.edu.cn/xxgk/xxjj1.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/北京工业大学_1.html",
+          "name": "管庄校区",
+          "address_review": "本次补录校区地址"
+        },
+        {
+          "location": "北京市东城区永外琉璃井路41号",
+          "source": "https://www.bjut.edu.cn/xxgk/xxjj1.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/北京工业大学_1.html",
+          "name": "琉璃井校区",
+          "address_review": "本次补录校区地址"
+        }
+      ],
+      "main_campus": "校本部",
+      "main_campus_source": "https://www.bjut.edu.cn/xxgk/xxjj1.htm"
+    },
+    "北京师范大学": {
+      "campuses": [
+        {
+          "location": "北京市新街口外大街19号",
+          "source": "https://www.bnu.edu.cn/xxgk/xxjj/index.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/北京师范大学_1.html",
+          "name": "北京校区",
+          "prior_location": "北京市",
+          "address_review": "已核对校方地址并保留原文"
+        },
+        {
+          "location": "广东省珠海市香洲区唐家湾金凤路18号",
+          "source": "https://www.bnuzh.edu.cn/",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/北京师范大学_核验_4e611f27d8.html",
+          "name": "珠海校区",
+          "prior_location": "广东省珠海市",
+          "address_review": "已核对校方地址并保留原文"
+        }
+      ]
+    },
+    "北京师范大学（珠海校区）": {
+      "campuses": [
+        {
+          "location": "广东省珠海市香洲区唐家湾金凤路18号",
+          "source": "https://www.bnuzh.edu.cn/",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/北京师范大学（珠海校区）_1.html",
+          "name": "珠海校区",
+          "address_review": "本次补录校区地址"
+        }
+      ],
+      "institution_address": {
+        "location": "广东省珠海市香洲区唐家湾金凤路18号",
+        "source": "https://www.bnuzh.edu.cn/",
+        "retrieved_on": "2026-12-02",
+        "source_file": "原网页/北京师范大学（珠海校区）_1.html"
+      }
+    },
+    "北京林业大学": {
+      "campuses": [],
+      "institution_address": {
+        "location": "北京市海淀区清华东路35号",
+        "source": "https://www.bjfu.edu.cn/xxgk/xxjj/index.htm",
+        "retrieved_on": "2026-12-02",
+        "source_file": "原网页/北京林业大学_1.html"
+      }
+    },
+    "北京理工大学": {
+      "campuses": [
+        {
+          "location": "北京市海淀区中关村南大街5号",
+          "source": "https://www.bit.edu.cn/gbxxgk/xxzc_sjb/index.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/北京理工大学_3.html",
+          "name": "中关村校区",
+          "address_review": "本次补录校区地址"
+        }
+      ]
+    },
+    "北京科技大学": {
+      "campuses": [
+        {
+          "location": "北京市海淀区学院路30号",
+          "source": "https://www.ustb.edu.cn/",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/北京科技大学_2.html",
+          "name": "北京校区",
+          "aliases": [
+            "本部学院路校区",
+            "本部校区"
+          ],
+          "prior_location": "北京市海淀区学院路30号",
+          "address_review": "已有地址复核相符"
+        },
+        {
+          "location": "北京市朝阳区管庄北一里",
+          "source": "https://www.ustb.edu.cn/",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/北京科技大学_2.html",
+          "name": "管庄校区",
+          "address_review": "本次补录校区地址"
+        }
+      ],
+      "main_campus": "北京校区",
+      "main_campus_source": "https://www.ustb.edu.cn/"
+    },
+    "北京航空航天大学": {
+      "campuses": [
+        {
+          "location": "北京市海淀区学院路37号",
+          "source": "https://www.buaa.edu.cn/",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/北京航空航天大学_2.html",
+          "name": "学院路校区",
+          "prior_location": "北京市",
+          "address_review": "已核对校方地址并保留原文"
+        }
+      ]
+    },
+    "北京邮电大学": {
+      "campuses": [
+        {
+          "location": "北京市海淀区西土城路10号",
+          "source": "https://zsc.bupt.edu.cn/info/1016/1126.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/北京邮电大学_核验_d40d7b80c1.html",
+          "name": "西土城路校区",
+          "aliases": [
+            "西土城校区"
+          ],
+          "prior_location": "北京市海淀区西土城路10号",
+          "address_review": "已有地址复核相符"
+        },
+        {
+          "location": "北京市昌平区沙河高教园区",
+          "source": "https://zsc.bupt.edu.cn/info/1016/1126.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/北京邮电大学_核验_d40d7b80c1.html",
+          "name": "沙河校区",
+          "prior_location": "北京市昌平区沙河高教园区",
+          "address_review": "已有地址复核相符"
+        },
+        {
+          "location": "海南省陵水黎族自治县黎安国际教育创新试验区",
+          "source": "https://zsc.bupt.edu.cn/info/1016/1126.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/北京邮电大学_核验_d40d7b80c1.html",
+          "name": "海南校区",
+          "prior_location": "海南省陵水黎族自治县黎安国际教育创新试验区",
+          "address_review": "已有地址复核相符"
+        }
+      ]
+    },
+    "华东师范大学": {
+      "campuses": [
+        {
+          "location": "上海市闵行区东川路500号",
+          "source": "https://www.ecnu.edu.cn/wzcd/xxgk/xxzc.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/华东师范大学_2.html",
+          "name": "闵行校区",
+          "address_review": "本次补录校区地址"
+        },
+        {
+          "location": "上海市普陀区中山北路3663号",
+          "source": "https://www.ecnu.edu.cn/wzcd/xxgk/xxzc.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/华东师范大学_2.html",
+          "name": "普陀校区",
+          "address_review": "本次补录校区地址"
+        }
+      ]
+    },
+    "华东理工大学": {
+      "campuses": [],
+      "institution_address": {
+        "location": "上海市梅陇路130号",
+        "source": "https://www.ecust.edu.cn/577/list.htm",
+        "retrieved_on": "2026-12-02",
+        "source_file": "原网页/华东理工大学_1.html"
+      }
+    },
+    "华中农业大学": {
+      "campuses": [],
+      "institution_address": {
+        "location": "湖北省武汉市洪山区狮子山街1号",
+        "source": "https://news.hzau.edu.cn/sssj.htm",
+        "retrieved_on": "2026-12-02",
+        "source_file": "原网页/华中农业大学_1.html"
+      }
+    },
+    "华中师范大学": {
+      "campuses": [
+        {
+          "location": "湖北省武汉市洪山区珞喻路152号",
+          "source": "https://zs.ccnu.edu.cn/info/1006/11433.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/华中师范大学_核验_69664e3f24.html",
+          "name": "桂子山校区",
+          "as_of": "2026年本科招生章程",
+          "address_review": "本次补录校区地址"
+        },
+        {
+          "location": "湖北省武汉市黄陂区盘龙城经济开发区",
+          "source": "https://plc.ccnu.edu.cn/xqgk/xqgk.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/华中师范大学_核验_9100bb5c35.html",
+          "name": "盘龙城校区",
+          "notes": "校区建设指挥部公布的选址。",
+          "address_review": "本次补录校区地址"
+        }
+      ]
+    },
+    "华中科技大学": {
+      "campuses": [
+        {
+          "location": "湖北省武汉市洪山区珞喻路1037号",
+          "source": "https://www.hust.edu.cn/xxgk/xxzc.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/华中科技大学_2.html",
+          "name": "主校区",
+          "aliases": [
+            "校本部"
+          ],
+          "prior_location": "武汉市洪山区珞喻路1037号",
+          "address_review": "已核对校方地址并保留原文"
+        },
+        {
+          "location": "湖北省武汉市硚口区航空路13号",
+          "source": "https://www.hust.edu.cn/xxgk/xxzc.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/华中科技大学_2.html",
+          "name": "同济校区",
+          "prior_location": "武汉市硚口区航空路13号",
+          "address_review": "已核对校方地址并保留原文"
+        }
+      ],
+      "main_campus": "主校区",
+      "main_campus_source": "https://www.hust.edu.cn/xxgk/xxzc.htm"
+    },
+    "华侨大学": {
+      "campuses": [
+        {
+          "location": "福建省泉州市丰泽区城华北路269号",
+          "source": "https://www.hqu.edu.cn/hdgk/xxjj.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/华侨大学_1.html",
+          "name": "泉州校区",
+          "prior_location": "福建省泉州市",
+          "address_review": "已核对校方地址并保留原文"
+        },
+        {
+          "location": "福建省厦门市集美区集美大道668号",
+          "source": "https://www.hqu.edu.cn/hdgk/xxjj.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/华侨大学_1.html",
+          "name": "厦门校区",
+          "prior_location": "福建省厦门市",
+          "address_review": "已核对校方地址并保留原文"
+        }
+      ]
+    },
+    "华北电力大学": {
+      "campuses": [
+        {
+          "location": "北京市昌平区回龙观",
+          "source": "https://www.ncepu.edu.cn/xxgk/xxzc/index.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/华北电力大学_2.html",
+          "name": "北京校部",
+          "aliases": [
+            "北京校区"
+          ],
+          "prior_location": "北京市",
+          "address_review": "已核对校方地址并保留原文"
+        },
+        {
+          "location": "河北省保定市莲池区永华北大街619号",
+          "source": "https://www.ncepu.edu.cn/xxgk/xxzc/index.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/华北电力大学_2.html",
+          "name": "保定校区一校区",
+          "aliases": [
+            "保定一校区"
+          ],
+          "address_review": "本次补录校区地址"
+        },
+        {
+          "location": "河北省保定市莲池区华电路689号",
+          "source": "https://www.ncepu.edu.cn/xxgk/xxzc/index.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/华北电力大学_2.html",
+          "name": "保定校区二校区",
+          "aliases": [
+            "保定二校区"
+          ],
+          "address_review": "本次补录校区地址"
+        }
+      ],
+      "main_campus": "北京校部",
+      "main_campus_source": "https://www.ncepu.edu.cn/xxgk/xxzc/index.htm"
+    },
+    "华南农业大学": {
+      "campuses": [
+        {
+          "location": "广东省广州市天河区五山",
+          "source": "https://www.scau.edu.cn/",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/华南农业大学_1.html",
+          "name": "校本部",
+          "address_review": "本次补录校区地址"
+        }
+      ],
+      "main_campus": "校本部",
+      "main_campus_source": "https://www.scau.edu.cn/"
+    },
+    "华南师范大学": {
+      "campuses": [
+        {
+          "location": "广东省广州市天河区中山大道西55号",
+          "source": "https://www.scnu.edu.cn/",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/华南师范大学_2.html",
+          "name": "广州校区石牌校园",
+          "aliases": [
+            "石牌校园",
+            "石牌校区"
+          ],
+          "prior_location": "广州市天河区中山大道西55号",
+          "address_review": "已核对校方地址并保留原文"
+        },
+        {
+          "location": "广东省广州市番禺区广州大学城外环西路378号",
+          "source": "https://www.scnu.edu.cn/",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/华南师范大学_2.html",
+          "name": "广州校区大学城校园",
+          "aliases": [
+            "大学城校园",
+            "大学城校区"
+          ],
+          "prior_location": "广州市番禺区广州大学城外环西路378号",
+          "address_review": "已核对校方地址并保留原文"
+        },
+        {
+          "location": "广东省佛山市南海区狮山镇万锦路",
+          "source": "https://www.scnu.edu.cn/",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/华南师范大学_2.html",
+          "name": "佛山校区南海校园",
+          "aliases": [
+            "南海校园",
+            "南海校区"
+          ],
+          "prior_location": "佛山市南海区狮山镇万锦路",
+          "address_review": "已核对校方地址并保留原文"
+        },
+        {
+          "location": "广东省汕尾市城区香江大道西55号",
+          "source": "https://www.scnu.edu.cn/",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/华南师范大学_2.html",
+          "name": "汕尾校区滨海校园",
+          "aliases": [
+            "滨海校园",
+            "汕尾校区"
+          ],
+          "prior_location": "汕尾市城区香江大道西55号",
+          "address_review": "已核对校方地址并保留原文"
+        }
+      ]
+    },
+    "华南理工大学": {
+      "campuses": [
+        {
+          "location": "广东省广州市天河区五山路381号",
+          "source": "https://www2.scut.edu.cn/_upload/article/files/49/68/d3550f584d30aac6e9f56cf4ca23/b50238b8-7ba9-4c9d-b841-8970d8640109.pdf#page=4",
+          "retrieved_on": "2026-12-02",
+          "name": "五山校区",
+          "prior_location": "广州市天河区五山路381号",
+          "address_review": "已核对校方地址并保留原文"
+        },
+        {
+          "location": "广东省广州市番禺区广州大学城外环东路382号",
+          "source": "https://www2.scut.edu.cn/_upload/article/files/49/68/d3550f584d30aac6e9f56cf4ca23/b50238b8-7ba9-4c9d-b841-8970d8640109.pdf#page=4",
+          "retrieved_on": "2026-12-02",
+          "name": "大学城校区",
+          "prior_location": "广州市番禺区广州大学城外环东路382号",
+          "address_review": "已核对校方地址并保留原文"
+        },
+        {
+          "location": "广东省广州市番禺区兴业大道东777号",
+          "source": "https://www2.scut.edu.cn/_upload/article/files/49/68/d3550f584d30aac6e9f56cf4ca23/b50238b8-7ba9-4c9d-b841-8970d8640109.pdf#page=4",
+          "retrieved_on": "2026-12-02",
+          "name": "广州国际校区",
+          "prior_location": "广州市番禺区兴业大道东777号",
+          "address_review": "已核对校方地址并保留原文"
+        }
+      ]
+    },
+    "南京中医药大学": {
+      "campuses": [
+        {
+          "location": "江苏省南京市栖霞区仙林大道138号",
+          "source": "https://www.njucm.edu.cn/6731/list.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/南京中医药大学_1.html",
+          "name": "仙林校区",
+          "address_review": "本次补录校区地址"
+        },
+        {
+          "location": "江苏省南京市汉中路282号",
+          "source": "https://www.njucm.edu.cn/6731/list.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/南京中医药大学_1.html",
+          "name": "汉中门校区",
+          "address_review": "本次补录校区地址"
+        },
+        {
+          "location": "江苏省泰州市医药高新技术产业开发区匡时路6号",
+          "source": "https://www.njucm.edu.cn/6731/list.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/南京中医药大学_1.html",
+          "name": "泰州校区",
+          "prior_location": "江苏省泰州市",
+          "address_review": "已核对校方地址并保留原文"
+        }
+      ]
+    },
+    "南京信息工程大学": {
+      "campuses": [
+        {
+          "location": "江苏省南京市江北新区",
+          "source": "https://www.nuist.edu.cn/",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/南京信息工程大学_2.html",
+          "name": "主校区",
+          "prior_location": "江苏省南京市江北新区",
+          "address_review": "已有地址复核相符"
+        }
+      ],
+      "main_campus": "主校区",
+      "main_campus_source": "https://www.nuist.edu.cn/"
+    },
+    "南京农业大学": {
+      "campuses": [
+        {
+          "location": "江苏省南京市玄武区卫岗1号",
+          "source": "https://www.njau.edu.cn/xxjj_1033/list.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/南京农业大学_1.html",
+          "name": "卫岗校区",
+          "address_review": "本次补录校区地址"
+        },
+        {
+          "location": "江苏省南京市江北新区滨江大道666号",
+          "source": "https://www.njau.edu.cn/xxjj_1033/list.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/南京农业大学_1.html",
+          "name": "滨江校区",
+          "address_review": "本次补录校区地址"
+        },
+        {
+          "location": "江苏省南京市浦口区点将台路40号",
+          "source": "https://www.njau.edu.cn/xxjj_1033/list.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/南京农业大学_1.html",
+          "name": "浦口校区",
+          "address_review": "本次补录校区地址"
+        }
+      ]
+    },
+    "南京医科大学": {
+      "campuses": [
+        {
+          "location": "江苏省南京市江宁区龙眠大道101号",
+          "source": "https://www.njmu.edu.cn/538/list.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/南京医科大学_1.html",
+          "name": "江宁校区",
+          "address_review": "本次补录校区地址"
+        }
+      ]
+    },
+    "南京大学": {
+      "campuses": [
+        {
+          "location": "江苏省南京市栖霞区仙林大道163号",
+          "source": "https://gh.nju.edu.cn/_upload/article/files/8a/31/f26eabca472281f50ba7908a5ff8/f307c916-984b-455a-8c0c-ad04d285d66c.pdf#page=3",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/南京大学_核验_e69454082f.pdf",
+          "name": "仙林校区",
+          "prior_location": "江苏省南京市栖霞区仙林大道163号",
+          "address_review": "已有地址复核相符"
+        },
+        {
+          "location": "江苏省南京市鼓楼区汉口路22号",
+          "source": "https://www.nju.edu.cn/",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/南京大学_1.html",
+          "name": "鼓楼校区",
+          "prior_location": "江苏省南京市鼓楼区汉口路22号",
+          "address_review": "已有地址复核相符"
+        },
+        {
+          "location": "江苏省南京市浦口区学府路8号",
+          "source": "https://www.nju.edu.cn/",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/南京大学_1.html",
+          "name": "浦口校区",
+          "prior_location": "江苏省南京市浦口区学府路8号",
+          "address_review": "已有地址复核相符"
+        },
+        {
+          "location": "江苏省苏州市太湖大道1520号",
+          "source": "https://www.nju.edu.cn/",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/南京大学_1.html",
+          "name": "苏州校区",
+          "prior_location": "江苏省苏州市高新区太湖大道1520号",
+          "address_review": "已核对校方地址并保留原文"
+        }
+      ],
+      "main_campus": "仙林校区",
+      "main_campus_source": "https://gh.nju.edu.cn/_upload/article/files/8a/31/f26eabca472281f50ba7908a5ff8/f307c916-984b-455a-8c0c-ad04d285d66c.pdf#page=3"
+    },
+    "南京工业大学": {
+      "campuses": [
+        {
+          "location": "江苏省南京市江北新区浦珠南路30号",
+          "source": "https://www.njtech.edu.cn/xxgk/xxjj.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/南京工业大学_1.html",
+          "name": "江浦校区",
+          "prior_location": "江苏省南京市江北新区浦珠南路30号",
+          "address_review": "已有地址复核相符"
+        },
+        {
+          "location": "江苏省南京市鼓楼区新模范马路5号",
+          "source": "https://www.njtech.edu.cn/xxgk/xxjj.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/南京工业大学_1.html",
+          "name": "丁家桥校区",
+          "prior_location": "江苏省南京市鼓楼区新模范马路5号",
+          "address_review": "已有地址复核相符"
+        },
+        {
+          "location": "江苏省南京市鼓楼区中山北路200号",
+          "source": "https://www.njtech.edu.cn/xxgk/xxjj.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/南京工业大学_1.html",
+          "name": "虹桥校区",
+          "prior_location": "江苏省南京市鼓楼区中山北路200号",
+          "address_review": "已有地址复核相符"
+        }
+      ]
+    },
+    "南京师范大学": {
+      "campuses": [
+        {
+          "location": "江苏省南京市仙林大学城文苑路1号",
+          "source": "https://www.nnu.edu.cn/",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/南京师范大学_核验_892905855b.html",
+          "name": "仙林校区",
+          "address_review": "本次补录校区地址"
+        }
+      ]
+    },
+    "南京林业大学": {
+      "campuses": [
+        {
+          "location": "江苏省南京市玄武区龙蟠路159号",
+          "source": "https://zsb.njfu.edu.cn/zszx/zszx/20260527/i358708.html",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/南京林业大学_核验_f798ba1cfa.html",
+          "name": "南京新庄校区",
+          "aliases": [
+            "新庄校区"
+          ],
+          "as_of": "2026年普通本科招生章程",
+          "address_review": "本次补录校区地址"
+        },
+        {
+          "location": "江苏省南京市溧水区白马大道58号",
+          "source": "https://zsb.njfu.edu.cn/zszx/zszx/20260527/i358708.html",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/南京林业大学_核验_f798ba1cfa.html",
+          "name": "南京白马校区",
+          "aliases": [
+            "白马校区"
+          ],
+          "as_of": "2026年普通本科招生章程",
+          "address_review": "本次补录校区地址"
+        },
+        {
+          "location": "江苏省淮安市枚皋东路1号",
+          "source": "https://www.njfu.edu.cn/nlgk/xxzc/20261108/i366505.html",
+          "retrieved_on": "2026-12-02",
+          "name": "淮安校区",
+          "address_review": "本次补录校区地址"
+        }
+      ],
+      "main_campus": "南京新庄校区",
+      "main_campus_source": "https://zsb.njfu.edu.cn/zszx/zszx/20260527/i358708.html"
+    },
+    "南京理工大学": {
+      "campuses": [
+        {
+          "location": "江苏省南京市玄武区孝陵卫街200号",
+          "source": "https://zsb.njust.edu.cn/NanLiGongZSB/detail?id=1349",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/南京理工大学_核验_07881283b3.html",
+          "name": "钟山校区",
+          "aliases": [
+            "南京校区"
+          ],
+          "as_of": "2026年招生章程",
+          "address_review": "本次补录校区地址"
+        },
+        {
+          "location": "江苏省无锡市江阴市福星路8号",
+          "source": "https://zsb.njust.edu.cn/NanLiGongZSB/detail?id=1349",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/南京理工大学_核验_07881283b3.html",
+          "name": "江阴校区",
+          "as_of": "2026年招生章程",
+          "address_review": "本次补录校区地址"
+        }
+      ]
+    },
+    "南京航空航天大学": {
+      "campuses": [
+        {
+          "location": "江苏省南京市秦淮区御道街29号",
+          "source": "https://www.nuaa.edu.cn/",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/南京航空航天大学_1.html",
+          "name": "明故宫校区",
+          "address_review": "本次补录校区地址"
+        },
+        {
+          "location": "江苏省南京市江宁区将军大道29号",
+          "source": "https://www.nuaa.edu.cn/",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/南京航空航天大学_1.html",
+          "name": "将军路校区",
+          "address_review": "本次补录校区地址"
+        },
+        {
+          "location": "江苏省溧阳市滨河东路29号",
+          "source": "https://www.nuaa.edu.cn/",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/南京航空航天大学_1.html",
+          "name": "天目湖校区",
+          "address_review": "本次补录校区地址"
+        }
+      ]
+    },
+    "南京邮电大学": {
+      "campuses": [
+        {
+          "location": "江苏省南京市仙林大学城文苑路9号",
+          "source": "https://www.njupt.edu.cn/",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/南京邮电大学_1.html",
+          "name": "仙林校区",
+          "address_review": "本次补录校区地址"
+        },
+        {
+          "location": "江苏省南京市新模范马路66号",
+          "source": "https://www.njupt.edu.cn/",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/南京邮电大学_1.html",
+          "name": "三牌楼校区",
+          "address_review": "本次补录校区地址"
+        },
+        {
+          "location": "江苏省南京市龙蟠路177号",
+          "source": "https://www.njupt.edu.cn/",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/南京邮电大学_1.html",
+          "name": "锁金村校区",
+          "address_review": "本次补录校区地址"
+        }
+      ]
+    },
+    "南开大学": {
+      "campuses": [
+        {
+          "location": "天津市南开区卫津路94号",
+          "source": "https://www.nankai.edu.cn/162/list.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/南开大学_1.html",
+          "name": "八里台校区",
+          "prior_location": "天津市南开区卫津路94号",
+          "address_review": "已有地址复核相符"
+        },
+        {
+          "location": "天津市海河教育园区同砚路38号",
+          "source": "https://www.nankai.edu.cn/162/list.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/南开大学_1.html",
+          "name": "津南校区",
+          "prior_location": "天津海河教育园区同砚路38号",
+          "address_review": "已核对校方地址并保留原文"
+        },
+        {
+          "location": "天津市经济开发区宏达街23号",
+          "source": "https://www.nankai.edu.cn/162/list.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/南开大学_1.html",
+          "name": "泰达校区",
+          "prior_location": "天津经济开发区宏达街23号",
+          "address_review": "已核对校方地址并保留原文"
+        }
+      ]
+    },
+    "南方科技大学": {
+      "campuses": [],
+      "institution_address": {
+        "location": "广东省深圳市南山区学苑大道1088号",
+        "source": "https://www.sustech.edu.cn/zh/contact_us.html",
+        "retrieved_on": "2026-12-02",
+        "source_file": "原网页/南方科技大学_1.html"
+      }
+    },
+    "南昌大学": {
+      "campuses": [
+        {
+          "location": "江西省南昌市红谷滩区学府大道999号",
+          "source": "https://www.ncu.edu.cn/xxgk/xxzc.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/南昌大学_1.html",
+          "name": "前湖校区",
+          "prior_location": "南昌市",
+          "address_review": "已核对校方地址并保留原文"
+        }
+      ]
+    },
+    "南通大学": {
+      "campuses": [
+        {
+          "location": "江苏省南通市崇川区啬园路9号",
+          "source": "https://www.ntu.edu.cn/xxjj/list.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/南通大学_1.html",
+          "name": "啬园校区",
+          "prior_location": "江苏省南通市崇川区啬园路9号",
+          "address_review": "已有地址复核相符"
+        },
+        {
+          "location": "江苏省南通市崇川区启秀路19号",
+          "source": "https://www.ntu.edu.cn/xxjj/list.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/南通大学_1.html",
+          "name": "启秀校区",
+          "prior_location": "江苏省南通市崇川区启秀路19号",
+          "address_review": "已有地址复核相符"
+        },
+        {
+          "location": "江苏省启东市高新技术产业开发区南海路1号",
+          "source": "https://www.ntu.edu.cn/xxjj/list.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/南通大学_1.html",
+          "name": "启东校区",
+          "prior_location": "江苏省启东市高新技术产业开发区南海路1号",
+          "address_review": "已有地址复核相符"
+        }
+      ]
+    },
+    "厦门大学": {
+      "campuses": [
+        {
+          "location": "福建省厦门市思明区思明南路422号",
+          "source": "https://jjc.xmu.edu.cn/info/1012/1016.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/厦门大学_核验_ec63f5cf5b.html",
+          "name": "思明校区",
+          "address_review": "本次补录校区地址"
+        }
+      ],
+      "main_campus": "思明校区",
+      "main_campus_source": "https://jjc.xmu.edu.cn/info/1012/1016.htm"
+    },
+    "合肥工业大学": {
+      "campuses": [
+        {
+          "location": "安徽省合肥市包河区屯溪路193号",
+          "source": "https://www.hfut.edu.cn/xxgk/xxzc.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/合肥工业大学_2.html",
+          "name": "屯溪路校区",
+          "prior_location": "安徽省合肥市",
+          "address_review": "已核对校方地址并保留原文"
+        }
+      ]
+    },
+    "吉林大学": {
+      "campuses": [
+        {
+          "location": "吉林省长春市前进大街2699号",
+          "source": "https://gongkai.jlu.edu.cn/info/1028/14601.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/吉林大学_核验_4e7d8ff312.html",
+          "name": "前卫南区",
+          "aliases": [
+            "中心校区"
+          ],
+          "as_of": "2026年本科招生章程",
+          "address_review": "本次补录校区地址"
+        },
+        {
+          "location": "吉林省长春市解放大路2519号",
+          "source": "https://gongkai.jlu.edu.cn/info/1028/14601.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/吉林大学_核验_4e7d8ff312.html",
+          "name": "前卫北区",
+          "as_of": "2026年本科招生章程",
+          "address_review": "本次补录校区地址"
+        },
+        {
+          "location": "吉林省长春市人民大街5988号",
+          "source": "https://gongkai.jlu.edu.cn/info/1028/14601.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/吉林大学_核验_4e7d8ff312.html",
+          "name": "南岭校区",
+          "as_of": "2026年本科招生章程",
+          "address_review": "本次补录校区地址"
+        },
+        {
+          "location": "吉林省长春市西民主大街938号",
+          "source": "https://gongkai.jlu.edu.cn/info/1028/14601.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/吉林大学_核验_4e7d8ff312.html",
+          "name": "朝阳校区",
+          "as_of": "2026年本科招生章程",
+          "address_review": "本次补录校区地址"
+        },
+        {
+          "location": "吉林省长春市新民大街828号",
+          "source": "https://gongkai.jlu.edu.cn/info/1028/14601.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/吉林大学_核验_4e7d8ff312.html",
+          "name": "新民校区",
+          "as_of": "2026年本科招生章程",
+          "address_review": "本次补录校区地址"
+        },
+        {
+          "location": "吉林省长春市南湖大路5372号",
+          "source": "https://gongkai.jlu.edu.cn/info/1028/14601.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/吉林大学_核验_4e7d8ff312.html",
+          "name": "南湖校区",
+          "as_of": "2026年本科招生章程",
+          "address_review": "本次补录校区地址"
+        },
+        {
+          "location": "吉林省长春市西安大路5333号",
+          "source": "https://gongkai.jlu.edu.cn/info/1028/14601.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/吉林大学_核验_4e7d8ff312.html",
+          "name": "和平校区",
+          "as_of": "2026年本科招生章程",
+          "address_review": "本次补录校区地址"
+        }
+      ],
+      "institution_address": {
+        "location": "吉林省长春市前进大街2699号",
+        "source": "https://www.jlu.edu.cn/",
+        "retrieved_on": "2026-12-02",
+        "source_file": "原网页/吉林大学_1.html"
+      }
+    },
+    "同济大学": {
+      "campuses": [
+        {
+          "location": "上海市杨浦区四平路1239号",
+          "source": "https://www.tongji.edu.cn/xxgk1/xxzc.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/同济大学_1.html",
+          "name": "四平路校区",
+          "prior_location": "上海市杨浦区四平路1239号",
+          "address_review": "已有地址复核相符"
+        },
+        {
+          "location": "上海市普陀区真南路500号",
+          "source": "https://hx.tongji.edu.cn/",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/同济大学_2.html",
+          "name": "沪西校区",
+          "prior_location": "上海市普陀区真南路500号",
+          "address_review": "已有地址复核相符"
+        }
+      ]
+    },
+    "哈尔滨工业大学": {
+      "campuses": [
+        {
+          "location": "黑龙江省哈尔滨市南岗区西大直街92号",
+          "source": "https://zsb.hit.edu.cn/article/read/c6615f467530827fb19246dce601b931",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/哈尔滨工业大学_核验_8790723309.html",
+          "name": "校本部",
+          "aliases": [
+            "哈尔滨校本部",
+            "哈尔滨校区"
+          ],
+          "as_of": "2026年本科招生章程",
+          "prior_location": "黑龙江省哈尔滨市南岗区西大直街92号",
+          "address_review": "已有地址复核相符"
+        },
+        {
+          "location": "广东省深圳市南山区桃源街道深圳大学城",
+          "source": "https://www.hitsz.edu.cn/28/list.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/哈尔滨工业大学_核验_975085d950.html",
+          "name": "深圳校区",
+          "prior_location": "广东省深圳市南山区桃源街道深圳大学城",
+          "address_review": "已有地址复核相符"
+        },
+        {
+          "location": "山东省威海市",
+          "source": "https://zsb.hit.edu.cn/article/read/c6615f467530827fb19246dce601b931",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/哈尔滨工业大学_核验_8790723309.html",
+          "name": "威海校区",
+          "as_of": "2026年本科招生章程",
+          "prior_location": "山东省威海市",
+          "address_review": "已有地址复核相符"
+        },
+        {
+          "location": "黑龙江省哈尔滨市南岗区黄河路73号",
+          "source": "https://hitgs.hit.edu.cn/2026/0727/c17352a398444/page.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/哈尔滨工业大学_核验_ae56ee58d5.html",
+          "name": "哈尔滨二校区",
+          "aliases": [
+            "二校区"
+          ],
+          "as_of": "2026年秋季入学须知",
+          "address_review": "本次补录校区地址"
+        }
+      ],
+      "main_campus": "校本部",
+      "main_campus_source": "https://zsb.hit.edu.cn/article/read/c6615f467530827fb19246dce601b931"
+    },
+    "哈尔滨工程大学": {
+      "campuses": [],
+      "institution_address": {
+        "location": "黑龙江省哈尔滨市南岗区南通大街145号",
+        "source": "https://www.hrbeu.edu.cn/xxgk/xxjj1.htm",
+        "retrieved_on": "2026-12-02",
+        "source_file": "原网页/哈尔滨工程大学_1.html"
+      }
+    },
+    "四川农业大学": {
+      "campuses": [
+        {
+          "location": "四川省雅安市雨城区新康路46号",
+          "source": "https://www.sicau.edu.cn/xxgk/dxzc.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/四川农业大学_2.html",
+          "name": "雅安校区",
+          "address_review": "本次补录校区地址"
+        }
+      ]
+    },
+    "四川大学": {
+      "campuses": [
+        {
+          "location": "四川省成都市武侯区一环路南一段24号",
+          "source": "https://www.scu.edu.cn/xxgk/xxjj.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/四川大学_1.html",
+          "name": "望江校区",
+          "prior_location": "成都市武侯区一环路南一段24号",
+          "address_review": "已核对校方地址并保留原文"
+        },
+        {
+          "location": "四川省成都市武侯区人民南路三段17号",
+          "source": "https://www.scu.edu.cn/xxgk/xxjj.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/四川大学_1.html",
+          "name": "华西校区",
+          "prior_location": "成都市武侯区人民南路三段17号",
+          "address_review": "已核对校方地址并保留原文"
+        },
+        {
+          "location": "四川省成都市双流区川大路2号",
+          "source": "https://www.scu.edu.cn/xxgk/xxjj.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/四川大学_1.html",
+          "name": "江安校区",
+          "prior_location": "成都市双流区川大路2号",
+          "address_review": "已核对校方地址并保留原文"
+        },
+        {
+          "location": "四川省眉山市东坡区川大北路1号",
+          "source": "https://www.scu.edu.cn/xxgk/xxjj.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/四川大学_1.html",
+          "name": "眉山校区",
+          "prior_location": "眉山市东坡区川大北路1号",
+          "address_review": "已核对校方地址并保留原文"
+        }
+      ]
+    },
+    "国防科技大学": {
+      "campuses": [
+        {
+          "location": "湖南省长沙市开福区福元路1号",
+          "source": "https://www.nudt.edu.cn/xwgg/tzgg/bd6dc7e5668e4c5887eabb8ce89b055d.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/国防科技大学_核验_98b6fbfb58.html",
+          "name": "长沙校区",
+          "as_of": "2026级报到指南",
+          "notes": "2026级新生公开报到地址。",
+          "address_review": "本次补录校区地址"
+        },
+        {
+          "location": "江苏省南京市雨花台区凤集大道1号",
+          "source": "https://www.nudt.edu.cn/xwgg/tzgg/bd6dc7e5668e4c5887eabb8ce89b055d.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/国防科技大学_核验_98b6fbfb58.html",
+          "name": "南京校区",
+          "as_of": "2026级报到指南",
+          "notes": "2026级新生公开报到地址。",
+          "address_review": "本次补录校区地址"
+        }
+      ]
+    },
+    "复旦大学": {
+      "campuses": [
+        {
+          "location": "上海市杨浦区邯郸路220号",
+          "source": "https://www.fudan.edu.cn/2025/0630/c24a146130/page.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/复旦大学_核验_1e5459641f.html",
+          "name": "邯郸校区",
+          "aliases": [
+            "校本部"
+          ],
+          "prior_location": "上海市杨浦区邯郸路220号",
+          "address_review": "已有地址复核相符"
+        },
+        {
+          "location": "上海市杨浦区淞沪路2005号",
+          "source": "https://news.fudan.edu.cn/2024/0812/c31a141805/page.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/复旦大学_核验_3eec78ac4f.html",
+          "name": "江湾校区",
+          "prior_location": "上海市杨浦区淞沪路2005号",
+          "address_review": "已有地址复核相符"
+        },
+        {
+          "location": "上海市徐汇区医学院路138号",
+          "source": "https://www.fudan.edu.cn/2025/0630/c24a146130/page.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/复旦大学_核验_1e5459641f.html",
+          "name": "枫林校区",
+          "notes": "东安路130号为校方另列的入口地址。",
+          "prior_location": "上海市徐汇区医学院路138号",
+          "address_review": "已有地址复核相符"
+        },
+        {
+          "location": "上海市浦东新区张衡路825号",
+          "source": "https://news.fudan.edu.cn/2024/0812/c31a141805/page.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/复旦大学_核验_3eec78ac4f.html",
+          "name": "张江校区",
+          "prior_location": "上海市浦东新区张衡路825号",
+          "address_review": "已有地址复核相符"
+        }
+      ],
+      "main_campus": "邯郸校区",
+      "main_campus_source": "https://www.fudan.edu.cn/2025/0630/c24a146130/page.htm"
+    },
+    "外交学院": {
+      "campuses": [
+        {
+          "location": "北京市西城区展览馆路24号",
+          "source": "https://www.cfau.edu.cn/",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/外交学院_1.html",
+          "name": "展览馆校区",
+          "address_review": "本次补录校区地址"
+        },
+        {
+          "location": "北京市昌平区沙河高教园区",
+          "source": "https://www.cfau.edu.cn/",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/外交学院_1.html",
+          "name": "沙河校区",
+          "address_review": "本次补录校区地址"
+        }
+      ]
+    },
+    "大连海事大学": {
+      "campuses": [],
+      "institution_address": {
+        "location": "辽宁省大连市凌海路1号",
+        "source": "https://www.dlmu.edu.cn/wzsy/xxgk/xxzc.htm",
+        "retrieved_on": "2026-12-02",
+        "source_file": "原网页/大连海事大学_2.html"
+      }
+    },
+    "大连理工大学": {
+      "campuses": [
+        {
+          "location": "辽宁省大连市甘井子区凌工路2号",
+          "source": "https://www.dlut.edu.cn/xxgk/xxjj.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/大连理工大学_1.html",
+          "name": "凌水主校区",
+          "aliases": [
+            "大连凌水主校区"
+          ],
+          "prior_location": "辽宁省大连市",
+          "address_review": "已核对校方地址并保留原文"
+        },
+        {
+          "location": "辽宁省大连市西岗区一二九街2号",
+          "source": "https://www.dlut.edu.cn/xxgk/xxjj.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/大连理工大学_1.html",
+          "name": "一二九校区",
+          "prior_location": "辽宁省大连市",
+          "address_review": "已核对校方地址并保留原文"
+        },
+        {
+          "location": "辽宁省大连市金普新区图强路321号",
+          "source": "https://www.dlut.edu.cn/xxgk/xxjj.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/大连理工大学_1.html",
+          "name": "开发区校区",
+          "prior_location": "辽宁省大连市",
+          "address_review": "已核对校方地址并保留原文"
+        },
+        {
+          "location": "辽宁省盘锦市辽东湾新区大工路2号",
+          "source": "https://www.dlut.edu.cn/xxgk/xxjj.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/大连理工大学_1.html",
+          "name": "盘锦校区",
+          "prior_location": "辽宁省盘锦市",
+          "address_review": "已核对校方地址并保留原文"
+        }
+      ],
+      "main_campus": "凌水主校区",
+      "main_campus_source": "https://www.dlut.edu.cn/xxgk/xxjj.htm"
+    },
+    "天津中医药大学": {
+      "campuses": [
+        {
+          "location": "天津市静海区团泊新城西区鄱阳湖路10号",
+          "source": "https://www.tjutcm.edu.cn/tzgk/xxgk.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/天津中医药大学_1.html",
+          "name": "静海团泊校区",
+          "aliases": [
+            "团泊校区"
+          ],
+          "address_review": "本次补录校区地址"
+        }
+      ]
+    },
+    "天津医科大学": {
+      "campuses": [
+        {
+          "location": "天津市和平区气象台路22号",
+          "source": "https://www.tmu.edu.cn/_upload/article/files/e6/1c/21758aae4549b32aec22d3076a92/0e87f869-d78b-4459-a78c-8c2e00fc95cb.pdf#page=12",
+          "retrieved_on": "2026-12-02",
+          "name": "气象台路校区",
+          "aliases": [
+            "校本部"
+          ],
+          "address_review": "本次补录校区地址"
+        },
+        {
+          "location": "天津市河西区广东路1号",
+          "source": "https://www.tj.gov.cn/zwgk/ggqsydwxxgk/jy/ptbkgx/202409/t20240923_6736601.html",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/天津医科大学_核验_1860f357cf.html",
+          "name": "广东路校区",
+          "address_review": "本次补录校区地址"
+        }
+      ],
+      "main_campus": "气象台路校区",
+      "main_campus_source": "https://www.tmu.edu.cn/_upload/article/files/e6/1c/21758aae4549b32aec22d3076a92/0e87f869-d78b-4459-a78c-8c2e00fc95cb.pdf#page=12"
+    },
+    "天津大学": {
+      "campuses": [
+        {
+          "location": "天津市南开区卫津路92号",
+          "source": "https://www.tju.edu.cn/tdgk/xxjj.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/天津大学_1.html",
+          "name": "卫津路校区",
+          "prior_location": "天津市南开区卫津路92号",
+          "address_review": "已有地址复核相符"
+        }
+      ]
+    },
+    "天津工业大学": {
+      "campuses": [],
+      "institution_address": {
+        "location": "天津市西青区宾水西道399号",
+        "source": "https://fgc.tiangong.edu.cn/2024/0321/c434a92641/page.htm",
+        "retrieved_on": "2026-12-02",
+        "source_file": "原网页/天津工业大学_核验_d321a351c5.html"
+      }
+    },
+    "太原理工大学": {
+      "campuses": [
+        {
+          "location": "山西省太原市万柏林区迎泽西大街79号",
+          "source": "https://www.tyut.edu.cn/xxgk1/xxjj.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/太原理工大学_1.html",
+          "name": "迎西校区",
+          "address_review": "本次补录校区地址"
+        },
+        {
+          "location": "山西省晋中市榆次区大学街209号",
+          "source": "https://www.tyut.edu.cn/xxgk1/xxjj.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/太原理工大学_1.html",
+          "name": "明向校区",
+          "address_review": "本次补录校区地址"
+        }
+      ]
+    },
+    "宁夏大学": {
+      "campuses": [],
+      "institution_address": {
+        "location": "宁夏回族自治区银川市西夏区贺兰山西路489号",
+        "source": "https://www.nxu.edu.cn/xxgk/ndjj.htm",
+        "retrieved_on": "2026-12-02",
+        "source_file": "原网页/宁夏大学_1.html"
+      }
+    },
+    "宁波大学": {
+      "campuses": [
+        {
+          "location": "浙江省宁波市江北区风华路818号",
+          "source": "https://www.nbu.edu.cn/xxgk/ndjj.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/宁波大学_1.html",
+          "name": "主校区",
+          "prior_location": "宁波市江北区风华路818号",
+          "address_review": "已核对校方地址并保留原文"
+        },
+        {
+          "location": "浙江省宁波市北仑区梅山街道七星南路169号",
+          "source": "https://www.nbu.edu.cn/xxgk/ndjj.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/宁波大学_1.html",
+          "name": "梅山校区",
+          "prior_location": "宁波市北仑区梅山街道七星南路169号",
+          "address_review": "已核对校方地址并保留原文"
+        }
+      ],
+      "main_campus": "主校区",
+      "main_campus_source": "https://www.nbu.edu.cn/xxgk/ndjj.htm"
+    },
+    "安徽农业大学": {
+      "campuses": [],
+      "institution_address": {
+        "location": "安徽省合肥市蜀山区长江西路130号",
+        "source": "https://www.ahau.edu.cn/xxgk/xxzc.htm",
+        "retrieved_on": "2026-12-02",
+        "source_file": "原网页/安徽农业大学_2.html"
+      }
+    },
+    "安徽大学": {
+      "campuses": [
+        {
+          "location": "安徽省合肥市经济技术开发区九龙路111号",
+          "source": "https://www.ahu.edu.cn/",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/安徽大学_1.html",
+          "name": "磬苑校区",
+          "address_review": "本次补录校区地址"
+        },
+        {
+          "location": "安徽省合肥市肥西路3号",
+          "source": "https://www.ahu.edu.cn/",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/安徽大学_1.html",
+          "name": "龙河校区",
+          "address_review": "本次补录校区地址"
+        }
+      ]
+    },
+    "安徽师范大学": {
+      "campuses": [
+        {
+          "location": "安徽省芜湖市北京中路2号",
+          "source": "https://www.ahnu.edu.cn/xxgk.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/安徽师范大学_1.html",
+          "name": "赭山校区",
+          "address_review": "本次补录校区地址"
+        },
+        {
+          "location": "安徽省芜湖市九华南路189号",
+          "source": "https://www.ahnu.edu.cn/xxgk.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/安徽师范大学_1.html",
+          "name": "花津校区",
+          "address_review": "本次补录校区地址"
+        },
+        {
+          "location": "安徽省芜湖市九华北路171号",
+          "source": "https://www.ahnu.edu.cn/xxgk.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/安徽师范大学_1.html",
+          "name": "天门山校区",
+          "address_review": "本次补录校区地址"
+        }
+      ]
+    },
+    "对外经济贸易大学": {
+      "campuses": [],
+      "institution_address": {
+        "location": "北京市朝阳区惠新东街10号",
+        "source": "https://www.uibe.edu.cn/xxgk/xxjj/index.htm",
+        "retrieved_on": "2026-12-02",
+        "source_file": "原网页/对外经济贸易大学_1.html"
+      }
+    },
+    "山东农业大学": {
+      "campuses": [
+        {
+          "location": "山东省泰安市泰山区岱宗大街61号",
+          "source": "https://www.sdau.edu.cn/6/list.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/山东农业大学_1.html",
+          "name": "岱宗校区",
+          "address_review": "本次补录校区地址"
+        },
+        {
+          "location": "山东省泰安市泰山区泮河大街7号",
+          "source": "https://www.sdau.edu.cn/6/list.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/山东农业大学_1.html",
+          "name": "泮河校区",
+          "address_review": "本次补录校区地址"
+        }
+      ]
+    },
+    "山东大学": {
+      "campuses": [
+        {
+          "location": "山东省济南市山大南路27号",
+          "source": "https://www.sdu.edu.cn/",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/山东大学_1.html",
+          "name": "中心校区",
+          "prior_location": "济南市山大南路27号",
+          "address_review": "已核对校方地址并保留原文"
+        },
+        {
+          "location": "山东省威海市文化西路180号",
+          "source": "https://www.wh.sdu.edu.cn/",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/山东大学_2.html",
+          "name": "威海校区",
+          "prior_location": "威海市文化西路180号",
+          "address_review": "已核对校方地址并保留原文"
+        },
+        {
+          "location": "山东省青岛市即墨区滨海路72号",
+          "source": "https://www.qdxq.sdu.edu.cn/",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/山东大学_4.html",
+          "name": "青岛校区",
+          "prior_location": "青岛市即墨区滨海路72号",
+          "address_review": "已核对校方地址并保留原文"
+        }
+      ]
+    },
+    "山东师范大学": {
+      "campuses": [
+        {
+          "location": "山东省济南市历下区文化东路88号",
+          "source": "http://www.sdnu.edu.cn/overview/introduction.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/山东师范大学_1.html",
+          "name": "千佛山校区",
+          "prior_location": "济南市",
+          "address_review": "已核对校方地址并保留原文"
+        },
+        {
+          "location": "山东省济南市长清区大学科技园大学路1号",
+          "source": "http://www.sdnu.edu.cn/overview/introduction.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/山东师范大学_1.html",
+          "name": "长清湖校区",
+          "prior_location": "济南市",
+          "address_review": "已核对校方地址并保留原文"
+        }
+      ]
+    },
+    "山东科技大学": {
+      "campuses": [
+        {
+          "location": "山东省泰安市泰山区岱宗大街223号",
+          "source": "https://taxq.sdust.edu.cn/",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/山东科技大学_2.html",
+          "name": "泰安校区东校园",
+          "address_review": "本次补录校区地址"
+        },
+        {
+          "location": "山东省泰安市岱岳区凤凰路79号",
+          "source": "https://taxq.sdust.edu.cn/",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/山东科技大学_2.html",
+          "name": "泰安校区西校园",
+          "address_review": "本次补录校区地址"
+        }
+      ]
+    },
+    "山西大学": {
+      "campuses": [
+        {
+          "location": "山西省太原市坞城路92号",
+          "source": "https://www.sxu.edu.cn/xxgk/xxjj/index.html",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/山西大学_1.html",
+          "name": "坞城校区",
+          "address_review": "本次补录校区地址"
+        }
+      ]
+    },
+    "广东工业大学": {
+      "campuses": [
+        {
+          "location": "广东省广州市番禺区广州大学城外环西路100号",
+          "source": "https://xxgk.gdut.edu.cn/__local/6/EE/2B/6D64DDF8C89AB6FC9FF71C9E3D7_0DDC9DCB_61892.pdf#page=2",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/广东工业大学_核验_d1d695ed6a.pdf",
+          "name": "大学城校区",
+          "aliases": [
+            "校本部",
+            "主校区"
+          ],
+          "prior_location": "广州市番禺区小谷围街广州大学城外环西路100号",
+          "address_review": "已核对校方地址并保留原文"
+        },
+        {
+          "location": "广东省广州市越秀区东风东路729号",
+          "source": "https://xxgk.gdut.edu.cn/__local/6/EE/2B/6D64DDF8C89AB6FC9FF71C9E3D7_0DDC9DCB_61892.pdf#page=2",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/广东工业大学_核验_d1d695ed6a.pdf",
+          "name": "东风路校区",
+          "prior_location": "广州市越秀区东风东路729号",
+          "address_review": "已核对校方地址并保留原文"
+        },
+        {
+          "location": "广东省广州市天河区龙洞街迎龙路161号",
+          "source": "https://xxgk.gdut.edu.cn/__local/6/EE/2B/6D64DDF8C89AB6FC9FF71C9E3D7_0DDC9DCB_61892.pdf#page=2",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/广东工业大学_核验_d1d695ed6a.pdf",
+          "name": "龙洞校区",
+          "prior_location": "广州市天河区龙洞街迎龙路161号",
+          "address_review": "已核对校方地址并保留原文"
+        },
+        {
+          "location": "广东省广州市番禺区钟村街市广路钟三路段11号",
+          "source": "https://xxgk.gdut.edu.cn/__local/6/EE/2B/6D64DDF8C89AB6FC9FF71C9E3D7_0DDC9DCB_61892.pdf#page=2",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/广东工业大学_核验_d1d695ed6a.pdf",
+          "name": "番禺校区",
+          "prior_location": "广州市番禺区钟村街市广路钟三路段11号",
+          "address_review": "已核对校方地址并保留原文"
+        },
+        {
+          "location": "广东省广州市天河区先烈东路131号",
+          "source": "https://xxgk.gdut.edu.cn/__local/6/EE/2B/6D64DDF8C89AB6FC9FF71C9E3D7_0DDC9DCB_61892.pdf#page=2",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/广东工业大学_核验_d1d695ed6a.pdf",
+          "name": "沙河校区",
+          "prior_location": "广州市天河区先烈东路131号",
+          "address_review": "已核对校方地址并保留原文"
+        },
+        {
+          "location": "广东省揭阳市粤东新城大学路1号",
+          "source": "https://zsb.gdut.edu.cn/info/1144/4750.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/广东工业大学_核验_0a42b5a140.html",
+          "name": "揭阳校区",
+          "as_of": "2026年夏季高考招生章程",
+          "prior_location": "揭阳市粤东新城大学路1号",
+          "address_review": "已核对校方地址并保留原文"
+        }
+      ],
+      "main_campus": "大学城校区",
+      "main_campus_source": "https://xxgk.gdut.edu.cn/__local/6/EE/2B/6D64DDF8C89AB6FC9FF71C9E3D7_0DDC9DCB_61892.pdf#page=2"
+    },
+    "广东白云学院": {
+      "campuses": [
+        {
+          "location": "广东省广州市白云区钟落潭镇九佛西路280号",
+          "source": "https://www.baiyunu.edu.cn/xxgk/jtzn/lxlx.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/广东白云学院_2.html",
+          "name": "北校区",
+          "address_review": "本次补录校区地址"
+        },
+        {
+          "location": "广东省广州市白云区江高镇学苑路1号",
+          "source": "https://www.baiyunu.edu.cn/xxgk/jtzn/lxlx.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/广东白云学院_2.html",
+          "name": "西校区",
+          "address_review": "本次补录校区地址"
+        }
+      ]
+    },
+    "广州中医药大学": {
+      "campuses": [
+        {
+          "location": "广东省广州市番禺区大学城外环东路232号",
+          "source": "https://www.gzucm.edu.cn/xxgk/xxjj.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/广州中医药大学_1.html",
+          "name": "大学城校区",
+          "address_review": "本次补录校区地址"
+        },
+        {
+          "location": "广东省广州市白云区机场路12号",
+          "source": "https://www.gzucm.edu.cn/xxgk/xxjj.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/广州中医药大学_1.html",
+          "name": "三元里校区",
+          "prior_location": "广州市白云区机场路12号",
+          "address_review": "已核对校方地址并保留原文"
+        }
+      ]
+    },
+    "广州医科大学": {
+      "campuses": [
+        {
+          "location": "广东省广州市番禺区新造镇新造路1号",
+          "source": "https://www.gzhmu.edu.cn/xxgk/xxjj.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/广州医科大学_1.html",
+          "name": "番禺校区",
+          "prior_location": "广州市番禺区新造镇新造路1号",
+          "address_review": "已核对校方地址并保留原文"
+        },
+        {
+          "location": "广东省广州市越秀区东风西路195号",
+          "source": "https://www.gzhmu.edu.cn/xxgk/xxjj.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/广州医科大学_1.html",
+          "name": "越秀校区",
+          "prior_location": "广州市越秀区东风西路195号",
+          "address_review": "已核对校方地址并保留原文"
+        }
+      ]
+    },
+    "广州城市理工学院": {
+      "campuses": [],
+      "institution_address": {
+        "location": "广东省广州市花都区学府路一号",
+        "source": "https://www.gcut.edu.cn/",
+        "retrieved_on": "2026-12-02",
+        "source_file": "原网页/广州城市理工学院_1.html"
+      }
+    },
+    "广州大学": {
+      "campuses": [
+        {
+          "location": "广东省广州市番禺区大学城外环西路230号",
+          "source": "https://zsjy.gzhu.edu.cn/lxwm/xxlxfs.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/广州大学_4.html",
+          "name": "大学城校区",
+          "prior_location": "广州市番禺区大学城外环西路230号",
+          "address_review": "已核对校方地址并保留原文"
+        }
+      ]
+    },
+    "广州新华学院": {
+      "campuses": [
+        {
+          "location": "广东省广州市天河区华美路19号",
+          "source": "https://www.xhsysu.edu.cn/",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/广州新华学院_1.html",
+          "name": "广州校区",
+          "prior_location": "广州市天河区华美路19号",
+          "address_review": "已核对校方地址并保留原文"
+        },
+        {
+          "location": "广东省东莞市麻涌镇沿江西路248号",
+          "source": "https://zsb.xhsysu.edu.cn/info/1008/4692.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/广州新华学院_核验_2598465e2f.html",
+          "name": "东莞校区",
+          "as_of": "2026年招生章程",
+          "prior_location": "东莞市麻涌镇沿江西路248号",
+          "address_review": "已核对校方地址并保留原文"
+        }
+      ]
+    },
+    "广西大学": {
+      "campuses": [],
+      "institution_address": {
+        "location": "广西壮族自治区南宁市大学东路100号",
+        "source": "https://zs.gxu.edu.cn/info/1222/2243.htm",
+        "retrieved_on": "2026-12-02",
+        "source_file": "原网页/广西大学_核验_4476cc998a.html"
+      }
+    },
+    "广西师范大学": {
+      "campuses": [
+        {
+          "location": "广西壮族自治区桂林市秀峰区王城1号",
+          "source": "https://www.gxnu.edu.cn/1353/list.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/广西师范大学_1.html",
+          "name": "王城校区",
+          "address_review": "本次补录校区地址"
+        },
+        {
+          "location": "广西壮族自治区桂林市七星区育才路15号",
+          "source": "https://www.gxnu.edu.cn/1353/list.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/广西师范大学_1.html",
+          "name": "育才校区",
+          "address_review": "本次补录校区地址"
+        },
+        {
+          "location": "广西壮族自治区桂林市雁山区雁中路1号",
+          "source": "https://www.gxnu.edu.cn/1353/list.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/广西师范大学_1.html",
+          "name": "雁山校区",
+          "address_review": "本次补录校区地址"
+        }
+      ]
+    },
+    "延边大学": {
+      "campuses": [],
+      "institution_address": {
+        "location": "吉林省延吉市公园路977号",
+        "source": "https://www.ybu.edu.cn/",
+        "retrieved_on": "2026-12-02",
+        "source_file": "原网页/延边大学_1.html"
+      }
+    },
+    "成都中医药大学": {
+      "campuses": [
+        {
+          "location": "四川省成都市温江区柳台大道1166号",
+          "source": "https://zs.cdutcm.edu.cn/Homecdutcm/Detail?id=1635",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/成都中医药大学_核验_755f20e252.html",
+          "name": "温江校区",
+          "aliases": [
+            "温江主校区"
+          ],
+          "address_review": "本次补录校区地址"
+        },
+        {
+          "location": "四川省成都市金牛区十二桥路37号",
+          "source": "https://zs.cdutcm.edu.cn/Homecdutcm/Detail?id=1617",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/成都中医药大学_核验_c4acdb78b2.html",
+          "name": "十二桥校区",
+          "address_review": "本次补录校区地址"
+        }
+      ],
+      "main_campus": "温江校区",
+      "main_campus_source": "https://zs.cdutcm.edu.cn/Homecdutcm/Detail?id=1635"
+    },
+    "成都理工大学": {
+      "campuses": [
+        {
+          "location": "四川省宜宾市临港经济技术开发区大学城路三段218号",
+          "source": "https://yb.cdut.edu.cn/tzgg/zhsw_j_/1.htm",
+          "retrieved_on": "2026-12-02",
+          "name": "宜宾校区",
+          "address_review": "本次补录校区地址"
+        },
+        {
+          "location": "四川省成都市二仙桥东三路1号",
+          "source": "https://dzgc.cdut.edu.cn/__local/5/22/53/8349F62F9531A09EB4CF9BFE622_5C0B0393_4B6627.pdf#page=19",
+          "retrieved_on": "2026-12-02",
+          "name": "成都校区",
+          "address_review": "本次补录校区地址"
+        }
+      ]
+    },
+    "扬州大学": {
+      "campuses": [
+        {
+          "location": "江苏省扬州市大学南路88号",
+          "source": "https://xxgk.yzu.edu.cn/__local/1/FE/0F/4A1E7CD95CD610D20C73077A66D_FE95850A_21C3B.pdf?e=.pdf#page=2",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/扬州大学_核验_7f58a39835.pdf",
+          "name": "荷花池校区",
+          "address_review": "本次补录校区地址"
+        }
+      ]
+    },
+    "新疆大学": {
+      "campuses": [
+        {
+          "location": "新疆维吾尔自治区乌鲁木齐市水磨沟区华瑞街777号",
+          "source": "https://www.xju.edu.cn/",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/新疆大学_1.html",
+          "name": "博达校园",
+          "address_review": "本次补录校区地址"
+        },
+        {
+          "location": "新疆维吾尔自治区乌鲁木齐市天山区胜利路666号",
+          "source": "https://www.xju.edu.cn/",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/新疆大学_1.html",
+          "name": "红湖校园",
+          "address_review": "本次补录校区地址"
+        },
+        {
+          "location": "新疆维吾尔自治区喀什市深喀大道666号",
+          "source": "https://www.xju.edu.cn/",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/新疆大学_1.html",
+          "name": "喀什校区",
+          "address_review": "本次补录校区地址"
+        }
+      ]
+    },
+    "昆明理工大学": {
+      "campuses": [
+        {
+          "location": "云南省昆明市呈贡区景明南路727号",
+          "source": "https://www.kust.edu.cn/xxgk/xxjj.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/昆明理工大学_1.html",
+          "name": "呈贡校区",
+          "prior_location": "云南省昆明市呈贡大学城",
+          "address_review": "已核对校方地址并保留原文"
+        }
+      ],
+      "main_campus": "呈贡校区",
+      "main_campus_source": "https://www.kust.edu.cn/xxgk/xxjj.htm"
+    },
+    "暨南大学": {
+      "campuses": [
+        {
+          "location": "广东省广州市番禺区兴业大道东855号",
+          "source": "https://panyu.jnu.edu.cn/jtzn/list.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/暨南大学_4.html",
+          "name": "广州番禺校区",
+          "aliases": [
+            "番禺校区"
+          ],
+          "prior_location": "广州市番禺区兴业大道东855号",
+          "address_review": "已核对校方地址并保留原文"
+        },
+        {
+          "location": "广东省广州市天河区黄埔大道西601号",
+          "source": "https://jnu.edu.cn/2569/main.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/暨南大学_核验_8bb4caca01.html",
+          "name": "广州石牌校区",
+          "aliases": [
+            "石牌校区",
+            "校本部"
+          ],
+          "prior_location": "广州市天河区黄埔大道西601号",
+          "address_review": "已核对校方地址并保留原文"
+        },
+        {
+          "location": "广东省广州市天河区瘦狗岭路377号",
+          "source": "https://jnu.edu.cn/2569/main.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/暨南大学_核验_8bb4caca01.html",
+          "name": "广州广园东校区",
+          "aliases": [
+            "广园东校区",
+            "华文学院"
+          ],
+          "prior_location": "广州市天河区瘦狗岭路377号",
+          "address_review": "已核对校方地址并保留原文"
+        },
+        {
+          "location": "广东省珠海市香洲区前山路206号",
+          "source": "https://jnu.edu.cn/2569/main.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/暨南大学_核验_8bb4caca01.html",
+          "name": "珠海校区",
+          "prior_location": "珠海市香洲区前山路206号",
+          "address_review": "已核对校方地址并保留原文"
+        },
+        {
+          "location": "广东省深圳市南山区侨城东街6号",
+          "source": "https://jnu.edu.cn/2569/main.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/暨南大学_核验_8bb4caca01.html",
+          "name": "深圳校区",
+          "prior_location": "深圳市南山区侨城东街6号",
+          "address_review": "已核对校方地址并保留原文"
+        }
+      ],
+      "main_campus": "广州石牌校区",
+      "main_campus_source": "https://jnu.edu.cn/2569/main.htm"
+    },
+    "杭州师范大学": {
+      "campuses": [
+        {
+          "location": "浙江省杭州市余杭塘路2318号",
+          "source": "https://www.hznu.edu.cn/c/2020-01-12/2303453.shtml",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/杭州师范大学_1.html",
+          "name": "仓前校区",
+          "prior_location": "杭州市余杭区余杭塘路2318号",
+          "address_review": "已核对校方地址并保留原文"
+        }
+      ]
+    },
+    "杭州电子科技大学": {
+      "campuses": [
+        {
+          "location": "浙江省杭州市下沙高教园区2号大街1158号",
+          "source": "https://www.hdu.edu.cn/_upload/article/files/b7/db/2cf6e5fe45638547b298779cf9ae/1c0332a8-d71e-49dc-a3c5-0a835c299a4b.pdf#page=2",
+          "retrieved_on": "2026-12-02",
+          "name": "下沙校区",
+          "prior_location": "杭州市钱塘区2号大街1158号",
+          "address_review": "已核对校方地址并保留原文"
+        }
+      ],
+      "main_campus": "下沙校区",
+      "main_campus_source": "https://www.hdu.edu.cn/_upload/article/files/b7/db/2cf6e5fe45638547b298779cf9ae/1c0332a8-d71e-49dc-a3c5-0a835c299a4b.pdf#page=2"
+    },
+    "武汉大学": {
+      "campuses": [],
+      "institution_address": {
+        "location": "湖北省武汉市武昌区八一路299号",
+        "source": "https://www.whu.edu.cn/",
+        "retrieved_on": "2026-12-02",
+        "source_file": "原网页/武汉大学_1.html"
+      }
+    },
+    "武汉理工大学": {
+      "campuses": [],
+      "institution_address": {
+        "location": "湖北省武汉市洪山区珞狮路122号",
+        "source": "https://www.whut.edu.cn/xuexiaogaikuang/xxjj/",
+        "retrieved_on": "2026-12-02",
+        "source_file": "原网页/武汉理工大学_1.html"
+      }
+    },
+    "武汉科技大学": {
+      "campuses": [],
+      "institution_address": {
+        "location": "湖北省武汉市青山区和平大道947号",
+        "source": "https://www.wust.edu.cn/xxgk.htm",
+        "retrieved_on": "2026-12-02",
+        "source_file": "原网页/武汉科技大学_1.html"
+      }
+    },
+    "江南大学": {
+      "campuses": [
+        {
+          "location": "江苏省无锡市滨湖区蠡湖大道1800号",
+          "source": "https://www.jiangnan.edu.cn/",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/江南大学_1.html",
+          "name": "蠡湖校区",
+          "address_review": "本次补录校区地址"
+        }
+      ]
+    },
+    "江苏大学": {
+      "campuses": [],
+      "institution_address": {
+        "location": "江苏省镇江市学府路301号",
+        "source": "https://www.ujs.edu.cn/xxgk/xxgk.htm",
+        "retrieved_on": "2026-12-02",
+        "source_file": "原网页/江苏大学_1.html"
+      }
+    },
+    "江苏科技大学": {
+      "campuses": [],
+      "institution_address": {
+        "location": "江苏省镇江市梦溪路2号",
+        "source": "https://www.just.edu.cn/11995/list.htm",
+        "retrieved_on": "2026-12-02",
+        "source_file": "原网页/江苏科技大学_3.html"
+      }
+    },
+    "江西师范大学": {
+      "campuses": [
+        {
+          "location": "江西省南昌市紫阳大道99号",
+          "source": "https://www.jxnu.edu.cn:443/xxzc_13114/list.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/江西师范大学_3.html",
+          "name": "瑶湖校区",
+          "prior_location": "南昌市",
+          "address_review": "已核对校方地址并保留原文"
+        },
+        {
+          "location": "江西省南昌市北京西路437号",
+          "source": "https://www.jxnu.edu.cn:443/xxzc_13114/list.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/江西师范大学_3.html",
+          "name": "青山湖校区",
+          "prior_location": "南昌市",
+          "address_review": "已核对校方地址并保留原文"
+        }
+      ]
+    },
+    "河北大学": {
+      "campuses": [
+        {
+          "location": "河北省保定市五四东路180号",
+          "source": "https://www.hbu.edu.cn/xxgk/xxzc.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/河北大学_2.html",
+          "name": "五四路校区",
+          "address_review": "本次补录校区地址"
+        },
+        {
+          "location": "河北省保定市七一东路2666号",
+          "source": "https://www.hbu.edu.cn/xxgk/xxzc.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/河北大学_2.html",
+          "name": "七一路校区",
+          "address_review": "本次补录校区地址"
+        },
+        {
+          "location": "河北省保定市裕华东路342号",
+          "source": "https://www.hbu.edu.cn/xxgk/xxzc.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/河北大学_2.html",
+          "name": "裕华路校区",
+          "address_review": "本次补录校区地址"
+        }
+      ]
+    },
+    "河北工业大学": {
+      "campuses": [
+        {
+          "location": "天津市北辰区西平道5340号",
+          "source": "https://www.hebut.edu.cn/gdgk/dxzc/index.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/河北工业大学_3.html",
+          "name": "北辰校区",
+          "address_review": "本次补录校区地址"
+        }
+      ]
+    },
+    "河南农业大学": {
+      "campuses": [
+        {
+          "location": "河南省郑州市郑东新区平安大道218号",
+          "source": "https://www.henau.edu.cn/",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/河南农业大学_1.html",
+          "name": "龙子湖校区",
+          "address_review": "本次补录校区地址"
+        },
+        {
+          "location": "河南省郑州市金水区农业路63号",
+          "source": "https://www.henau.edu.cn/",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/河南农业大学_1.html",
+          "name": "文化路校区",
+          "address_review": "本次补录校区地址"
+        },
+        {
+          "location": "河南省许昌市建安区劳动北路",
+          "source": "https://www.henau.edu.cn/",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/河南农业大学_1.html",
+          "name": "许昌校区",
+          "address_review": "本次补录校区地址"
+        }
+      ]
+    },
+    "河南大学": {
+      "campuses": [
+        {
+          "location": "河南省开封市明伦街85号",
+          "source": "https://job.henu.edu.cn/module/newsdetail/id-146660",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/河南大学_核验_9d2fad9cd7.html",
+          "name": "明伦校区",
+          "address_review": "本次补录校区地址"
+        },
+        {
+          "location": "河南省开封市金明大道北段",
+          "source": "https://job.henu.edu.cn/module/newsdetail/id-146660",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/河南大学_核验_9d2fad9cd7.html",
+          "name": "金明校区",
+          "address_review": "本次补录校区地址"
+        }
+      ]
+    },
+    "河海大学": {
+      "campuses": [
+        {
+          "location": "江苏省南京市西康路1号",
+          "source": "https://www.hhu.edu.cn/dxzc/list.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/河海大学_3.html",
+          "name": "西康路校区",
+          "prior_location": "江苏省南京市",
+          "address_review": "已核对校方地址并保留原文"
+        },
+        {
+          "location": "江苏省南京市佛城西路8号",
+          "source": "https://www.hhu.edu.cn/dxzc/list.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/河海大学_3.html",
+          "name": "江宁校区",
+          "prior_location": "江苏省南京市",
+          "address_review": "已核对校方地址并保留原文"
+        },
+        {
+          "location": "江苏省常州市金坛区河海大道1915号",
+          "source": "https://www.hhu.edu.cn/dxzc/list.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/河海大学_3.html",
+          "name": "常州校区",
+          "prior_location": "江苏省常州市",
+          "address_review": "已核对校方地址并保留原文"
+        }
+      ]
+    },
+    "浙大城市学院": {
+      "campuses": [
+        {
+          "location": "浙江省杭州市拱墅区湖州街51号",
+          "source": "https://www.hzcu.edu.cn/info/1131/39724.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/浙大城市学院_核验_7bee17b800.html",
+          "name": "南校区",
+          "aliases": [
+            "学校地址"
+          ],
+          "prior_location": "杭州市拱墅区湖州街51号",
+          "address_review": "已核对校方地址并保留原文"
+        },
+        {
+          "location": "浙江省杭州市拱墅区湖州街50号",
+          "source": "https://yz.hzcu.edu.cn/uploads/20250325/5eb716291b1214ae539abf7f5cb2f9b2.pdf#page=2",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/浙大城市学院_核验_96e727cb74.pdf",
+          "name": "北校区",
+          "as_of": "2025年计算机与计算科学学院硕士研究生招生公告",
+          "address_review": "本次补录校区地址"
+        }
+      ],
+      "institution_address": {
+        "location": "浙江省杭州市湖州街51号",
+        "source": "https://www.hzcu.edu.cn/xysh/xydt.htm",
+        "retrieved_on": "2026-12-02",
+        "source_file": "原网页/浙大城市学院_2.html"
+      }
+    },
+    "浙大宁波理工学院": {
+      "campuses": [],
+      "institution_address": {
+        "location": "浙江省宁波市钱湖南路1号",
+        "source": "https://www.nbt.edu.cn/",
+        "retrieved_on": "2026-12-02",
+        "source_file": "原网页/浙大宁波理工学院_1.html"
+      }
+    },
+    "浙江农林大学": {
+      "campuses": [],
+      "institution_address": {
+        "location": "浙江省杭州市临安区武肃街666号",
+        "source": "https://www.zafu.edu.cn/xqzl/xxgk.htm",
+        "retrieved_on": "2026-12-02",
+        "source_file": "原网页/浙江农林大学_1.html"
+      }
+    },
+    "浙江大学": {
+      "campuses": [
+        {
+          "location": "浙江省杭州市西湖区余杭塘路866号",
+          "source": "https://hr.zju.edu.cn/_upload/article/files/f3/61/d95aa7944cc99f47b9bf9bd3a583/a5fcc98d-1d91-4dfe-af97-83c641061e39.pdf#page=56",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/浙江大学_核验_f976ec817a.pdf",
+          "name": "紫金港校区",
+          "aliases": [
+            "主校区"
+          ],
+          "as_of": "2025年外籍教师手册",
+          "prior_location": "杭州市西湖区余杭塘路866号",
+          "address_review": "已核对校方地址并保留原文"
+        },
+        {
+          "location": "浙江省杭州市西湖区浙大路38号",
+          "source": "https://www.zju.edu.cn/550/listm.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/浙江大学_核验_a59969840d.html",
+          "name": "玉泉校区",
+          "prior_location": "杭州市西湖区浙大路38号",
+          "address_review": "已核对校方地址并保留原文"
+        },
+        {
+          "location": "浙江省杭州市西湖区天目山路148号",
+          "source": "https://www.zju.edu.cn/550/listm.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/浙江大学_核验_a59969840d.html",
+          "name": "西溪校区",
+          "prior_location": "杭州市西湖区天目山路148号",
+          "address_review": "已核对校方地址并保留原文"
+        },
+        {
+          "location": "浙江省杭州市凯旋路268号",
+          "source": "https://www.zju.edu.cn/550/listm.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/浙江大学_核验_a59969840d.html",
+          "name": "华家池校区",
+          "prior_location": "杭州市凯旋路268号",
+          "address_review": "已核对校方地址并保留原文"
+        },
+        {
+          "location": "浙江省杭州市西湖区之江路51号",
+          "source": "https://www.zju.edu.cn/550/listm.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/浙江大学_核验_a59969840d.html",
+          "name": "之江校区",
+          "prior_location": "杭州市西湖区之江路51号",
+          "address_review": "已核对校方地址并保留原文"
+        },
+        {
+          "location": "浙江省舟山市定海区浙大路1号",
+          "source": "https://iczu.zju.edu.cn/2021/0823/c62709a2417730/page.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/浙江大学_核验_4551318405.html",
+          "name": "舟山校区",
+          "prior_location": "舟山市定海区浙大路1号",
+          "address_review": "已核对校方地址并保留原文"
+        },
+        {
+          "location": "浙江省嘉兴市海宁市海州东路718号",
+          "source": "https://zjui.zju.edu.cn/campus/visit/1118",
+          "retrieved_on": "2026-12-02",
+          "name": "海宁国际校区",
+          "aliases": [
+            "国际校区",
+            "海宁校区"
+          ],
+          "prior_location": "嘉兴市海宁市海州东路718号",
+          "address_review": "已核对校方地址并保留原文"
+        }
+      ],
+      "main_campus": "紫金港校区",
+      "main_campus_source": "https://hr.zju.edu.cn/_upload/article/files/f3/61/d95aa7944cc99f47b9bf9bd3a583/a5fcc98d-1d91-4dfe-af97-83c641061e39.pdf#page=56"
+    },
+    "浙江工业大学": {
+      "campuses": [],
+      "institution_address": {
+        "location": "浙江省杭州市拱墅区潮王路18号",
+        "source": "https://www.zjut.edu.cn/",
+        "retrieved_on": "2026-12-02",
+        "source_file": "原网页/浙江工业大学_2.html"
+      }
+    },
+    "浙江工业大学之江学院": {
+      "campuses": [
+        {
+          "location": "浙江省绍兴市柯桥区越州大道958号",
+          "source": "https://www.zzjc.edu.cn/xygk/xyjj1.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/浙江工业大学之江学院_核验_b2d4003abe.html",
+          "name": "绍兴校园",
+          "aliases": [
+            "绍兴校区"
+          ],
+          "notes": "校方简介记载自2013年9月起新生在绍兴校园就读。",
+          "prior_location": "绍兴市柯桥区越州大道958号",
+          "address_review": "已核对校方地址并保留原文"
+        }
+      ],
+      "institution_address": {
+        "location": "浙江省绍兴市柯桥区越州大道958号",
+        "source": "https://www.zzjc.edu.cn/",
+        "retrieved_on": "2026-12-02",
+        "source_file": "原网页/浙江工业大学之江学院_1.html"
+      }
+    },
+    "浙江师范大学": {
+      "campuses": [],
+      "institution_address": {
+        "location": "浙江省金华市迎宾大道688号",
+        "source": "https://www.zjnu.edu.cn/",
+        "retrieved_on": "2026-12-02",
+        "source_file": "原网页/浙江师范大学_2.html"
+      }
+    },
+    "浙江理工大学": {
+      "campuses": [],
+      "institution_address": {
+        "location": "浙江省杭州市钱塘区2号大街928号",
+        "source": "https://alumni.zstu.edu.cn/lxwm/xyjxgznbm.htm",
+        "retrieved_on": "2026-12-02",
+        "source_file": "原网页/浙江理工大学_2.html"
+      }
+    },
+    "海南大学": {
+      "campuses": [
+        {
+          "location": "海南省海口市美兰区人民大道58号",
+          "source": "https://yx.hainanu.edu.cn/xsdh/xzhd.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/海南大学_核验_2034967fbe.html",
+          "name": "海甸校区",
+          "aliases": [
+            "主校区"
+          ],
+          "address_review": "本次补录校区地址"
+        },
+        {
+          "location": "海南省儋州市宝岛新村",
+          "source": "https://bkzs.hainanu.edu.cn/info/1003/5647.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/海南大学_核验_c2320d635a.html",
+          "name": "儋州校区",
+          "as_of": "2026年本科招生章程",
+          "address_review": "本次补录校区地址"
+        },
+        {
+          "location": "海南省海口市龙华区龙桥镇羊山大道52号",
+          "source": "https://bkzs.hainanu.edu.cn/info/1003/5647.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/海南大学_核验_c2320d635a.html",
+          "name": "观澜湖校区",
+          "as_of": "2026年本科招生章程",
+          "address_review": "本次补录校区地址"
+        },
+        {
+          "location": "海南省三亚市崖州区大学路7号",
+          "source": "https://bkzs.hainanu.edu.cn/info/1003/5647.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/海南大学_核验_c2320d635a.html",
+          "name": "崖州校区",
+          "as_of": "2026年本科招生章程",
+          "address_review": "本次补录校区地址"
+        }
+      ],
+      "institution_address": {
+        "location": "海南省海口市人民大道58号",
+        "source": "https://www.hainanu.edu.cn/",
+        "retrieved_on": "2026-12-02",
+        "source_file": "原网页/海南大学_1.html"
+      },
+      "main_campus": "海甸校区",
+      "main_campus_source": "https://yx.hainanu.edu.cn/xsdh/xzhd.htm"
+    },
+    "深圳大学": {
+      "campuses": [
+        {
+          "location": "广东省深圳市南山区南海大道3688号",
+          "source": "https://www.szu.edu.cn/",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/深圳大学_2.html",
+          "name": "粤海校区",
+          "prior_location": "深圳市南山区南海大道3688号",
+          "address_review": "已核对校方地址并保留原文"
+        },
+        {
+          "location": "广东省深圳市南山区学苑大道1066号",
+          "source": "https://www.szu.edu.cn/",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/深圳大学_2.html",
+          "name": "丽湖校区",
+          "prior_location": "深圳市南山区学苑大道1066号",
+          "address_review": "已核对校方地址并保留原文"
+        }
+      ]
+    },
+    "清华大学": {
+      "campuses": [
+        {
+          "location": "北京市海淀区双清路30号",
+          "source": "https://www.cs.tsinghua.edu.cn/info/1319/6385.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/清华大学_核验_eb43cf73bf.html",
+          "name": "校本部",
+          "aliases": [
+            "清华园"
+          ],
+          "prior_location": "北京市海淀区双清路30号",
+          "address_review": "已有地址复核相符"
+        },
+        {
+          "location": "广东省深圳市南山区西丽大学城清华园区",
+          "source": "https://www.sigs.tsinghua.edu.cn/_s3/7674/list.psp",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/清华大学_核验_474472d4e9.html",
+          "name": "深圳国际研究生院",
+          "prior_location": "深圳市南山区西丽大学城清华园区",
+          "address_review": "已核对校方地址并保留原文"
+        }
+      ],
+      "main_campus": "校本部",
+      "main_campus_source": "https://www.cs.tsinghua.edu.cn/info/1319/6385.htm"
+    },
+    "温州大学": {
+      "campuses": [
+        {
+          "location": "浙江省温州市茶山高教园区",
+          "source": "https://www.wzu.edu.cn/xxgk/xxzc.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/温州大学_3.html",
+          "name": "茶山校区",
+          "prior_location": "温州市瓯海区茶山高教园区",
+          "address_review": "已核对校方地址并保留原文"
+        },
+        {
+          "location": "浙江省温州市学院中路276号",
+          "source": "https://www.wzu.edu.cn/xxgk/xxzc.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/温州大学_3.html",
+          "name": "学院路校区",
+          "prior_location": "温州市鹿城区学院中路276号",
+          "address_review": "已核对校方地址并保留原文"
+        }
+      ]
+    },
+    "湖北大学": {
+      "campuses": [
+        {
+          "location": "湖北省武汉市武昌区友谊大道368号",
+          "source": "https://zsxx.hubu.edu.cn/info/1015/2311.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/湖北大学_核验_799b81d552.html",
+          "name": "武昌校区",
+          "as_of": "2026年本科招生章程",
+          "address_review": "本次补录校区地址"
+        },
+        {
+          "location": "湖北省武汉市长江新区平江东路630号",
+          "source": "https://zsxx.hubu.edu.cn/info/1015/2311.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/湖北大学_核验_799b81d552.html",
+          "name": "长江新区校区",
+          "aliases": [
+            "阳逻校区"
+          ],
+          "as_of": "2026年本科招生章程",
+          "address_review": "本次补录校区地址"
+        },
+        {
+          "location": "湖北省武汉市江岸区谌家矶街新建村1号",
+          "source": "https://www.hubu.edu.cn/info/1022/1035.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/湖北大学_核验_428b96f9f0.html",
+          "name": "汉口校区",
+          "address_review": "本次补录校区地址"
+        }
+      ]
+    },
+    "湖南大学": {
+      "campuses": [],
+      "institution_address": {
+        "location": "湖南省长沙市岳麓区麓山南路麓山门",
+        "source": "https://www.hnu.edu.cn/hdgk/xxjj.htm",
+        "retrieved_on": "2026-12-02",
+        "source_file": "原网页/湖南大学_1.html"
+      }
+    },
+    "湖南师范大学": {
+      "campuses": [],
+      "institution_address": {
+        "location": "湖南省长沙市麓山路36号",
+        "source": "https://xiaob.hunnu.edu.cn/fwzn/lxwm.htm",
+        "retrieved_on": "2026-12-02",
+        "source_file": "原网页/湖南师范大学_核验_8f46da59e9.html"
+      }
+    },
+    "湘潭大学": {
+      "campuses": [],
+      "institution_address": {
+        "location": "湖南省湘潭市雨湖区羊牯塘27号",
+        "source": "https://czgl.xtu.edu.cn/zbcjgg/6383.chtml",
+        "retrieved_on": "2026-12-02",
+        "source_file": "原网页/湘潭大学_核验_13967e7270.html"
+      }
+    },
+    "燕山大学": {
+      "campuses": [],
+      "institution_address": {
+        "location": "河北省秦皇岛市海港区河北大街西段438号",
+        "source": "https://www.ysu.edu.cn/xxgk/xxzc1.htm",
+        "retrieved_on": "2026-12-02",
+        "source_file": "原网页/燕山大学_核验_14caecb926.html"
+      }
+    },
+    "电子科技大学": {
+      "campuses": [
+        {
+          "location": "四川省成都市高新区西源大道2006号",
+          "source": "https://www.uestc.edu.cn/xxgk/xxjj.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/电子科技大学_1.html",
+          "name": "清水河校区",
+          "prior_location": "四川省成都市高新区（西区）西源大道2006号",
+          "address_review": "已核对校方地址并保留原文"
+        },
+        {
+          "location": "四川省成都市成华区建设北路二段4号",
+          "source": "https://www.uestc.edu.cn/xxgk/xxjj.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/电子科技大学_1.html",
+          "name": "沙河校区",
+          "prior_location": "四川省成都市成华区建设北路二段4号",
+          "address_review": "已有地址复核相符"
+        },
+        {
+          "location": "四川省成都市金牛区九里堤西路8号",
+          "source": "https://www.uestc.edu.cn/xxgk/xxjj.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/电子科技大学_1.html",
+          "name": "九里堤校区",
+          "prior_location": "四川省成都市金牛区九里堤西路8号",
+          "address_review": "已有地址复核相符"
+        }
+      ]
+    },
+    "石河子大学": {
+      "campuses": [],
+      "institution_address": {
+        "location": "新疆维吾尔自治区石河子市北四路221号",
+        "source": "https://www.shzu.edu.cn/xxzc_13289/list.htm",
+        "retrieved_on": "2026-12-02"
+      }
+    },
+    "福州大学": {
+      "campuses": [
+        {
+          "location": "福建省福州市福州大学城乌龙江北大道2号",
+          "source": "https://www.fzu.edu.cn/xxgk/xxzc.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/福州大学_2.html",
+          "name": "旗山校区",
+          "address_review": "本次补录校区地址"
+        }
+      ],
+      "main_campus": "旗山校区",
+      "main_campus_source": "https://www.fzu.edu.cn/xxgk/xxzc.htm"
+    },
+    "福建农林大学": {
+      "campuses": [
+        {
+          "location": "福建省南平市建阳区童游大街1号",
+          "source": "https://www.fafu.edu.cn/index.psp",
+          "retrieved_on": "2026-12-02",
+          "name": "南平校区",
+          "address_review": "本次补录校区地址"
+        }
+      ]
+    },
+    "福建师范大学": {
+      "campuses": [
+        {
+          "location": "福建省福州市仓山区上三路8号",
+          "source": "https://www.fjnu.edu.cn/main.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/福建师范大学_2.html",
+          "name": "仓山校区",
+          "address_review": "本次补录校区地址"
+        },
+        {
+          "location": "福建省福州市闽侯县上街镇乌龙江中大道18号",
+          "source": "https://www.fjnu.edu.cn/main.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/福建师范大学_2.html",
+          "name": "旗山校区",
+          "address_review": "本次补录校区地址"
+        }
+      ]
+    },
+    "第二军医大学": {
+      "campuses": [],
+      "institution_address": {
+        "location": "上海市杨浦区翔殷路800号",
+        "source": "https://www.smmu.edu.cn/",
+        "retrieved_on": "2026-12-02",
+        "source_file": "原网页/第二军医大学_1.html"
+      }
+    },
+    "第四军医大学": {
+      "campuses": [],
+      "institution_address": {
+        "location": "陕西省西安市长乐西路169号",
+        "source": "https://www.fmmu.edu.cn/xxgk/xxjj.htm",
+        "retrieved_on": "2026-12-02",
+        "source_file": "原网页/第四军医大学_1.html"
+      }
+    },
+    "苏州大学": {
+      "campuses": [
+        {
+          "location": "江苏省苏州市十梓街1号",
+          "source": "https://www.suda.edu.cn/enroll_job/?id=1",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/苏州大学_1.html",
+          "name": "天赐庄校区",
+          "aliases": [
+            "校本部"
+          ],
+          "prior_location": "苏州市",
+          "address_review": "已核对校方地址并保留原文"
+        }
+      ],
+      "main_campus": "天赐庄校区",
+      "main_campus_source": "https://www.suda.edu.cn/enroll_job/?id=1"
+    },
+    "西北农林科技大学": {
+      "campuses": [
+        {
+          "location": "陕西省杨凌示范区西农路南段3号",
+          "source": "https://zh.nwafu.edu.cn/yxguide/2026-reg/",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/西北农林科技大学_核验_3c6208294c.html",
+          "name": "南校区",
+          "as_of": "2026级新生报到",
+          "address_review": "本次补录校区地址"
+        }
+      ]
+    },
+    "西北大学": {
+      "campuses": [
+        {
+          "location": "陕西省西安市长安区学府大街1号",
+          "source": "https://zsb.nwu.edu.cn/info/1050/3121.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/西北大学_3.html",
+          "name": "长安校区",
+          "prior_location": "西安市",
+          "address_review": "已核对校方地址并保留原文"
+        },
+        {
+          "location": "陕西省西安市碑林区太白北路229号",
+          "source": "https://zsb.nwu.edu.cn/info/1050/3121.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/西北大学_3.html",
+          "name": "太白校区",
+          "prior_location": "西安市",
+          "address_review": "已核对校方地址并保留原文"
+        },
+        {
+          "location": "陕西省西安市莲湖区高新四路155号",
+          "source": "https://zsb.nwu.edu.cn/info/1050/3121.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/西北大学_3.html",
+          "name": "桃园校区",
+          "prior_location": "西安市",
+          "address_review": "已核对校方地址并保留原文"
+        }
+      ]
+    },
+    "西北工业大学": {
+      "campuses": [
+        {
+          "location": "陕西省西安市友谊西路127号",
+          "source": "https://www.nwpu.edu.cn/",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/西北工业大学_1.html",
+          "name": "友谊校区",
+          "address_review": "本次补录校区地址"
+        },
+        {
+          "location": "陕西省西安市长安区东祥路1号",
+          "source": "https://www.nwpu.edu.cn/",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/西北工业大学_1.html",
+          "name": "长安校区",
+          "address_review": "本次补录校区地址"
+        }
+      ]
+    },
+    "西南交通大学": {
+      "campuses": [
+        {
+          "location": "四川省成都市郫都区犀安路999号",
+          "source": "https://www.swjtu.edu.cn/",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/西南交通大学_1.html",
+          "name": "犀浦校区",
+          "address_review": "本次补录校区地址"
+        },
+        {
+          "location": "四川省成都市二环路北一段111号",
+          "source": "https://www.swjtu.edu.cn/",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/西南交通大学_1.html",
+          "name": "九里校区",
+          "address_review": "本次补录校区地址"
+        },
+        {
+          "location": "四川省成都市东部新区林栖大道88号",
+          "source": "https://www.swjtu.edu.cn/",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/西南交通大学_1.html",
+          "name": "东部（国际）校区",
+          "address_review": "本次补录校区地址"
+        },
+        {
+          "location": "四川省峨眉山市名山路南段402号",
+          "source": "https://www.swjtu.edu.cn/",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/西南交通大学_1.html",
+          "name": "峨眉校区",
+          "address_review": "本次补录校区地址"
+        }
+      ]
+    },
+    "西南大学": {
+      "campuses": [
+        {
+          "location": "重庆市北碚区天生路2号",
+          "source": "https://www.swu.edu.cn/xxgk/xxjj.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/西南大学_1.html",
+          "name": "北碚校区",
+          "prior_location": "重庆市北碚区",
+          "address_review": "已核对校方地址并保留原文"
+        },
+        {
+          "location": "重庆市荣昌区学院路160号",
+          "source": "https://www.swu.edu.cn/xxgk/xxjj.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/西南大学_1.html",
+          "name": "荣昌校区",
+          "prior_location": "重庆市荣昌区",
+          "address_review": "已核对校方地址并保留原文"
+        }
+      ]
+    },
+    "西南石油大学": {
+      "campuses": [
+        {
+          "location": "四川省南充市顺庆区油院路二段1号",
+          "source": "https://www.swpu.edu.cn/nc/xqgk.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/西南石油大学_3.html",
+          "name": "南充校区",
+          "address_review": "本次补录校区地址"
+        }
+      ]
+    },
+    "西南财经大学": {
+      "campuses": [
+        {
+          "location": "四川省成都市温江区柳台大道555号",
+          "source": "https://www.swufe.edu.cn/",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/西南财经大学_1.html",
+          "name": "柳林校区",
+          "address_review": "本次补录校区地址"
+        },
+        {
+          "location": "四川省成都市光华村街55号",
+          "source": "https://www.swufe.edu.cn/",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/西南财经大学_1.html",
+          "name": "光华校区",
+          "address_review": "本次补录校区地址"
+        }
+      ]
+    },
+    "西安交通大学": {
+      "campuses": [
+        {
+          "location": "陕西省西安市咸宁西路28号",
+          "source": "https://www.xjtu.edu.cn/",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/西安交通大学_1.html",
+          "name": "兴庆校区",
+          "prior_location": "陕西省西安市咸宁西路28号",
+          "address_review": "已有地址复核相符"
+        }
+      ]
+    },
+    "西安建筑科技大学": {
+      "campuses": [
+        {
+          "location": "陕西省西安市碑林区雁塔路中段13号",
+          "source": "https://www.xauat.edu.cn/jdgk/xxjj.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/西安建筑科技大学_1.html",
+          "name": "雁塔校区",
+          "address_review": "本次补录校区地址"
+        },
+        {
+          "location": "陕西省西安市高新区学府路1号",
+          "source": "https://www.xauat.edu.cn/jdgk/xxjj.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/西安建筑科技大学_1.html",
+          "name": "草堂校区",
+          "prior_location": "陕西省西安市高新区学府路1号",
+          "address_review": "已有地址复核相符"
+        }
+      ]
+    },
+    "西安理工大学": {
+      "campuses": [
+        {
+          "location": "陕西省西安市大庆路219号",
+          "source": "https://www.xaut.edu.cn/ggzy/cgxy/lhxq.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/西安理工大学_1.html",
+          "name": "莲湖校区",
+          "prior_location": "西安市",
+          "address_review": "已核对校方地址并保留原文"
+        }
+      ]
+    },
+    "西安电子科技大学": {
+      "campuses": [
+        {
+          "location": "陕西省西安市西沣路兴隆段266号",
+          "source": "https://www.xidian.edu.cn/xxgk/xxjj1.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/西安电子科技大学_3.html",
+          "name": "长安校区",
+          "address_review": "本次补录校区地址"
+        },
+        {
+          "location": "陕西省西安市太白南路2号",
+          "source": "https://www.xidian.edu.cn/xxgk/xxjj1.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/西安电子科技大学_3.html",
+          "name": "雁塔校区",
+          "address_review": "本次补录校区地址"
+        }
+      ]
+    },
+    "西藏大学": {
+      "campuses": [
+        {
+          "location": "西藏自治区拉萨市城关区藏大东路10号",
+          "source": "https://xgc.xzu.edu.cn/info/1019/1534.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/西藏大学_核验_fc72db663e.html",
+          "name": "纳金校区",
+          "address_review": "本次补录校区地址"
+        },
+        {
+          "location": "西藏自治区拉萨市江苏路36号",
+          "source": "https://lib.xzu.edu.cn/info/1011/1780.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/西藏大学_核验_07b2b1d089.html",
+          "name": "河坝林校区",
+          "as_of": "2026年图书馆读者服务指南",
+          "address_review": "本次补录校区地址"
+        }
+      ]
+    },
+    "贵州大学": {
+      "campuses": [
+        {
+          "location": "贵州省贵阳市花溪区花溪大道2708号",
+          "source": "https://rso.gzu.edu.cn/2026/0521/c23586a277610/page.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/贵州大学_4.html",
+          "name": "东校区",
+          "address_review": "本次补录校区地址"
+        }
+      ]
+    },
+    "辽宁大学": {
+      "campuses": [
+        {
+          "location": "辽宁省沈阳市皇姑区崇山中路66号",
+          "source": "https://www.lnu.edu.cn/xxgk/xxjj.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/辽宁大学_1.html",
+          "name": "沈阳崇山校区",
+          "aliases": [
+            "崇山校区"
+          ],
+          "prior_location": "辽宁省沈阳市皇姑区崇山中路66号",
+          "address_review": "已有地址复核相符"
+        },
+        {
+          "location": "辽宁省沈阳市沈北新区道义南大街58号",
+          "source": "https://www.lnu.edu.cn/xxgk/xxjj.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/辽宁大学_1.html",
+          "name": "沈阳蒲河校区",
+          "aliases": [
+            "蒲河校区"
+          ],
+          "prior_location": "辽宁省沈阳市沈北新区道义南大街58号",
+          "address_review": "已有地址复核相符"
+        },
+        {
+          "location": "辽宁省辽阳市白塔区青年大街38号",
+          "source": "https://www.lnu.edu.cn/xxgk/xxjj.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/辽宁大学_1.html",
+          "name": "辽阳武圣校区",
+          "aliases": [
+            "武圣校区"
+          ],
+          "prior_location": "辽宁省辽阳市白塔区青年大街38号",
+          "address_review": "已有地址复核相符"
+        }
+      ]
+    },
+    "郑州大学": {
+      "campuses": [
+        {
+          "location": "河南省郑州市科学大道100号",
+          "source": "https://www.zzu.edu.cn/xxgk/xxjj.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/郑州大学_1.html",
+          "name": "主校区",
+          "prior_location": "河南省郑州市科学大道100号",
+          "address_review": "已有地址复核相符"
+        },
+        {
+          "location": "河南省郑州市大学北路75号",
+          "source": "https://www.zzu.edu.cn/xxgk/xxjj.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/郑州大学_1.html",
+          "name": "南校区",
+          "prior_location": "河南省郑州市大学北路75号",
+          "address_review": "已有地址复核相符"
+        },
+        {
+          "location": "河南省郑州市文化路97号",
+          "source": "https://www.zzu.edu.cn/xxgk/xxjj.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/郑州大学_1.html",
+          "name": "北校区",
+          "prior_location": "河南省郑州市文化路97号",
+          "address_review": "已有地址复核相符"
+        },
+        {
+          "location": "河南省郑州市大学北路40号",
+          "source": "https://www.zzu.edu.cn/xxgk/xxjj.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/郑州大学_1.html",
+          "name": "东校区",
+          "aliases": [
+            "医学院校区"
+          ],
+          "prior_location": "河南省郑州市大学北路40号",
+          "address_review": "已有地址复核相符"
+        }
+      ],
+      "main_campus": "主校区",
+      "main_campus_source": "https://www.zzu.edu.cn/xxgk/xxjj.htm"
+    },
+    "重庆大学": {
+      "campuses": [],
+      "institution_address": {
+        "location": "重庆市沙坪坝区沙正街174号",
+        "source": "https://www.cqu.edu.cn/xqgk/xxjj.htm",
+        "retrieved_on": "2026-12-02",
+        "source_file": "原网页/重庆大学_1.html"
+      }
+    },
+    "重庆邮电大学": {
+      "campuses": [],
+      "institution_address": {
+        "location": "重庆市南岸区崇文路2号",
+        "source": "https://www.cqupt.edu.cn/",
+        "retrieved_on": "2026-12-02",
+        "source_file": "原网页/重庆邮电大学_1.html"
+      }
+    },
+    "长安大学": {
+      "campuses": [
+        {
+          "location": "陕西省西安市南二环路中段",
+          "source": "https://zsb.chd.edu.cn/",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/长安大学_核验_1910aedc07.html",
+          "name": "南校区",
+          "address_review": "本次补录校区地址"
+        },
+        {
+          "location": "陕西省西安市未央区尚苑路",
+          "source": "https://zsb.chd.edu.cn/",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/长安大学_核验_1910aedc07.html",
+          "name": "北校区",
+          "address_review": "本次补录校区地址"
+        }
+      ]
+    },
+    "长春理工大学": {
+      "campuses": [
+        {
+          "location": "吉林省长春市卫星路7089号",
+          "source": "https://www.cust.edu.cn/xxgk2026/xxjj2026/index.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/长春理工大学_1.html",
+          "name": "东校区",
+          "address_review": "本次补录校区地址"
+        },
+        {
+          "location": "吉林省长春市卫星路7186号",
+          "source": "https://www.cust.edu.cn/xxgk2026/xxjj2026/index.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/长春理工大学_1.html",
+          "name": "南校区",
+          "address_review": "本次补录校区地址"
+        },
+        {
+          "location": "吉林省长春市卫星路7989号",
+          "source": "https://www.cust.edu.cn/xxgk2026/xxjj2026/index.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/长春理工大学_1.html",
+          "name": "西校区",
+          "address_review": "本次补录校区地址"
+        }
+      ]
+    },
+    "长沙理工大学": {
+      "campuses": [
+        {
+          "location": "湖南省长沙市天心区万家丽南路二段960号",
+          "source": "https://www.csust.edu.cn/xxgk/xxzc.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/长沙理工大学_2.html",
+          "name": "云塘校区",
+          "prior_location": "长沙市",
+          "address_review": "已核对校方地址并保留原文"
+        },
+        {
+          "location": "湖南省长沙市天心区赤岭路45号",
+          "source": "https://www.csust.edu.cn/xxgk/xxzc.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/长沙理工大学_2.html",
+          "name": "金盆岭校区",
+          "prior_location": "长沙市",
+          "address_review": "已核对校方地址并保留原文"
+        }
+      ]
+    },
+    "陕西师范大学": {
+      "campuses": [
+        {
+          "location": "陕西省西安市雁塔区长安南路199号",
+          "source": "https://www.snnu.edu.cn/xxgk/xxzc.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/陕西师范大学_2.html",
+          "name": "雁塔校区",
+          "address_review": "本次补录校区地址"
+        },
+        {
+          "location": "陕西省西安市长安区西长安街620号",
+          "source": "https://www.snnu.edu.cn/xxgk/xxzc.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/陕西师范大学_2.html",
+          "name": "长安校区",
+          "address_review": "本次补录校区地址"
+        }
+      ]
+    },
+    "陕西科技大学": {
+      "campuses": [
+        {
+          "location": "陕西省西安市元朔大道中段2999号",
+          "source": "https://www.sust.edu.cn/xxgk/xxjj.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/陕西科技大学_1.html",
+          "name": "西安未央校区",
+          "prior_location": "陕西省西安市",
+          "address_review": "已核对校方地址并保留原文"
+        },
+        {
+          "location": "陕西省西安市太华北路43号",
+          "source": "https://www.sust.edu.cn/xxgk/xxjj.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/陕西科技大学_1.html",
+          "name": "西安太华路校区",
+          "prior_location": "陕西省西安市",
+          "address_review": "已核对校方地址并保留原文"
+        },
+        {
+          "location": "陕西省咸阳市人民西路49号",
+          "source": "https://www.sust.edu.cn/xxgk/xxjj.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/陕西科技大学_1.html",
+          "name": "咸阳校区",
+          "prior_location": "陕西省咸阳市",
+          "address_review": "已核对校方地址并保留原文"
+        }
+      ]
+    },
+    "青岛大学": {
+      "campuses": [
+        {
+          "location": "山东省青岛市宁夏路308号",
+          "source": "https://zs.qdu.edu.cn/info/1006/1337.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/青岛大学_核验_5290735b4c.html",
+          "name": "浮山校区",
+          "prior_location": "青岛市",
+          "address_review": "已核对校方地址并保留原文"
+        },
+        {
+          "location": "山东省青岛市松岭路93号",
+          "source": "https://zs.qdu.edu.cn/info/1006/1337.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/青岛大学_核验_5290735b4c.html",
+          "name": "金家岭校区",
+          "prior_location": "青岛市",
+          "address_review": "已核对校方地址并保留原文"
+        },
+        {
+          "location": "山东省青岛市登州路38号",
+          "source": "https://zs.qdu.edu.cn/info/1006/1337.htm",
+          "retrieved_on": "2026-12-02",
+          "source_file": "原网页/青岛大学_核验_5290735b4c.html",
+          "name": "松山校区",
+          "prior_location": "青岛市",
+          "address_review": "已核对校方地址并保留原文"
+        }
+      ],
+      "institution_address": {
+        "location": "山东省青岛市宁夏路308号",
+        "source": "https://www.qdu.edu.cn/xxgk/dxzc.htm",
+        "retrieved_on": "2026-12-02",
+        "source_file": "原网页/青岛大学_2.html"
+      }
+    },
+    "青海大学": {
+      "campuses": [],
+      "institution_address": {
+        "location": "青海省西宁市宁大路251号",
+        "source": "https://www.qhu.edu.cn/xxgk/xxjj/index.htm",
+        "retrieved_on": "2026-12-02",
+        "source_file": "原网页/青海大学_1.html"
+      }
+    },
+    "首都师范大学": {
+      "campuses": [],
+      "institution_address": {
+        "location": "北京市西三环北路105号",
+        "source": "https://www.cnu.edu.cn/xxgk/xxjj/index.htm",
+        "retrieved_on": "2026-12-02",
+        "source_file": "原网页/首都师范大学_1.html"
+      }
+    }
+  }
+}

@@ -40,6 +40,15 @@ python tools/import_gd_admissions.py "D:/CodeBuddy/SA_UM_contact_sources/广东�
 python tools/build_school_directory.py "D:/CodeBuddy/SA_UM_contact_sources/教育部"
 ```
 
+## 校址与广东招生计划
+
+- `dataset/campus_locations.json` 保存校方地址、主校区证据及复核来源。校方未明确指定主校区时，单列登记、校本部或主要分校地址。校区地址和统计日期以相应来源为准。
+- `dataset/guangdong_plan.json` 保存 2023–2026 年学校公布的广东年度计划，按招生专业或大类、学院及已知校区进行加总。招生大类保留一个名额口径。专业缺失不填零，校方明确无招生的年份可填零。若只有学校公布的年度总数，只用于学校层级汇总。
+- `dataset/guangdong_plan_reference.json` 保存原地图学校的二次资料年度参考合计及公开办学地点小计。已比对标记指计划汇总数与同期广东正式投档表的计划数相符。数据覆盖欠缺时保留当年明细小计。
+- 四年计划按广东生源累加。校方公布的实际在读人数另显示统计对象和统计日期。新生报到校区按每届安排归集。
+
+本地归档目录 `D:/CodeBuddy/SA_UM_contact_sources` 下有 `校区地址`、`校区人数` 和 `广东招生计划`。招生计划包含校方原表、二次来源快照、专业及学院和校区 CSV 汇总。校方核验文件和二次资料汇总是独立数据视图，导入时按来源选择同一学校及年份。
+
 ## 数据说明
 
 `dataset/` 目录为数据资产，已纳入版本库，随 GitHub Pages 自动部署。其结构如下：

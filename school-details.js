@@ -5,6 +5,9 @@ const schoolLookup = (() => {
     campus: 'dataset/campus_profiles.json',
     enrollment: 'dataset/enrollment_profiles.json',
     directory: 'dataset/school_directory.json',
+    locations: 'dataset/campus_locations.json',
+    plans: 'dataset/guangdong_plan.json',
+    referencePlans: 'dataset/guangdong_plan_reference.json',
   };
   const data = {};
   const failed = new Set();
@@ -45,7 +48,7 @@ const schoolLookup = (() => {
       if (schoolByName.has(id) && normalize(school.name) !== id) continue;
       schoolByName.set(id, { ...school, name, contactName: school.name, contactSchool: true });
     }
-    for (const key of ['directory', 'admissions', 'verifiedAdmissions', 'campus', 'enrollment']) {
+    for (const key of ['directory', 'admissions', 'verifiedAdmissions', 'campus', 'enrollment', 'locations', 'plans', 'referencePlans']) {
       for (const [listedName, record] of Object.entries(data[key]?.schools || {})) {
         const name = officialName(listedName);
         const id = normalize(name);
@@ -298,13 +301,29 @@ const schoolLookup = (() => {
 
   function campusEntries(school) {
     const entries = new Map();
-    for (const key of ['campus', 'enrollment']) {
+    const names = new Map();
+    for (const campus of school.locations?.campuses || []) {
+      const canonical = normalize(campus.name);
+      for (const alias of [campus.name, ...(campus.aliases || [])]) {
+        names.set(normalize(alias), canonical);
+      }
+    }
+    for (const key of ['campus', 'enrollment', 'locations']) {
       for (const campus of school[key]?.campuses || []) {
-        const normalized = normalize(campus.name);
-        if (!normalized) continue;
-        const primary = entries.get(normalized);
-        if (!primary) {
-          entries.set(normalized, { campus, key });
+        const name = normalize(campus.name);
+        if (!name) continue;
+        const canonical = names.get(name) || name;
+        const primary = entries.get(canonical);
+        if (key === 'locations') {
+          entries.set(canonical, { key: primary?.key || key, campus: {
+            ...primary?.campus,
+            ...campus,
+            profile_source: primary?.campus.source,
+            address_source: campus.source,
+            address_checked: Boolean(campus.location),
+          }});
+        } else if (!primary) {
+          entries.set(canonical, { campus: { ...campus }, key });
         } else {
           primary.campus = {
             ...campus,
@@ -314,22 +333,107 @@ const schoolLookup = (() => {
         }
       }
     }
-    return [...entries.values()];
+    const main = normalize(school.locations?.main_campus);
+    return [...entries.values()].sort((a, b) =>
+      Number(normalize(b.campus.name) === main) - Number(normalize(a.campus.name) === main)
+    );
   }
 
-  function renderCampus(campus, key) {
+  function renderCampus(campus, key, main, plans, reference) {
     const card = element('article', null, 'campus-card');
-    card.append(element('h5', campus.name));
+    card.append(element('h5', campus.name + (main ? '（主校区）' : '')));
     const coordinates = Number.isFinite(campus.latitude) && Number.isFinite(campus.longitude)
       ? `${campus.latitude}, ${campus.longitude}` : '';
     card.append(element('p', campus.location || coordinates || '地理位置暂无资料'));
+    if (campus.address_checked || campus.status) {
+      const metadata = [campus.address_checked ? '已核对官网地址' : '', campus.as_of, campus.status].filter(Boolean);
+      card.append(element('p', metadata.join(' · ')));
+    } else if (campus.location && data.locations) {
+      card.append(element('p', '已有地址待本轮复核。'));
+    }
     if (campus.enrollment?.length) card.append(renderEnrollment(campus.enrollment, key));
-    else card.append(element('p', '校区在读人数暂无可核验数据。'));
+    else card.append(element('p', '校区实际在读人数暂无可核验数据。'));
+    const names = [campus.name, ...(campus.aliases || [])].map(normalize);
+    for (const row of plans?.campuses || []) {
+      if (!names.includes(normalize(row.name))) continue;
+      const kind = reference ? '广东招生计划参考小计' : '广东招生计划归集';
+      card.append(element('p', `${kind} ${number.format(row.total)} 人 · ${row.scope} · ${Object.keys(row.by_year).join('、')} 年`));
+    }
     if (campus.colleges?.length) card.append(element('p', `已核实学院　${campus.colleges.join('、')}`));
     else card.append(element('p', '校区学院名单暂无可核验数据。'));
     if (campus.notes) card.append(element('p', campus.notes));
-    card.append(sourceLinks([campus.source, campus.colleges_source, campus.additional_source, campus.supplemental_source], key));
+    card.append(sourceLinks([
+      campus.address_source || campus.source, campus.profile_source, campus.colleges_source,
+      campus.additional_source, campus.supplemental_source
+    ], key));
     return card;
+  }
+
+  function planTable(caption, rows, years, complete) {
+    const details = element('details', null, 'plan-table');
+    details.append(element('summary', caption));
+    details.addEventListener('toggle', () => {
+      if (!details.open || details.querySelector('table')) return;
+      const table = element('table', null, 'score-table');
+      table.createCaption().textContent = caption;
+      const heading = table.createTHead().insertRow();
+      for (const text of ['名称／口径', ...years, complete ? '合计' : '已核验小计']) {
+        const th = element('th', text);
+        th.scope = 'col';
+        heading.append(th);
+      }
+      const body = table.createTBody();
+      for (const row of rows) {
+        const line = body.insertRow();
+        line.insertCell().textContent = [row.name, row.college || row.scope].filter(Boolean).join(' · ');
+        for (const year of years) {
+          line.insertCell().textContent = row.by_year[year] == null ? '—' : number.format(row.by_year[year]);
+        }
+        line.insertCell().textContent = number.format(row.total);
+      }
+      details.append(table);
+    });
+    return details;
+  }
+
+  function renderPlans(school) {
+    const reference = !school.plans && Boolean(school.referencePlans);
+    const plan = school.plans || school.referencePlans;
+    const section = block('广东本科招生计划（2023–2026）');
+    if (!plan) {
+      section.append(element('p', (data.plans || failed.has('plans')) && (data.referencePlans || failed.has('referencePlans'))
+        ? '暂无已收录的广东分专业计划。' : '正在加载招生计划…'));
+      return section;
+    }
+    const years = (reference ? data.referencePlans : data.plans).years;
+    if (reference) section.append(element('p', '二次资料整理的普通本科历史类、物理类年度计划。'));
+    for (const year of years) {
+      const yearly = plan.annual[year];
+      if (!yearly) {
+        section.append(element('p', `${year} 年 · 暂无来源`));
+        continue;
+      }
+      const coverage = reference
+        ? (yearly.complete ? ' · 已比对正式投档计划总量' : ' · 覆盖待核实')
+        : (yearly.complete ? '' : ' · 部分明细');
+      section.append(element('p', `${year} 年 · ${number.format(yearly.total)} 人 · ${yearly.scope}${coverage}`));
+      section.append(sourceLinks(yearly.source, 'plans', `${year} 年招生计划`));
+    }
+    if (plan.total != null) {
+      section.append(element('p', `${reference ? '四年参考合计' : '四年计划合计'} ${number.format(plan.total)} 人。`));
+    } else if (reference) {
+      section.append(element('p', `已收录明细小计 ${number.format(plan.known_year_total)} 人，四年资料有待核实。`));
+    } else {
+      section.append(element('p', '四年同口径资料待补齐。'));
+    }
+    section.append(element('p', '计划名额按广东生源汇总。实际在读人数见学校与校区资料。招生大类保留原名。“—”表示该年无同名记录或资料缺失。'));
+    const allMajors = plan.total != null && Object.values(plan.annual).every(y => y.complete);
+    if (plan.majors?.length) section.append(planTable('按专业或招生大类', plan.majors, years, allMajors));
+    if (plan.colleges?.length) section.append(planTable('按学院（已确认归属）', plan.colleges, years,
+      plan.total != null && Object.values(plan.annual).every(y => y.college_mapped === y.total)));
+    if (plan.campuses?.length) section.append(planTable(reference ? '按校区（办学地点参考）' : '按校区（已确认归属）', plan.campuses, years,
+      !reference && allMajors && Object.values(plan.annual).every(y => y.campus_mapped === y.total)));
+    return section;
   }
 
   function renderPlacements(placements) {
@@ -359,12 +463,23 @@ const schoolLookup = (() => {
     if (enrollment.records.length) totals.append(renderEnrollment(enrollment.records, enrollment.key));
     else totals.append(element('p', !data.enrollment && !failed.has('enrollment')
       ? '正在加载学校在读规模…' : '暂无可核验的学校在读人数。'));
-    content.append(totals);
+    content.append(totals, renderPlans(school));
 
     content.append(renderPlacements((school.campus?.college_placements || []).filter(entry => entry.undergraduate)));
     const campuses = block('校区信息');
     const campusRows = campusEntries(school);
-    for (const { campus, key } of campusRows) campuses.append(renderCampus(campus, key));
+    const main = normalize(school.locations?.main_campus);
+    const address = school.locations?.institution_address;
+    if (main && school.locations?.main_campus_source) {
+      campuses.append(sourceLinks([school.locations.main_campus_source], 'locations', '主校区认定来源'));
+    }
+    if (!main && address?.location) {
+      campuses.append(element('p', `校方公布地址　${address.location}`));
+      campuses.append(sourceLinks([address.source], 'locations', '学校地址来源'));
+    }
+    for (const { campus, key } of campusRows) {
+      campuses.append(renderCampus(campus, key, normalize(campus.name) === main, school.plans || school.referencePlans, !school.plans));
+    }
     if (!campusRows.length) campuses.append(element('p', failed.has('campus') ? '校区资料加载失败，请刷新重试。'
       : data.campus ? '暂无可核验的校区资料。' : '正在加载校区资料…'));
     content.append(campuses);

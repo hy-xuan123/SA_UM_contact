@@ -115,7 +115,27 @@
           ],
           "colleges_source": "https://hr.zju.edu.cn/_upload/article/files/f3/61/d95aa7944cc99f47b9bf9bd3a583/a5fcc98d-1d91-4dfe-af97-83c641061e39.pdf#page=56",
           "latitude": 30.519722,
-          "longitude": 120.73114
+          "longitude": 120.73114,
+          "enrollment": [
+            {
+              "scope": "在校学生",
+              "count": 3255,
+              "as_of": "2026-09-30",
+              "source": "https://www.intl.zju.edu.cn/zh-hans/about/campus-introduce"
+            },
+            {
+              "scope": "本科生",
+              "count": 1695,
+              "as_of": "2026-09-30",
+              "source": "https://www.intl.zju.edu.cn/zh-hans/about/campus-introduce"
+            },
+            {
+              "scope": "研究生",
+              "count": 1560,
+              "as_of": "2026-09-30",
+              "source": "https://www.intl.zju.edu.cn/zh-hans/about/campus-introduce"
+            }
+          ]
         }
       ],
       "college_placements": [
@@ -456,7 +476,17 @@
             "分子科学与工程学院"
           ],
           "colleges_source": "https://www2.scut.edu.cn/gzic/30309/list.psp",
-          "notes": "已公开的部分新工科学院。"
+          "notes": "已公开的部分新工科学院。",
+          "enrollment": [
+            {
+              "scope": "在校生（本硕博）",
+              "count": 4000,
+              "as_of": "2024-11-08校方报道",
+              "source": "https://www2.scut.edu.cn/gzic/2024/1108/c31079a566929/page.htm",
+              "approximate": true,
+              "qualifier": "近"
+            }
+          ]
         }
       ],
       "college_placements": [
@@ -627,6 +657,18 @@
         "广工"
       ],
       "enrollment": [
+        {
+          "scope": "在校生",
+          "count": 55746,
+          "as_of": "2026年3月",
+          "source": "https://www.gdut.edu.cn/xxgk/tjsj.htm"
+        },
+        {
+          "scope": "本科生",
+          "count": 39916,
+          "as_of": "2026年3月",
+          "source": "https://www.gdut.edu.cn/xxgk/tjsj.htm"
+        },
         {
           "scope": "在校学生总数",
           "count": 56724,
@@ -896,7 +938,23 @@
             "网络空间安全学院"
           ],
           "colleges_source": "https://zsb.jnu.edu.cn/2025/1205/c40322a847522/page.htm",
-          "notes": "列自2026年国际本科招生专业表，限表列招生专业。"
+          "notes": "列自2026年国际本科招生专业表，限表列招生专业。",
+          "enrollment": [
+            {
+              "scope": "在校学生",
+              "count": 18000,
+              "as_of": "2024-12-03校方公告",
+              "source": "https://www.jnu.edu.cn/2024/1203/c2632a826927/page.psp",
+              "approximate": true,
+              "qualifier": "余"
+            },
+            {
+              "scope": "港澳台侨及国际学生",
+              "count": 6412,
+              "as_of": "2024-12-03校方公告",
+              "source": "https://www.jnu.edu.cn/2024/1203/c2632a826927/page.psp"
+            }
+          ]
         },
         {
           "name": "广州广园东校区",
@@ -907,15 +965,51 @@
           "name": "深圳校区",
           "location": "深圳市南山区侨城东街6号",
           "source": "https://zsb.jnu.edu.cn/2026/0601/c40320a856388/page.htm",
-          "notes": "深圳校区各专业2026级新生第一学年在广州石牌校区集中培养，此后回深圳校区培养。"
+          "notes": "深圳校区各专业2026级新生第一学年在广州石牌校区集中培养，此后回深圳校区培养。",
+          "enrollment": [
+            {
+              "scope": "全日制在读境内外学生",
+              "count": 1600,
+              "as_of": "校区简介未注明统计日",
+              "source": "https://sz.jnu.edu.cn/lsyg/",
+              "approximate": true,
+              "qualifier": "余"
+            }
+          ]
         },
         {
           "name": "珠海校区",
           "location": "珠海市香洲区前山路206号",
-          "source": "https://zsb.jnu.edu.cn/2026/0601/c40320a856388/page.htm"
+          "source": "https://zsb.jnu.edu.cn/2026/0601/c40320a856388/page.htm",
+          "enrollment": [
+            {
+              "scope": "各类学生",
+              "count": 6736,
+              "as_of": "校区简介未注明统计日",
+              "source": "https://zh.jnu.edu.cn/8369/list.htm"
+            }
+          ]
         }
       ],
       "enrollment": [
+        {
+          "scope": "全日制学生",
+          "count": 51164,
+          "as_of": "120周年校庆概况，统计日未注明",
+          "source": "https://120th.jnu.edu.cn/xsyg/main.htm"
+        },
+        {
+          "scope": "本科生",
+          "count": 33561,
+          "as_of": "120周年校庆概况，统计日未注明",
+          "source": "https://120th.jnu.edu.cn/xsyg/main.htm"
+        },
+        {
+          "scope": "研究生",
+          "count": 17603,
+          "as_of": "120周年校庆概况，统计日未注明",
+          "source": "https://120th.jnu.edu.cn/xsyg/main.htm"
+        },
         {
           "scope": "全日制本科生",
           "count": 33109,
@@ -1023,7 +1117,21 @@
             "阿伯丁数据科学与人工智能学院",
             "雷恩数智商学院"
           ],
-          "colleges_source": "https://www.scnu.edu.cn/sitemap"
+          "colleges_source": "https://www.scnu.edu.cn/sitemap",
+          "enrollment": [
+            {
+              "scope": "全日制在籍在读",
+              "count": 8338,
+              "as_of": "校区简介未注明统计日",
+              "source": "https://fsc.scnu.edu.cn/aboutcampus/"
+            },
+            {
+              "scope": "本科生",
+              "count": 6901,
+              "as_of": "校区简介未注明统计日",
+              "source": "https://fsc.scnu.edu.cn/aboutcampus/"
+            }
+          ]
         },
         {
           "name": "汕尾校区滨海校园",
@@ -1313,6 +1421,12 @@
     },
     "广州大学": {
       "enrollment": [
+        {
+          "scope": "全日制本科生及硕博研究生（分项相加）",
+          "count": 39461,
+          "as_of": "学校简介未注明统计日",
+          "source": "https://www.gzhu.edu.cn/xxgk/xxjj.htm"
+        },
         {
           "scope": "在校全日制本科生",
           "count": 29193,
