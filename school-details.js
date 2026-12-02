@@ -473,7 +473,8 @@ const schoolLookup = (() => {
     if (main && school.locations?.main_campus_source) {
       campuses.append(sourceLinks([school.locations.main_campus_source], 'locations', '主校区认定来源'));
     }
-    if (!main && address?.location) {
+    const listedAddress = campusRows.some(({ campus }) => normalize(campus.location) === normalize(address?.location));
+    if (!main && address?.location && !listedAddress) {
       campuses.append(element('p', `校方公布地址　${address.location}`));
       campuses.append(sourceLinks([address.source], 'locations', '学校地址来源'));
     }
