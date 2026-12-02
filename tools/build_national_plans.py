@@ -21,6 +21,7 @@ REFERENCE_SCOPE = "二次公开汇编中可识别的本科计划（各地区公�
 OFFICIAL_LABEL = "校方原表"
 REFERENCE_LABEL = "二次汇编"
 MIRROR_LABEL = "校方原表转载"
+PROVINCE_LABEL = "考试院原表"
 SEPARATE_ADMISSION = {
     "北京师范大学": ("北京师范大学(珠海校区)",),
     "北京邮电大学": ("北京邮电大学(宏福校区)",),
@@ -32,10 +33,11 @@ SEPARATE_ADMISSION = {
     "中国人民大学": ("中国人民大学(苏州校区)",),
 }
 ADMISSION_ALIASES = {"山东大学(威海)": ("山东大学威海分校", "山东大学(威海校区)")}
-PG_SPECIAL = re.compile(r"专项|公费师范|免费师范|优师|国家急需|对口援疆|民族预科|预科班|定向")
+SPECIAL_BATCH = re.compile(r"专项|公费师范|免费师范|优师|国家急需|对口援疆|民族预科|预科班|定向")
 NOT_BACHELOR = re.compile(r"专科|高职|专升本|三校生|中职|五年制高职|高本贯通|高起本")
 ACADEMIC_STAGE = re.compile(r"报到|住宿|入住|迁往|第一至|前[一二三四两12]年|后[一二三四两12]年|"
-                            r"学位证|颁发.{0,12}校区|跨校区|分流至")
+                            r"学位证|颁发.{0,12}校区|跨校区|分流至|转至.{0,12}校区")
+SPECIAL_LOCATION = re.compile(r"异地培养|校外培养|联合培养|合作办学|交流学习")
 
 
 def normalize(value):
@@ -48,9 +50,10 @@ def seats(value):
 
 
 def is_undergraduate(batch, duration):
+    batch = re.sub(r"高职\s*\(?本科\)?", "本科", normalize(batch))
     if NOT_BACHELOR.search(batch):
         return False
-    if "本科" in batch or re.search(r"本[一二][批段]", batch) or PG_SPECIAL.search(batch):
+    if "本科" in batch or re.search(r"本[一二][批段]", batch) or SPECIAL_BATCH.search(batch):
         return True
     return bool(re.fullmatch(r"[45678](?:\.0)?年?|[四五六七八]年", normalize(duration)))
 
@@ -70,6 +73,11 @@ def school_names(dataset, targets):
         for alias in [PROVIDER_NAMES.get(name), *records.get(name, {}).get("aliases", []), *ADMISSION_ALIASES.get(name, ())]:
             if alias:
                 aliases[key(alias)].add(name)
+    for name, record in records.items():
+        if key(name) not in exact:
+            for alias in record.get("aliases", []):
+                if old := exact.get(key(alias)):
+                    aliases[key(name)].add(old)
     # Only an unambiguous directory alias is eligible. Parentheses often identify separate admissions codes.
     return exact | {alias: next(iter(values)) for alias, values in aliases.items()
                     if len(values) == 1 and alias not in exact}
@@ -159,6 +167,17 @@ def confirmed_plans(paths, regional_paths):
     return result
 
 
+def fill_provincial_plans(official, paths, names):
+    for path in paths:
+        for printed_name, record in load(path)["schools"].items():
+            school = names.get(key(printed_name))
+            if not school:
+                continue
+            for year, yearly in record["years"].items():
+                for province, plan in yearly["provinces"].items():
+                    official.setdefault((school, int(year), province), dict(plan, source_kind="province_authority"))
+
+
 def single_campus_evidence(paths):
     declarations = defaultdict(set)
     for path in paths:
@@ -166,8 +185,14 @@ def single_campus_evidence(paths):
             for entry in record.get("undergraduate_campuses", []):
                 if valid_source(entry.get("source")) and entry.get("name"):
                     for year in entry.get("years", []):
-                        declarations[school, int(year)].add((entry["name"], entry["source"]))
-    return {k: sorted(v)[0] for k, v in declarations.items() if len({name for name, _ in v}) == 1}
+                        exclude = tuple(key(major) for major in entry.get("exclude_majors", []))
+                        declarations[school, int(year)].add((entry["name"], entry["source"], exclude))
+    result = {}
+    for location, entries in declarations.items():
+        if len({campus for campus, _, _ in entries}) == 1:
+            name, source, _ = min(entries)
+            result[location] = (name, source, {major for _, _, names in entries for major in names})
+    return result
 
 
 def location_names(school):
@@ -191,14 +216,29 @@ def hinted_campus(row, known):
     return None
 
 
-def add_location(row, official, known, single, url):
+def add_location(row, year, official, known, single, url, directory):
+    route = row.get("campus_path") or []
+    basis = row.get("placement_scope", "")
+    if (official and not row.get("campus") and year == YEARS[-1] and isinstance(route, list)
+            and len(route) > 1 and row.get("placement_source")):
+        first = route[0].get("campus") if isinstance(route[0], dict) else route[0]
+        if isinstance(first, str) and first and re.search(
+                rf"(?:前[一二三四1234]年|第[一1](?:学)?年)在?{re.escape(key(first))}", key(basis)):
+            return dict(row, campus=first, placement_scope=f"{year}级第一学年 · {basis}")
     if row.get("campus") or row.get("placement_source"):
         return row
     candidate = None if official else hinted_campus(row, known)
+    name = key(row["major"])
+    qualifier = re.match(r"\([^()]{1,60}\)", key(row.get("major_note")))
     if candidate:
+        labels = (name, name + qualifier[0]) if qualifier else (name,)
+        if any(rule["block_secondary_campus"] for label in labels for rule in directory.major_rules.get((year, label), [])):
+            return row
         return dict(row, campus=candidate, placement_source=url, placement_scope="分省招生计划备注所列办学地点（二次汇编）")
-    if single and not ACADEMIC_STAGE.search(normalize(row.get("major_note"))):
-        return dict(row, campus=single[0], placement_source=single[1], placement_scope="当届招生资料所列统一本科教学地点")
+    context = " ".join(normalize(row.get(field)) for field in ("major", "major_note", "batch"))
+    if single and not (ACADEMIC_STAGE.search(context) or SPECIAL_LOCATION.search(context)):
+        if name not in single[2] and (not qualifier or name + qualifier[0] not in single[2]):
+            return dict(row, campus=single[0], placement_source=single[1], placement_scope="当届招生资料所列统一本科教学地点")
     return row
 
 
@@ -221,11 +261,11 @@ def audit_plan(db, school, year, province, plan, official, directory, known, sin
     refs = sources(plan.get("source"))
     if not refs:
         raise ValueError(f"Missing plan source for {school}, {year}, {province}")
-    rows = [add_location(row, official, known, single, refs[0]) for row in plan["rows"]]
+    rows = [add_location(row, year, official, known, single, refs[0], directory) for row in plan["rows"]]
     records = list(directory.use_plan(year, dict(plan, rows=rows), official, province))
     summary = directory.annual[year]
     pending = summary["not_allocated"] - summary["campus_only"]
-    origin = MIRROR_LABEL if plan.get("source_kind") == "school_archive_mirror" else OFFICIAL_LABEL
+    origin = {"school_archive_mirror": MIRROR_LABEL, "province_authority": PROVINCE_LABEL}.get(plan.get("source_kind"), OFFICIAL_LABEL)
     cursor = db.execute("INSERT INTO province_plan VALUES (NULL,?,?,?,?,?,?,?,?,?,?,?)", (
         school, year, province, origin if official else REFERENCE_LABEL, summary["scope"],
         json.dumps(refs, ensure_ascii=False), summary["total"], summary["allocated"], summary["campus_only"],
@@ -242,9 +282,14 @@ def build_database(args, path):
     official = confirmed_plans(args.official, args.guangdong)
     extras = {school for school, _, _ in official}
     if args.include_directory:
-        extras.update(load(args.dataset / "school_directory.json")["schools"])
+        records = load(args.dataset / "school_directory.json")["schools"]
+        registered = {key(name) for name in records}
+        legacy = {key(row["name"]) for row in load(args.dataset / "index.json")} - registered
+        extras.update(name for name, record in records.items()
+                      if not any(key(alias) in legacy for alias in record.get("aliases", [])))
     directory, targets, map_names = load_directory(args.dataset, args.mappings, args.rosters, extras)
     names = school_names(args.dataset, targets)
+    fill_provincial_plans(official, args.province_official, names)
     unsplit = {(school, year) for school, year, region in official if region == UNSPLIT}
     if any(region != UNSPLIT and (school, year) in unsplit for school, year, region in official):
         raise ValueError("Unsplit nationwide plans would overlap primary province records")
@@ -290,7 +335,7 @@ def results(db, directory, targets):
         record["assigned"] += assigned
         record["campus_only"] += campus_only
         record["pending"] += pending
-        origin = {OFFICIAL_LABEL: 1, MIRROR_LABEL: 2}.get(kind, 0)
+        origin = {OFFICIAL_LABEL: 1, MIRROR_LABEL: 2, PROVINCE_LABEL: 3}.get(kind, 0)
         values = [total, assigned, campus_only, origin, reference_keys(refs), complete]
         if region == UNSPLIT:
             record["unsplit"] = values
@@ -381,6 +426,7 @@ def main():
     parser.add_argument("--include-directory", action="store_true", help="Include historical data for every listed undergraduate institution")
     parser.add_argument("--platform", nargs="+", type=Path, default=[])
     parser.add_argument("--official", nargs="+", type=Path, default=[])
+    parser.add_argument("--province-official", nargs="*", type=Path, default=[])
     parser.add_argument("--guangdong", nargs="+", type=Path, default=[])
     parser.add_argument("--mappings", nargs="+", type=Path, default=[])
     parser.add_argument("--rosters", type=Path)

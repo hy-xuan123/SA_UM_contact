@@ -495,7 +495,7 @@ const schoolLookup = (() => {
       }
       if (annual.unsplit) {
         const [total, assigned, campusOnly, , urls] = annual.unsplit;
-        section.append(element('p', `${year} 年 · 全国未分省计划 ${number.format(total)} 个 · 按学院归集 ${number.format(assigned)} 个 · 仅确认校区 ${number.format(campusOnly)} 个`));
+        section.append(element('p', `${year} 年 · 全国未分省计划 ${number.format(total)} 个 · 按学院归集 ${number.format(assigned)} 个 · 仅确认校区 ${number.format(campusOnly)} 个 · 校区待核验 ${number.format(annual.pending)} 个`));
         section.append(sourceLinks(urls.map(index => sources[index]), 'nationalPlan', '校方未分省原表'));
         continue;
       }
@@ -526,7 +526,7 @@ const schoolLookup = (() => {
           }
           const [total, assigned, campusOnly, origin, urls, complete] = values;
           for (const value of [total, assigned, campusOnly]) line.insertCell().textContent = number.format(value);
-          const label = origin === 2 ? '校方原表转载' : origin === 1 ? (complete ? '校方原表' : '校方原表（部分明细）') : '二次汇编';
+          const label = ['二次汇编', complete ? '校方原表' : '校方原表（部分明细）', '校方原表转载', '考试院原表'][origin];
           line.insertCell().append(sourceLinks(urls.map(index => sources[index]), 'nationalPlan', label));
         }
         details.append(table);

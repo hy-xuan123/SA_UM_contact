@@ -128,6 +128,7 @@ class School:
             "use_campus": row.get("allocation") is True and kind in PLACE_TYPES,
             "major_source": row.get("major_source") or source,
             "provinces": provinces,
+            "block_secondary_campus": row.get("block_secondary_campus") is True,
         }
         for year in years:
             if major:
