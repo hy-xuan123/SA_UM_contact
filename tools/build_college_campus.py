@@ -53,7 +53,6 @@ class School:
         self.college_aliases = {}
         self.campuses = {}
         self.campus_aliases = {}
-        self.placements = []
         self.college_rules = defaultdict(list)
         self.major_rules = defaultdict(list)
         self.roster_sources = []
