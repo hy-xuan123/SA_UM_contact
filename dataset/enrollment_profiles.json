@@ -1,0 +1,3791 @@
+{
+  "schools": {
+    "上海中医药大学": {
+      "enrollment": [
+        {
+          "scope": "全日制在校生",
+          "count": 10000,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.shutcm.edu.cn/6537/list.htm",
+          "approximate": true,
+          "qualifier": "近"
+        }
+      ],
+      "local_snapshot": "上海中医药大学_1.html",
+      "retrieved_on": "2026-12-02"
+    },
+    "上海大学": {
+      "enrollment": [
+        {
+          "scope": "全日制本科生",
+          "count": 19687,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.shu.edu.cn/xxgk/xxjj.htm"
+        },
+        {
+          "scope": "研究生",
+          "count": 19987,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.shu.edu.cn/xxgk/xxjj.htm"
+        }
+      ],
+      "local_snapshot": "上海大学_1.html",
+      "retrieved_on": "2026-12-02",
+      "campuses": [
+        {
+          "name": "校本部",
+          "source": "https://www.shu.edu.cn/xxgk/xxjj.htm",
+          "location": "上海市",
+          "notes": "官网简介列明校区，位置标至城市。"
+        },
+        {
+          "name": "延长校区",
+          "source": "https://www.shu.edu.cn/xxgk/xxjj.htm",
+          "location": "上海市",
+          "notes": "官网简介列明校区，位置标至城市。"
+        },
+        {
+          "name": "嘉定校区",
+          "source": "https://www.shu.edu.cn/xxgk/xxjj.htm",
+          "location": "上海市",
+          "notes": "官网简介列明校区，位置标至城市。"
+        }
+      ]
+    },
+    "上海师范大学": {
+      "enrollment": [
+        {
+          "scope": "全日制本科生",
+          "count": 20000,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.shnu.edu.cn/30331/list.htm",
+          "approximate": true,
+          "qualifier": "余"
+        },
+        {
+          "scope": "研究生",
+          "count": 10000,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.shnu.edu.cn/30331/list.htm",
+          "approximate": true,
+          "qualifier": "余"
+        }
+      ],
+      "local_snapshot": "上海师范大学_1.html",
+      "retrieved_on": "2026-12-02",
+      "campuses": [
+        {
+          "name": "徐汇校区",
+          "source": "https://www.shnu.edu.cn/30331/list.htm",
+          "location": "上海市徐汇区"
+        },
+        {
+          "name": "奉贤校区",
+          "source": "https://www.shnu.edu.cn/30331/list.htm",
+          "location": "上海市奉贤区"
+        }
+      ]
+    },
+    "上海海洋大学": {
+      "enrollment": [
+        {
+          "scope": "全日制本科生",
+          "count": 13200,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.shou.edu.cn/xxgk_93/list.htm",
+          "approximate": true,
+          "qualifier": "余"
+        },
+        {
+          "scope": "在籍研究生",
+          "count": 7400,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.shou.edu.cn/xxgk_93/list.htm",
+          "approximate": true,
+          "qualifier": "余"
+        }
+      ],
+      "local_snapshot": "上海海洋大学_1.html",
+      "retrieved_on": "2026-12-02",
+      "campuses": [
+        {
+          "name": "沪城环路校区",
+          "source": "https://www.shou.edu.cn/xxgk_93/list.htm",
+          "location": "上海市浦东新区沪城环路999号"
+        },
+        {
+          "name": "军工路校区",
+          "source": "https://www.shou.edu.cn/xxgk_93/list.htm",
+          "location": "上海市杨浦区军工路318号"
+        }
+      ]
+    },
+    "上海理工大学": {
+      "enrollment": [
+        {
+          "scope": "全日制在校生",
+          "count": 30000,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.usst.edu.cn/xxgk/list.htm",
+          "approximate": true,
+          "qualifier": "余"
+        },
+        {
+          "scope": "本科生",
+          "count": 17000,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.usst.edu.cn/xxgk/list.htm",
+          "approximate": true,
+          "qualifier": "余"
+        },
+        {
+          "scope": "研究生",
+          "count": 12000,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.usst.edu.cn/xxgk/list.htm",
+          "approximate": true,
+          "qualifier": "余"
+        }
+      ],
+      "local_snapshot": "上海理工大学_1.html",
+      "retrieved_on": "2026-12-02"
+    },
+    "上海科技大学": {
+      "enrollment": [
+        {
+          "scope": "在籍学生（含国科大学籍硕博生）",
+          "count": 6968,
+          "as_of": "2025年12月",
+          "source": "https://www.shanghaitech.edu.cn/1054/main.htm"
+        },
+        {
+          "scope": "本科生",
+          "count": 2082,
+          "as_of": "2025年12月",
+          "source": "https://www.shanghaitech.edu.cn/1054/main.htm"
+        }
+      ],
+      "local_snapshot": "上海科技大学_1.html",
+      "retrieved_on": "2026-12-02"
+    },
+    "东北农业大学": {
+      "enrollment": [
+        {
+          "scope": "全日制在校生",
+          "count": 35378,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.neau.edu.cn/xygk/xxjs.htm"
+        },
+        {
+          "scope": "本科生",
+          "count": 25132,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.neau.edu.cn/xygk/xxjs.htm"
+        },
+        {
+          "scope": "研究生",
+          "count": 9911,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.neau.edu.cn/xygk/xxjs.htm"
+        }
+      ],
+      "local_snapshot": "东北农业大学_1.html",
+      "retrieved_on": "2026-12-02"
+    },
+    "东北大学": {
+      "enrollment": [
+        {
+          "scope": "本科生及硕博研究生",
+          "count": 50000,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.neu.edu.cn/xygk/xxjj.htm",
+          "approximate": true,
+          "qualifier": "余"
+        }
+      ],
+      "local_snapshot": "东北大学_1.html",
+      "retrieved_on": "2026-12-02",
+      "campuses": [
+        {
+          "name": "南湖校区",
+          "source": "https://www.neu.edu.cn/xygk/xxjj.htm",
+          "location": "辽宁省沈阳市"
+        },
+        {
+          "name": "浑南校区",
+          "source": "https://www.neu.edu.cn/xygk/xxjj.htm",
+          "location": "辽宁省沈阳市"
+        },
+        {
+          "name": "沈河校区",
+          "source": "https://www.neu.edu.cn/xygk/xxjj.htm",
+          "location": "辽宁省沈阳市"
+        }
+      ]
+    },
+    "东北师范大学": {
+      "enrollment": [
+        {
+          "scope": "全日制本科生",
+          "count": 15000,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.nenu.edu.cn/xxgk/xxjj.htm",
+          "approximate": true,
+          "qualifier": "余"
+        },
+        {
+          "scope": "硕士研究生",
+          "count": 15000,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.nenu.edu.cn/xxgk/xxjj.htm",
+          "approximate": true,
+          "qualifier": "余"
+        },
+        {
+          "scope": "博士研究生",
+          "count": 3000,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.nenu.edu.cn/xxgk/xxjj.htm",
+          "approximate": true,
+          "qualifier": "余"
+        }
+      ],
+      "local_snapshot": "东北师范大学_1.html",
+      "retrieved_on": "2026-12-02",
+      "campuses": [
+        {
+          "name": "人民大街校区",
+          "source": "https://www.nenu.edu.cn/xxgk/xxjj.htm",
+          "location": "长春市",
+          "notes": "官网简介列明校区，位置标至城市。"
+        },
+        {
+          "name": "净月大街校区",
+          "source": "https://www.nenu.edu.cn/xxgk/xxjj.htm",
+          "location": "长春市",
+          "notes": "官网简介列明校区，位置标至城市。"
+        }
+      ]
+    },
+    "东北林业大学": {
+      "enrollment": [
+        {
+          "scope": "全日制本科生及研究生",
+          "count": 31000,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.nefu.edu.cn/xxgk/xxjj.htm",
+          "approximate": true,
+          "qualifier": "余"
+        },
+        {
+          "scope": "本科生",
+          "count": 20400,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.nefu.edu.cn/xxgk/xxjj.htm",
+          "approximate": true,
+          "qualifier": "余"
+        },
+        {
+          "scope": "研究生",
+          "count": 11000,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.nefu.edu.cn/xxgk/xxjj.htm",
+          "approximate": true,
+          "qualifier": "余"
+        }
+      ],
+      "local_snapshot": "东北林业大学_1.html",
+      "retrieved_on": "2026-12-02"
+    },
+    "东华大学": {
+      "enrollment": [
+        {
+          "scope": "本科生",
+          "count": 15000,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.dhu.edu.cn/xxjs_18902/list.htm",
+          "approximate": true,
+          "qualifier": "余"
+        },
+        {
+          "scope": "硕士研究生",
+          "count": 10100,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.dhu.edu.cn/xxjs_18902/list.htm",
+          "approximate": true,
+          "qualifier": "余"
+        },
+        {
+          "scope": "博士研究生",
+          "count": 2800,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.dhu.edu.cn/xxjs_18902/list.htm",
+          "approximate": true,
+          "qualifier": "余"
+        }
+      ],
+      "local_snapshot": "东华大学_1.html",
+      "retrieved_on": "2026-12-02",
+      "campuses": [
+        {
+          "name": "松江校区",
+          "source": "https://www.dhu.edu.cn/xxjs_18902/list.htm",
+          "location": "上海市松江区人民北路2999号"
+        },
+        {
+          "name": "延安路校区",
+          "source": "https://www.dhu.edu.cn/xxjs_18902/list.htm",
+          "location": "上海市长宁区延安西路1882号"
+        },
+        {
+          "name": "新华路校区",
+          "source": "https://www.dhu.edu.cn/xxjs_18902/list.htm",
+          "location": "上海市"
+        }
+      ]
+    },
+    "中北大学": {
+      "enrollment": [
+        {
+          "scope": "全日制在校生",
+          "count": 45000,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.nuc.edu.cn/xxgk.htm",
+          "approximate": true,
+          "qualifier": "余"
+        },
+        {
+          "scope": "本科生",
+          "count": 37000,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.nuc.edu.cn/xxgk.htm",
+          "approximate": true,
+          "qualifier": "余"
+        },
+        {
+          "scope": "研究生",
+          "count": 8000,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.nuc.edu.cn/xxgk.htm",
+          "approximate": true,
+          "qualifier": "余"
+        }
+      ],
+      "local_snapshot": "中北大学_1.html",
+      "retrieved_on": "2026-12-02"
+    },
+    "中南大学": {
+      "enrollment": [
+        {
+          "scope": "全日制在校生",
+          "count": 66000,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.csu.edu.cn/zjzn/xxgk.htm",
+          "approximate": true,
+          "qualifier": "余"
+        },
+        {
+          "scope": "本科生",
+          "count": 36000,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.csu.edu.cn/zjzn/xxgk.htm",
+          "approximate": true,
+          "qualifier": "余"
+        },
+        {
+          "scope": "研究生",
+          "count": 27000,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.csu.edu.cn/zjzn/xxgk.htm",
+          "approximate": true,
+          "qualifier": "余"
+        }
+      ],
+      "local_snapshot": "中南大学_1.html",
+      "retrieved_on": "2026-12-02"
+    },
+    "中南财经政法大学": {
+      "enrollment": [
+        {
+          "scope": "全日制本科生",
+          "count": 21000,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.zuel.edu.cn/about/",
+          "approximate": true,
+          "qualifier": "余"
+        },
+        {
+          "scope": "硕士研究生",
+          "count": 9000,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.zuel.edu.cn/about/",
+          "approximate": true,
+          "qualifier": "余"
+        },
+        {
+          "scope": "博士研究生",
+          "count": 1500,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.zuel.edu.cn/about/",
+          "approximate": true,
+          "qualifier": "余"
+        }
+      ],
+      "local_snapshot": "中南财经政法大学_1.html",
+      "retrieved_on": "2026-12-02",
+      "campuses": [
+        {
+          "name": "南湖校区",
+          "source": "https://www.zuel.edu.cn/about/",
+          "location": "湖北省武汉市，南湖附近"
+        },
+        {
+          "name": "首义校区",
+          "source": "https://www.zuel.edu.cn/about/",
+          "location": "湖北省武汉市，黄鹤楼附近"
+        }
+      ]
+    },
+    "中国人民公安大学": {
+      "enrollment": [
+        {
+          "scope": "全日制在校生",
+          "count": 15000,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.ppsuc.edu.cn/xxgk/xxjj.htm",
+          "approximate": true,
+          "qualifier": "近"
+        }
+      ],
+      "local_snapshot": "中国人民公安大学_1.html",
+      "retrieved_on": "2026-12-02",
+      "campuses": [
+        {
+          "name": "木樨地校区",
+          "source": "https://www.ppsuc.edu.cn/xxgk/xxjj.htm",
+          "location": "北京市",
+          "notes": "官网简介列明校区，位置标至城市。"
+        },
+        {
+          "name": "团河校区",
+          "source": "https://www.ppsuc.edu.cn/xxgk/xxjj.htm",
+          "location": "北京市",
+          "notes": "官网简介列明校区，位置标至城市。"
+        }
+      ]
+    },
+    "中国人民大学": {
+      "enrollment": [
+        {
+          "scope": "在学学生",
+          "count": 29825,
+          "as_of": "2026年9月",
+          "source": "https://www.ruc.edu.cn/xuexiaojianjie.html"
+        },
+        {
+          "scope": "本科生",
+          "count": 12235,
+          "as_of": "2026年9月",
+          "source": "https://www.ruc.edu.cn/xuexiaojianjie.html"
+        },
+        {
+          "scope": "硕士生",
+          "count": 11665,
+          "as_of": "2026年9月",
+          "source": "https://www.ruc.edu.cn/xuexiaojianjie.html"
+        },
+        {
+          "scope": "博士生",
+          "count": 5925,
+          "as_of": "2026年9月",
+          "source": "https://www.ruc.edu.cn/xuexiaojianjie.html"
+        }
+      ],
+      "local_snapshot": "中国人民大学_1.html",
+      "retrieved_on": "2026-12-02"
+    },
+    "中国地质大学（北京）": {
+      "enrollment": [
+        {
+          "scope": "在校生",
+          "count": 20000,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.cugb.edu.cn/xxjj.jhtml",
+          "approximate": true,
+          "qualifier": "近"
+        },
+        {
+          "scope": "本科生",
+          "count": 9400,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.cugb.edu.cn/xxjj.jhtml",
+          "approximate": true,
+          "qualifier": "余"
+        }
+      ],
+      "local_snapshot": "中国地质大学（北京）_1.html",
+      "retrieved_on": "2026-12-02"
+    },
+    "中国地质大学（武汉）": {
+      "enrollment": [
+        {
+          "scope": "在校学生（不含另列学历继续教育）",
+          "count": 34120,
+          "as_of": "2026年11月",
+          "source": "https://www.cug.edu.cn/xxgk.htm",
+          "approximate": true,
+          "qualifier": "余"
+        },
+        {
+          "scope": "本科生",
+          "count": 19000,
+          "as_of": "2026年11月",
+          "source": "https://www.cug.edu.cn/xxgk.htm",
+          "approximate": true,
+          "qualifier": "余"
+        }
+      ],
+      "local_snapshot": "中国地质大学（武汉）_1.html",
+      "retrieved_on": "2026-12-02",
+      "campuses": [
+        {
+          "name": "南望山校区",
+          "source": "https://www.cug.edu.cn/xxgk.htm",
+          "location": "湖北省武汉市东湖之畔、南望山麓"
+        },
+        {
+          "name": "未来城校区",
+          "source": "https://www.cug.edu.cn/xxgk.htm",
+          "location": "湖北省武汉新城中心片区"
+        }
+      ]
+    },
+    "中国海洋大学": {
+      "enrollment": [
+        {
+          "scope": "在校生",
+          "count": 39000,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.ouc.edu.cn/31000/list.htm",
+          "approximate": true,
+          "qualifier": "余"
+        },
+        {
+          "scope": "本科生",
+          "count": 19090,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.ouc.edu.cn/31000/list.htm",
+          "approximate": true,
+          "qualifier": "余"
+        }
+      ],
+      "local_snapshot": "中国海洋大学_1.html",
+      "retrieved_on": "2026-12-02",
+      "campuses": [
+        {
+          "name": "崂山校区",
+          "source": "https://www.ouc.edu.cn/31000/list.htm",
+          "location": "青岛市",
+          "notes": "官网简介列明校区，位置标至城市。"
+        },
+        {
+          "name": "鱼山校区",
+          "source": "https://www.ouc.edu.cn/31000/list.htm",
+          "location": "青岛市",
+          "notes": "官网简介列明校区，位置标至城市。"
+        },
+        {
+          "name": "浮山校区",
+          "source": "https://www.ouc.edu.cn/31000/list.htm",
+          "location": "青岛市",
+          "notes": "官网简介列明校区，位置标至城市。"
+        },
+        {
+          "name": "西海岸校区",
+          "source": "https://www.ouc.edu.cn/31000/list.htm",
+          "location": "青岛市",
+          "notes": "官网简介列明校区，位置标至城市。"
+        }
+      ]
+    },
+    "中国石油大学（北京）": {
+      "enrollment": [
+        {
+          "scope": "北京本部全日制本科生",
+          "count": 9400,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.cup.edu.cn/xxgk/xxjj/index.htm",
+          "approximate": true,
+          "qualifier": "余"
+        },
+        {
+          "scope": "克拉玛依校区全日制本科生",
+          "count": 9000,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.cup.edu.cn/xxgk/xxjj/index.htm",
+          "approximate": true,
+          "qualifier": "余"
+        }
+      ],
+      "local_snapshot": "中国石油大学（北京）_1.html",
+      "retrieved_on": "2026-12-02",
+      "campuses": [
+        {
+          "name": "北京本部",
+          "source": "https://www.cup.edu.cn/xxgk/xxjj/index.htm",
+          "location": "北京市",
+          "enrollment": [
+            {
+              "scope": "全日制本科生",
+              "count": 9400,
+              "as_of": "官网简介未注明统计日",
+              "source": "https://www.cup.edu.cn/xxgk/xxjj/index.htm",
+              "approximate": true,
+              "qualifier": "余"
+            }
+          ]
+        },
+        {
+          "name": "克拉玛依校区",
+          "source": "https://www.cup.edu.cn/xxgk/xxjj/index.htm",
+          "location": "新疆维吾尔自治区克拉玛依市",
+          "enrollment": [
+            {
+              "scope": "全日制本科生",
+              "count": 9000,
+              "as_of": "官网简介未注明统计日",
+              "source": "https://www.cup.edu.cn/xxgk/xxjj/index.htm",
+              "approximate": true,
+              "qualifier": "余"
+            }
+          ]
+        }
+      ]
+    },
+    "中国石油大学（华东）": {
+      "enrollment": [
+        {
+          "scope": "全日制本科生",
+          "count": 19000,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.upc.edu.cn/xygk/xxjj.htm",
+          "approximate": true,
+          "qualifier": "余"
+        },
+        {
+          "scope": "研究生",
+          "count": 11000,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.upc.edu.cn/xygk/xxjj.htm",
+          "approximate": true,
+          "qualifier": "余"
+        }
+      ],
+      "local_snapshot": "中国石油大学（华东）_1.html",
+      "retrieved_on": "2026-12-02",
+      "campuses": [
+        {
+          "name": "唐岛湾校区",
+          "source": "https://www.upc.edu.cn/xygk/xxjj.htm",
+          "location": "山东省青岛市唐岛湾"
+        },
+        {
+          "name": "古镇口校区",
+          "source": "https://www.upc.edu.cn/xygk/xxjj.htm",
+          "location": "古镇口"
+        }
+      ]
+    },
+    "中国矿业大学": {
+      "enrollment": [
+        {
+          "scope": "全日制普通本科生",
+          "count": 24000,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.cumt.edu.cn/xxgk/xxjj.htm",
+          "approximate": true,
+          "qualifier": "余"
+        },
+        {
+          "scope": "硕博研究生",
+          "count": 15000,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.cumt.edu.cn/xxgk/xxjj.htm",
+          "approximate": true,
+          "qualifier": "余"
+        }
+      ],
+      "local_snapshot": "中国矿业大学_1.html",
+      "retrieved_on": "2026-12-02"
+    },
+    "中国矿业大学（北京）": {
+      "enrollment": [
+        {
+          "scope": "在校生",
+          "count": 19000,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.cumtb.edu.cn/xxgk/xxgk.htm",
+          "approximate": true,
+          "qualifier": "余"
+        },
+        {
+          "scope": "本科生",
+          "count": 9700,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.cumtb.edu.cn/xxgk/xxgk.htm",
+          "approximate": true,
+          "qualifier": "余"
+        }
+      ],
+      "local_snapshot": "中国矿业大学（北京）_1.html",
+      "retrieved_on": "2026-12-02",
+      "campuses": [
+        {
+          "name": "学院路校区",
+          "source": "https://www.cumtb.edu.cn/xxgk/xxgk.htm",
+          "location": "北京市海淀区学院路"
+        },
+        {
+          "name": "沙河校区",
+          "source": "https://www.cumtb.edu.cn/xxgk/xxgk.htm",
+          "location": "北京市昌平区沙河高教园区"
+        }
+      ]
+    },
+    "中国科学技术大学": {
+      "campuses": [
+        {
+          "name": "东区",
+          "location": "安徽省合肥市金寨路96号",
+          "source": "https://gradschool.ustc.edu.cn/article/3387"
+        },
+        {
+          "name": "西区",
+          "location": "安徽省合肥市黄山路443号",
+          "source": "https://gradschool.ustc.edu.cn/article/3387"
+        },
+        {
+          "name": "南区",
+          "location": "安徽省合肥市徽州大道1129号",
+          "source": "https://gradschool.ustc.edu.cn/article/3387"
+        },
+        {
+          "name": "北区",
+          "location": "安徽省合肥市金寨路与黄山路交口",
+          "source": "https://gradschool.ustc.edu.cn/article/3387"
+        },
+        {
+          "name": "中区",
+          "location": "安徽省合肥市黄山路373号",
+          "source": "https://gradschool.ustc.edu.cn/article/3387"
+        },
+        {
+          "name": "高新校区",
+          "location": "安徽省合肥市高新区复兴路100号",
+          "source": "https://gradschool.ustc.edu.cn/article/3387"
+        }
+      ]
+    },
+    "中国科学院大学": {
+      "enrollment": [
+        {
+          "scope": "在学本科生",
+          "count": 1858,
+          "as_of": "2025年12月",
+          "source": "https://www.ucas.ac.cn/xxgk/xxjj/index.htm"
+        },
+        {
+          "scope": "在学研究生",
+          "count": 68096,
+          "as_of": "2025年12月",
+          "source": "https://www.ucas.ac.cn/xxgk/xxjj/index.htm"
+        }
+      ],
+      "local_snapshot": "中国科学院大学_1.html",
+      "retrieved_on": "2026-12-02",
+      "campuses": [
+        {
+          "name": "玉泉路校区",
+          "source": "https://www.ucas.ac.cn/xxgk/xxjj/index.htm",
+          "location": "北京市"
+        },
+        {
+          "name": "中关村校区",
+          "source": "https://www.ucas.ac.cn/xxgk/xxjj/index.htm",
+          "location": "北京市"
+        },
+        {
+          "name": "奥运村校区",
+          "source": "https://www.ucas.ac.cn/xxgk/xxjj/index.htm",
+          "location": "北京市"
+        },
+        {
+          "name": "雁栖湖校区",
+          "source": "https://www.ucas.ac.cn/xxgk/xxjj/index.htm",
+          "location": "北京市"
+        }
+      ]
+    },
+    "中国药科大学": {
+      "enrollment": [
+        {
+          "scope": "全日制在校生",
+          "count": 20986,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.cpu.edu.cn/xxgk_11458/list.htm"
+        },
+        {
+          "scope": "本专科生",
+          "count": 11575,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.cpu.edu.cn/xxgk_11458/list.htm"
+        },
+        {
+          "scope": "研究生",
+          "count": 9411,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.cpu.edu.cn/xxgk_11458/list.htm"
+        }
+      ],
+      "local_snapshot": "中国药科大学_1.html",
+      "retrieved_on": "2026-12-02",
+      "campuses": [
+        {
+          "name": "玄武门校区",
+          "source": "https://www.cpu.edu.cn/xxgk_11458/list.htm"
+        },
+        {
+          "name": "江宁校区",
+          "source": "https://www.cpu.edu.cn/xxgk_11458/list.htm"
+        }
+      ]
+    },
+    "中央民族大学": {
+      "enrollment": [
+        {
+          "scope": "全日制在校生",
+          "count": 26000,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.muc.edu.cn/xxgk1.htm",
+          "approximate": true,
+          "qualifier": "近"
+        },
+        {
+          "scope": "本预科生",
+          "count": 17000,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.muc.edu.cn/xxgk1.htm",
+          "approximate": true,
+          "qualifier": "近"
+        },
+        {
+          "scope": "研究生",
+          "count": 9000,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.muc.edu.cn/xxgk1.htm",
+          "approximate": true,
+          "qualifier": "近"
+        }
+      ],
+      "local_snapshot": "中央民族大学_1.html",
+      "retrieved_on": "2026-12-02",
+      "campuses": [
+        {
+          "name": "海淀校区",
+          "source": "https://www.muc.edu.cn/xxgk1.htm",
+          "location": "北京市海淀区中关村南大街27号"
+        },
+        {
+          "name": "丰台校区",
+          "source": "https://www.muc.edu.cn/xxgk1.htm",
+          "location": "北京市丰台区魏各庄路27号"
+        },
+        {
+          "name": "海南校区",
+          "source": "https://www.muc.edu.cn/xxgk1.htm",
+          "location": "海南省陵水黎安国际教育创新试验区"
+        }
+      ]
+    },
+    "中央财经大学": {
+      "enrollment": [
+        {
+          "scope": "在校学生",
+          "count": 21491,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.cufe.edu.cn/xxgk/xxjj.htm"
+        },
+        {
+          "scope": "普通本科生",
+          "count": 10457,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.cufe.edu.cn/xxgk/xxjj.htm"
+        },
+        {
+          "scope": "硕士研究生",
+          "count": 6616,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.cufe.edu.cn/xxgk/xxjj.htm"
+        },
+        {
+          "scope": "博士研究生",
+          "count": 1208,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.cufe.edu.cn/xxgk/xxjj.htm"
+        }
+      ],
+      "local_snapshot": "中央财经大学_1.html",
+      "retrieved_on": "2026-12-02"
+    },
+    "中央音乐学院": {
+      "enrollment": [
+        {
+          "scope": "全日制在校生",
+          "count": 2208,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.ccom.edu.cn/ljxx/xxjj.htm"
+        },
+        {
+          "scope": "本科生",
+          "count": 1365,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.ccom.edu.cn/ljxx/xxjj.htm"
+        }
+      ],
+      "local_snapshot": "中央音乐学院_1.html",
+      "retrieved_on": "2026-12-02"
+    },
+    "云南大学": {
+      "enrollment": [
+        {
+          "scope": "全日制本科生",
+          "count": 21000,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.ynu.edu.cn/xxgk/xxjj.htm",
+          "approximate": true,
+          "qualifier": "近"
+        }
+      ],
+      "local_snapshot": "云南大学_1.html",
+      "retrieved_on": "2026-12-02",
+      "campuses": [
+        {
+          "name": "呈贡校区",
+          "source": "https://www.ynu.edu.cn/xxgk/xxjj.htm",
+          "location": "昆明市",
+          "notes": "官网简介列明校区，位置标至城市。"
+        },
+        {
+          "name": "东陆校区",
+          "source": "https://www.ynu.edu.cn/xxgk/xxjj.htm",
+          "location": "昆明市",
+          "notes": "官网简介列明校区，位置标至城市。"
+        }
+      ]
+    },
+    "北京中医药大学": {
+      "local_snapshot": "北京中医药大学_1.html",
+      "retrieved_on": "2026-12-02",
+      "campuses": [
+        {
+          "name": "良乡校区",
+          "source": "https://www.bucm.edu.cn/xxgk1/xxjj1/index.htm",
+          "location": "北京市",
+          "notes": "官网简介列明校区，位置标至城市。"
+        },
+        {
+          "name": "和平街校区",
+          "source": "https://www.bucm.edu.cn/xxgk1/xxjj1/index.htm",
+          "location": "北京市",
+          "notes": "官网简介列明校区，位置标至城市。"
+        },
+        {
+          "name": "望京校区",
+          "source": "https://www.bucm.edu.cn/xxgk1/xxjj1/index.htm",
+          "location": "北京市",
+          "notes": "官网简介列明校区，位置标至城市。"
+        }
+      ]
+    },
+    "北京体育大学": {
+      "enrollment": [
+        {
+          "scope": "各级各类学生（含函授）",
+          "count": 16000,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.bsu.edu.cn/xxgk/xxjj/index.htm",
+          "approximate": true,
+          "qualifier": "余"
+        },
+        {
+          "scope": "本科生",
+          "count": 9800,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.bsu.edu.cn/xxgk/xxjj/index.htm",
+          "approximate": true,
+          "qualifier": "余"
+        },
+        {
+          "scope": "研究生",
+          "count": 3500,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.bsu.edu.cn/xxgk/xxjj/index.htm",
+          "approximate": true,
+          "qualifier": "余"
+        }
+      ],
+      "local_snapshot": "北京体育大学_1.html",
+      "retrieved_on": "2026-12-02"
+    },
+    "北京外国语大学": {
+      "enrollment": [
+        {
+          "scope": "本科在校生",
+          "count": 5700,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.bfsu.edu.cn/xxgk/bwjj.htm",
+          "approximate": true,
+          "qualifier": "余"
+        },
+        {
+          "scope": "硕博研究生",
+          "count": 4300,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.bfsu.edu.cn/xxgk/bwjj.htm",
+          "approximate": true,
+          "qualifier": "余"
+        },
+        {
+          "scope": "正式国际学生",
+          "count": 1200,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.bfsu.edu.cn/xxgk/bwjj.htm",
+          "approximate": true,
+          "qualifier": "余"
+        }
+      ],
+      "local_snapshot": "北京外国语大学_1.html",
+      "retrieved_on": "2026-12-02"
+    },
+    "北京工业大学": {
+      "enrollment": [
+        {
+          "scope": "在校生",
+          "count": 28720,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.bjut.edu.cn/xxgk/xxjj1.htm"
+        },
+        {
+          "scope": "普通本科生",
+          "count": 14668,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.bjut.edu.cn/xxgk/xxjj1.htm"
+        },
+        {
+          "scope": "全日制研究生",
+          "count": 13107,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.bjut.edu.cn/xxgk/xxjj1.htm"
+        }
+      ],
+      "local_snapshot": "北京工业大学_1.html",
+      "retrieved_on": "2026-12-02"
+    },
+    "北京师范大学": {
+      "enrollment": [
+        {
+          "scope": "北京校区全日制本科生",
+          "count": 9536,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.bnu.edu.cn/xxgk/xxjj/index.htm"
+        },
+        {
+          "scope": "北京校区全日制研究生",
+          "count": 13234,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.bnu.edu.cn/xxgk/xxjj/index.htm"
+        },
+        {
+          "scope": "珠海校区全日制本科生",
+          "count": 7849,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.bnu.edu.cn/xxgk/xxjj/index.htm"
+        },
+        {
+          "scope": "珠海校区全日制研究生",
+          "count": 5288,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.bnu.edu.cn/xxgk/xxjj/index.htm"
+        }
+      ],
+      "local_snapshot": "北京师范大学_1.html",
+      "retrieved_on": "2026-12-02",
+      "campuses": [
+        {
+          "name": "北京校区",
+          "source": "https://www.bnu.edu.cn/xxgk/xxjj/index.htm",
+          "location": "北京市",
+          "enrollment": [
+            {
+              "scope": "全日制本科生",
+              "count": 9536,
+              "as_of": "官网简介未注明统计日",
+              "source": "https://www.bnu.edu.cn/xxgk/xxjj/index.htm"
+            },
+            {
+              "scope": "全日制研究生",
+              "count": 13234,
+              "as_of": "官网简介未注明统计日",
+              "source": "https://www.bnu.edu.cn/xxgk/xxjj/index.htm"
+            }
+          ]
+        },
+        {
+          "name": "珠海校区",
+          "source": "https://www.bnu.edu.cn/xxgk/xxjj/index.htm",
+          "location": "广东省珠海市",
+          "enrollment": [
+            {
+              "scope": "全日制本科生",
+              "count": 7849,
+              "as_of": "官网简介未注明统计日",
+              "source": "https://www.bnu.edu.cn/xxgk/xxjj/index.htm"
+            },
+            {
+              "scope": "全日制研究生",
+              "count": 5288,
+              "as_of": "官网简介未注明统计日",
+              "source": "https://www.bnu.edu.cn/xxgk/xxjj/index.htm"
+            }
+          ]
+        }
+      ]
+    },
+    "北京理工大学": {
+      "enrollment": [
+        {
+          "scope": "全日制在校生",
+          "count": 40000,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.bit.edu.cn/gbxxgk/xxjj_sjb/index.htm",
+          "approximate": true,
+          "qualifier": "余"
+        }
+      ],
+      "local_snapshot": "北京理工大学_1.html",
+      "retrieved_on": "2026-12-02"
+    },
+    "北京科技大学": {
+      "enrollment": [
+        {
+          "scope": "全日制在校生",
+          "count": 27000,
+          "as_of": "2025年12月",
+          "source": "https://www.ustb.edu.cn/xxgk/xxjj/index.htm",
+          "approximate": true,
+          "qualifier": "余"
+        },
+        {
+          "scope": "本科生",
+          "count": 14038,
+          "as_of": "2025年12月",
+          "source": "https://www.ustb.edu.cn/xxgk/xxjj/index.htm"
+        },
+        {
+          "scope": "研究生",
+          "count": 13949,
+          "as_of": "2025年12月",
+          "source": "https://www.ustb.edu.cn/xxgk/xxjj/index.htm"
+        }
+      ],
+      "local_snapshot": "北京科技大学_1.html",
+      "retrieved_on": "2026-12-02",
+      "campuses": [
+        {
+          "name": "北京校区",
+          "location": "北京市海淀区学院路30号",
+          "source": "https://ty8.ustb.edu.cn/pub/bkzsw/zkxx/zszc/7e8f87879a044647ad42440cf9d10f0b.htm"
+        },
+        {
+          "name": "雄安校区",
+          "location": "河北雄安新区",
+          "source": "https://ty8.ustb.edu.cn/pub/bkzsw/zkxx/zszc/7e8f87879a044647ad42440cf9d10f0b.htm",
+          "notes": "2026年本科招生章程列为本科办学地点。"
+        }
+      ]
+    },
+    "北京航空航天大学": {
+      "local_snapshot": "北京航空航天大学_1.html",
+      "retrieved_on": "2026-12-02",
+      "campuses": [
+        {
+          "name": "学院路校区",
+          "source": "https://www.buaa.edu.cn/xygk/jrbh.htm",
+          "location": "北京市"
+        },
+        {
+          "name": "沙河校区",
+          "source": "https://www.buaa.edu.cn/xygk/jrbh.htm",
+          "location": "北京市"
+        },
+        {
+          "name": "杭州国际校园",
+          "source": "https://www.buaa.edu.cn/xygk/jrbh.htm",
+          "location": "浙江省杭州市"
+        }
+      ]
+    },
+    "北京邮电大学": {
+      "campuses": [
+        {
+          "name": "西土城路校区",
+          "location": "北京市海淀区西土城路10号",
+          "source": "https://zsc.bupt.edu.cn/info/1016/1126.htm"
+        },
+        {
+          "name": "沙河校区",
+          "location": "北京市昌平区沙河高教园区",
+          "source": "https://zsc.bupt.edu.cn/info/1016/1126.htm"
+        },
+        {
+          "name": "海南校区",
+          "location": "海南省陵水黎族自治县黎安国际教育创新试验区",
+          "source": "https://zsc.bupt.edu.cn/info/1016/1126.htm"
+        }
+      ]
+    },
+    "华东理工大学": {
+      "enrollment": [
+        {
+          "scope": "全日制本科生",
+          "count": 17000,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.ecust.edu.cn/577/list.htm",
+          "approximate": true,
+          "qualifier": "余"
+        },
+        {
+          "scope": "硕博研究生",
+          "count": 15000,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.ecust.edu.cn/577/list.htm",
+          "approximate": true,
+          "qualifier": "余"
+        }
+      ],
+      "local_snapshot": "华东理工大学_1.html",
+      "retrieved_on": "2026-12-02",
+      "campuses": [
+        {
+          "name": "徐汇校区",
+          "source": "https://www.ecust.edu.cn/577/list.htm",
+          "location": "上海市",
+          "notes": "官网简介列明校区，位置标至城市。"
+        },
+        {
+          "name": "奉贤校区",
+          "source": "https://www.ecust.edu.cn/577/list.htm",
+          "location": "上海市",
+          "notes": "官网简介列明校区，位置标至城市。"
+        },
+        {
+          "name": "徐汇南校区",
+          "source": "https://www.ecust.edu.cn/577/list.htm",
+          "location": "上海市",
+          "notes": "官网简介列明校区，位置标至城市。"
+        }
+      ]
+    },
+    "华中农业大学": {
+      "enrollment": [
+        {
+          "scope": "全日制在校生",
+          "count": 36000,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.hzau.edu.cn/xxgk/xxjj.htm",
+          "approximate": true,
+          "qualifier": "余"
+        },
+        {
+          "scope": "本科生",
+          "count": 20200,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.hzau.edu.cn/xxgk/xxjj.htm"
+        },
+        {
+          "scope": "硕士生",
+          "count": 11750,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.hzau.edu.cn/xxgk/xxjj.htm"
+        },
+        {
+          "scope": "博士生",
+          "count": 4677,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.hzau.edu.cn/xxgk/xxjj.htm"
+        }
+      ],
+      "local_snapshot": "华中农业大学_1.html",
+      "retrieved_on": "2026-12-02"
+    },
+    "华中师范大学": {
+      "enrollment": [
+        {
+          "scope": "普通本科生",
+          "count": 19900,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.ccnu.edu.cn/xxgk/xxjj.htm",
+          "approximate": true,
+          "qualifier": "余"
+        },
+        {
+          "scope": "硕士研究生",
+          "count": 25000,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.ccnu.edu.cn/xxgk/xxjj.htm",
+          "approximate": true,
+          "qualifier": "余"
+        },
+        {
+          "scope": "博士研究生",
+          "count": 3800,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.ccnu.edu.cn/xxgk/xxjj.htm",
+          "approximate": true,
+          "qualifier": "余"
+        }
+      ],
+      "local_snapshot": "华中师范大学_1.html",
+      "retrieved_on": "2026-12-02"
+    },
+    "华侨大学": {
+      "enrollment": [
+        {
+          "scope": "全日制普通本科生",
+          "count": 29545,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.hqu.edu.cn/hdgk/xxjj.htm"
+        },
+        {
+          "scope": "研究生",
+          "count": 7735,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.hqu.edu.cn/hdgk/xxjj.htm"
+        }
+      ],
+      "local_snapshot": "华侨大学_1.html",
+      "retrieved_on": "2026-12-02",
+      "campuses": [
+        {
+          "name": "泉州校区",
+          "source": "https://www.hqu.edu.cn/hdgk/xxjj.htm",
+          "location": "福建省泉州市"
+        },
+        {
+          "name": "厦门校区",
+          "source": "https://www.hqu.edu.cn/hdgk/xxjj.htm",
+          "location": "福建省厦门市"
+        }
+      ]
+    },
+    "华北电力大学": {
+      "local_snapshot": "华北电力大学_1.html",
+      "retrieved_on": "2026-12-02",
+      "campuses": [
+        {
+          "name": "北京校部",
+          "source": "https://www.ncepu.edu.cn/xxgk/xxjj/index.htm",
+          "location": "北京市"
+        },
+        {
+          "name": "保定校区",
+          "source": "https://www.ncepu.edu.cn/xxgk/xxjj/index.htm",
+          "location": "河北省保定市"
+        }
+      ]
+    },
+    "华南师范大学": {
+      "enrollment": [
+        {
+          "scope": "在校学生",
+          "count": 53000,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.scnu.edu.cn/a/20161025/1.html",
+          "approximate": true,
+          "qualifier": "余"
+        },
+        {
+          "scope": "全日制在校生",
+          "count": 50000,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.scnu.edu.cn/a/20161025/1.html",
+          "approximate": true,
+          "qualifier": "余"
+        },
+        {
+          "scope": "普通本科生",
+          "count": 31000,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.scnu.edu.cn/a/20161025/1.html",
+          "approximate": true,
+          "qualifier": "余"
+        }
+      ],
+      "local_snapshot": "华南师范大学_1.html",
+      "retrieved_on": "2026-12-02"
+    },
+    "南京中医药大学": {
+      "local_snapshot": "南京中医药大学_1.html",
+      "retrieved_on": "2026-12-02",
+      "campuses": [
+        {
+          "name": "仙林校区",
+          "source": "https://www.njucm.edu.cn/6731/list.htm"
+        },
+        {
+          "name": "汉中门校区",
+          "source": "https://www.njucm.edu.cn/6731/list.htm"
+        },
+        {
+          "name": "泰州校区",
+          "source": "https://www.njucm.edu.cn/6731/list.htm",
+          "location": "江苏省泰州市"
+        }
+      ]
+    },
+    "南京信息工程大学": {
+      "enrollment": [
+        {
+          "scope": "全日制在校生",
+          "count": 42800,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.nuist.edu.cn/xxgk.htm",
+          "approximate": true,
+          "qualifier": "约"
+        },
+        {
+          "scope": "本科生",
+          "count": 30800,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.nuist.edu.cn/xxgk.htm",
+          "approximate": true,
+          "qualifier": "约"
+        },
+        {
+          "scope": "硕博研究生",
+          "count": 9800,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.nuist.edu.cn/xxgk.htm",
+          "approximate": true,
+          "qualifier": "约"
+        }
+      ],
+      "local_snapshot": "南京信息工程大学_1.html",
+      "retrieved_on": "2026-12-02",
+      "campuses": [
+        {
+          "name": "主校区",
+          "source": "https://www.nuist.edu.cn/xxgk.htm",
+          "location": "江苏省南京市江北新区"
+        }
+      ]
+    },
+    "南京农业大学": {
+      "enrollment": [
+        {
+          "scope": "全日制本科生",
+          "count": 20000,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.njau.edu.cn/xxjj_1033/list.htm",
+          "approximate": true,
+          "qualifier": "余"
+        },
+        {
+          "scope": "研究生",
+          "count": 15000,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.njau.edu.cn/xxjj_1033/list.htm",
+          "approximate": true,
+          "qualifier": "余"
+        }
+      ],
+      "local_snapshot": "南京农业大学_1.html",
+      "retrieved_on": "2026-12-02"
+    },
+    "南京医科大学": {
+      "enrollment": [
+        {
+          "scope": "在校学生",
+          "count": 24000,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.njmu.edu.cn/538/list.htm",
+          "approximate": true,
+          "qualifier": "多"
+        }
+      ],
+      "local_snapshot": "南京医科大学_1.html",
+      "retrieved_on": "2026-12-02",
+      "campuses": [
+        {
+          "name": "江宁校区",
+          "source": "https://www.njmu.edu.cn/538/list.htm"
+        },
+        {
+          "name": "五台校区",
+          "source": "https://www.njmu.edu.cn/538/list.htm"
+        },
+        {
+          "name": "常州校区",
+          "source": "https://www.njmu.edu.cn/538/list.htm",
+          "location": "江苏省常州市"
+        }
+      ]
+    },
+    "南京大学": {
+      "campuses": [
+        {
+          "name": "鼓楼校区",
+          "location": "江苏省南京市鼓楼区汉口路22号",
+          "source": "https://njusz.nju.edu.cn/_upload/article/files/ab/16/3965a4b249eead39389416d8d2e2/2949858d-3fb7-4775-a52f-3c3d51a3bd12.pdf#page=1"
+        },
+        {
+          "name": "仙林校区",
+          "location": "江苏省南京市栖霞区仙林大道163号",
+          "source": "https://njusz.nju.edu.cn/_upload/article/files/ab/16/3965a4b249eead39389416d8d2e2/2949858d-3fb7-4775-a52f-3c3d51a3bd12.pdf#page=1"
+        },
+        {
+          "name": "苏州校区",
+          "location": "江苏省苏州市高新区太湖大道1520号",
+          "source": "https://njusz.nju.edu.cn/_upload/article/files/ab/16/3965a4b249eead39389416d8d2e2/2949858d-3fb7-4775-a52f-3c3d51a3bd12.pdf#page=1"
+        },
+        {
+          "name": "浦口校区",
+          "location": "江苏省南京市浦口区学府路8号",
+          "source": "https://njusz.nju.edu.cn/_upload/article/files/ab/16/3965a4b249eead39389416d8d2e2/2949858d-3fb7-4775-a52f-3c3d51a3bd12.pdf#page=1"
+        }
+      ],
+      "enrollment": [
+        {
+          "scope": "本科生",
+          "count": 14714,
+          "as_of": "校方概览未注明统计日",
+          "source": "https://law.nju.edu.cn/__local/0/38/B8/4C08F290D48CBC20D341E85A5AF_3712332B_5A87B6.pdf#page=3"
+        },
+        {
+          "scope": "硕士研究生",
+          "count": 18103,
+          "as_of": "校方概览未注明统计日",
+          "source": "https://law.nju.edu.cn/__local/0/38/B8/4C08F290D48CBC20D341E85A5AF_3712332B_5A87B6.pdf#page=3"
+        },
+        {
+          "scope": "博士研究生",
+          "count": 9430,
+          "as_of": "校方概览未注明统计日",
+          "source": "https://law.nju.edu.cn/__local/0/38/B8/4C08F290D48CBC20D341E85A5AF_3712332B_5A87B6.pdf#page=3"
+        }
+      ]
+    },
+    "南京工业大学": {
+      "local_snapshot": "南京工业大学_1.html",
+      "retrieved_on": "2026-12-02",
+      "campuses": [
+        {
+          "name": "江浦校区",
+          "source": "https://www.njtech.edu.cn/xxgk/xxjj.htm",
+          "location": "江苏省南京市江北新区浦珠南路30号"
+        },
+        {
+          "name": "丁家桥校区",
+          "source": "https://www.njtech.edu.cn/xxgk/xxjj.htm",
+          "location": "江苏省南京市鼓楼区新模范马路5号"
+        },
+        {
+          "name": "虹桥校区",
+          "source": "https://www.njtech.edu.cn/xxgk/xxjj.htm",
+          "location": "江苏省南京市鼓楼区中山北路200号"
+        }
+      ]
+    },
+    "南开大学": {
+      "enrollment": [
+        {
+          "scope": "在籍学生",
+          "count": 36421,
+          "as_of": "2026年5月",
+          "source": "https://www.nankai.edu.cn/162/list.htm"
+        },
+        {
+          "scope": "本科生",
+          "count": 17466,
+          "as_of": "2026年5月",
+          "source": "https://www.nankai.edu.cn/162/list.htm"
+        },
+        {
+          "scope": "硕士研究生",
+          "count": 12139,
+          "as_of": "2026年5月",
+          "source": "https://www.nankai.edu.cn/162/list.htm"
+        },
+        {
+          "scope": "博士研究生",
+          "count": 6816,
+          "as_of": "2026年5月",
+          "source": "https://www.nankai.edu.cn/162/list.htm"
+        }
+      ],
+      "local_snapshot": "南开大学_1.html",
+      "retrieved_on": "2026-12-02",
+      "campuses": [
+        {
+          "name": "八里台校区",
+          "source": "https://www.nankai.edu.cn/162/list.htm",
+          "location": "天津市南开区卫津路94号"
+        },
+        {
+          "name": "津南校区",
+          "source": "https://www.nankai.edu.cn/162/list.htm",
+          "location": "天津海河教育园区同砚路38号"
+        },
+        {
+          "name": "泰达校区",
+          "source": "https://www.nankai.edu.cn/162/list.htm",
+          "location": "天津经济开发区宏达街23号"
+        }
+      ]
+    },
+    "南昌大学": {
+      "enrollment": [
+        {
+          "scope": "本部全日制本科生",
+          "count": 36400,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.ncu.edu.cn/xxgk/xxjj.htm",
+          "approximate": true,
+          "qualifier": "余"
+        },
+        {
+          "scope": "各类学历在校研究生",
+          "count": 21400,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.ncu.edu.cn/xxgk/xxjj.htm",
+          "approximate": true,
+          "qualifier": "余"
+        }
+      ],
+      "local_snapshot": "南昌大学_1.html",
+      "retrieved_on": "2026-12-02",
+      "campuses": [
+        {
+          "name": "前湖校区",
+          "source": "https://www.ncu.edu.cn/xxgk/xxjj.htm",
+          "location": "南昌市",
+          "notes": "官网简介列明校区，位置标至城市。"
+        },
+        {
+          "name": "青山湖校区",
+          "source": "https://www.ncu.edu.cn/xxgk/xxjj.htm",
+          "location": "南昌市",
+          "notes": "官网简介列明校区，位置标至城市。"
+        },
+        {
+          "name": "东湖校区",
+          "source": "https://www.ncu.edu.cn/xxgk/xxjj.htm",
+          "location": "南昌市",
+          "notes": "官网简介列明校区，位置标至城市。"
+        }
+      ]
+    },
+    "南通大学": {
+      "enrollment": [
+        {
+          "scope": "全日制在校本科生（含杏林学院）",
+          "count": 50000,
+          "as_of": "2026年11月",
+          "source": "https://www.ntu.edu.cn/xxjj/list.htm",
+          "approximate": true,
+          "qualifier": "余"
+        },
+        {
+          "scope": "全日制在校研究生",
+          "count": 6800,
+          "as_of": "2026年11月",
+          "source": "https://www.ntu.edu.cn/xxjj/list.htm",
+          "approximate": true,
+          "qualifier": "余"
+        }
+      ],
+      "local_snapshot": "南通大学_1.html",
+      "retrieved_on": "2026-12-02",
+      "campuses": [
+        {
+          "name": "啬园校区",
+          "source": "https://www.ntu.edu.cn/xxjj/list.htm",
+          "location": "江苏省南通市崇川区啬园路9号"
+        },
+        {
+          "name": "启秀校区",
+          "source": "https://www.ntu.edu.cn/xxjj/list.htm",
+          "location": "江苏省南通市崇川区启秀路19号"
+        },
+        {
+          "name": "启东校区",
+          "source": "https://www.ntu.edu.cn/xxjj/list.htm",
+          "location": "江苏省启东市高新技术产业开发区南海路1号"
+        }
+      ]
+    },
+    "厦门大学": {
+      "enrollment": [
+        {
+          "scope": "在校学生",
+          "count": 50000,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.xmu.edu.cn/sdgl/xxjj.htm",
+          "approximate": true,
+          "qualifier": "余"
+        },
+        {
+          "scope": "本科生",
+          "count": 22000,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.xmu.edu.cn/sdgl/xxjj.htm",
+          "approximate": true,
+          "qualifier": "余"
+        },
+        {
+          "scope": "硕士研究生",
+          "count": 20000,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.xmu.edu.cn/sdgl/xxjj.htm",
+          "approximate": true,
+          "qualifier": "余"
+        },
+        {
+          "scope": "博士研究生",
+          "count": 7800,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.xmu.edu.cn/sdgl/xxjj.htm",
+          "approximate": true,
+          "qualifier": "余"
+        }
+      ],
+      "local_snapshot": "厦门大学_1.html",
+      "retrieved_on": "2026-12-02",
+      "campuses": [
+        {
+          "name": "思明校区",
+          "source": "https://www.xmu.edu.cn/sdgl/xxjj.htm"
+        },
+        {
+          "name": "漳州校区",
+          "source": "https://www.xmu.edu.cn/sdgl/xxjj.htm"
+        },
+        {
+          "name": "翔安校区",
+          "source": "https://www.xmu.edu.cn/sdgl/xxjj.htm"
+        },
+        {
+          "name": "马来西亚分校",
+          "source": "https://www.xmu.edu.cn/sdgl/xxjj.htm",
+          "location": "马来西亚"
+        }
+      ]
+    },
+    "合肥工业大学": {
+      "enrollment": [
+        {
+          "scope": "在校本科生",
+          "count": 33000,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.hfut.edu.cn/xxgk.htm",
+          "approximate": true,
+          "qualifier": "余"
+        },
+        {
+          "scope": "硕士研究生",
+          "count": 15000,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.hfut.edu.cn/xxgk.htm",
+          "approximate": true,
+          "qualifier": "余"
+        },
+        {
+          "scope": "博士研究生",
+          "count": 3000,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.hfut.edu.cn/xxgk.htm",
+          "approximate": true,
+          "qualifier": "余"
+        }
+      ],
+      "local_snapshot": "合肥工业大学_1.html",
+      "retrieved_on": "2026-12-02",
+      "campuses": [
+        {
+          "name": "屯溪路校区",
+          "source": "https://www.hfut.edu.cn/xxgk.htm",
+          "location": "安徽省合肥市"
+        },
+        {
+          "name": "翡翠湖校区",
+          "source": "https://www.hfut.edu.cn/xxgk.htm",
+          "location": "安徽省合肥市"
+        },
+        {
+          "name": "六安路校区",
+          "source": "https://www.hfut.edu.cn/xxgk.htm",
+          "location": "安徽省合肥市"
+        },
+        {
+          "name": "宣城校区",
+          "source": "https://www.hfut.edu.cn/xxgk.htm",
+          "location": "安徽省宣城市"
+        }
+      ]
+    },
+    "同济大学": {
+      "enrollment": [
+        {
+          "scope": "全日制本科生",
+          "count": 18920,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.tongji.edu.cn/xxgk1/xxjj1.htm"
+        },
+        {
+          "scope": "硕士研究生",
+          "count": 12713,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.tongji.edu.cn/xxgk1/xxjj1.htm"
+        },
+        {
+          "scope": "博士研究生",
+          "count": 9942,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.tongji.edu.cn/xxgk1/xxjj1.htm"
+        }
+      ],
+      "local_snapshot": "同济大学_1.html",
+      "retrieved_on": "2026-12-02"
+    },
+    "哈尔滨工业大学": {
+      "campuses": [
+        {
+          "name": "校本部",
+          "location": "黑龙江省哈尔滨市南岗区西大直街92号",
+          "source": "https://zsb.hit.edu.cn/article/read/c6615f467530827fb19246dce601b931"
+        },
+        {
+          "name": "威海校区",
+          "location": "山东省威海市",
+          "source": "https://zsb.hit.edu.cn/article/read/c6615f467530827fb19246dce601b931"
+        },
+        {
+          "name": "深圳校区",
+          "location": "广东省深圳市南山区桃源街道深圳大学城",
+          "source": "https://www.hitsz.edu.cn/28/list.htm",
+          "enrollment": [
+            {
+              "scope": "全日制在校生",
+              "count": 15000,
+              "as_of": "官网简介未注明统计日",
+              "source": "https://www.hitsz.edu.cn/28/list.htm",
+              "approximate": true,
+              "qualifier": "余"
+            },
+            {
+              "scope": "本科生",
+              "count": 8000,
+              "as_of": "官网简介未注明统计日",
+              "source": "https://www.hitsz.edu.cn/28/list.htm",
+              "approximate": true,
+              "qualifier": "余"
+            },
+            {
+              "scope": "硕博研究生",
+              "count": 7000,
+              "as_of": "官网简介未注明统计日",
+              "source": "https://www.hitsz.edu.cn/28/list.htm",
+              "approximate": true,
+              "qualifier": "余"
+            }
+          ],
+          "colleges": [
+            "材料科学与工程学院",
+            "理学院",
+            "空天科技学院",
+            "医工学院"
+          ],
+          "colleges_source": "https://fs.hitsz.edu.cn/xygk/xbjj.htm",
+          "additional_source": "https://computing.hit.edu.cn/11440/list.htm"
+        }
+      ]
+    },
+    "哈尔滨工业大学(深圳)": {
+      "campuses": [
+        {
+          "name": "深圳校区",
+          "location": "广东省深圳市南山区桃源街道深圳大学城",
+          "source": "https://www.hitsz.edu.cn/28/list.htm",
+          "enrollment": [
+            {
+              "scope": "全日制在校生",
+              "count": 15000,
+              "as_of": "官网简介未注明统计日",
+              "source": "https://www.hitsz.edu.cn/28/list.htm",
+              "approximate": true,
+              "qualifier": "余"
+            },
+            {
+              "scope": "本科生",
+              "count": 8000,
+              "as_of": "官网简介未注明统计日",
+              "source": "https://www.hitsz.edu.cn/28/list.htm",
+              "approximate": true,
+              "qualifier": "余"
+            },
+            {
+              "scope": "硕博研究生",
+              "count": 7000,
+              "as_of": "官网简介未注明统计日",
+              "source": "https://www.hitsz.edu.cn/28/list.htm",
+              "approximate": true,
+              "qualifier": "余"
+            }
+          ],
+          "colleges": [
+            "材料科学与工程学院",
+            "理学院",
+            "空天科技学院",
+            "医工学院"
+          ],
+          "colleges_source": "https://fs.hitsz.edu.cn/xygk/xbjj.htm",
+          "additional_source": "https://computing.hit.edu.cn/11440/list.htm"
+        }
+      ]
+    },
+    "哈尔滨工程大学": {
+      "enrollment": [
+        {
+          "scope": "在校学生（不含另列成人学历教育）",
+          "count": 35600,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.hrbeu.edu.cn/xxgk/xxjj1.htm",
+          "approximate": true,
+          "qualifier": "余"
+        },
+        {
+          "scope": "本科生",
+          "count": 16900,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.hrbeu.edu.cn/xxgk/xxjj1.htm",
+          "approximate": true,
+          "qualifier": "余"
+        }
+      ],
+      "local_snapshot": "哈尔滨工程大学_1.html",
+      "retrieved_on": "2026-12-02"
+    },
+    "四川大学": {
+      "enrollment": [
+        {
+          "scope": "全日制普通本科生",
+          "count": 38000,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.scu.edu.cn/xxgk/xxjj.htm",
+          "approximate": true,
+          "qualifier": "余"
+        },
+        {
+          "scope": "硕博研究生",
+          "count": 33000,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.scu.edu.cn/xxgk/xxjj.htm",
+          "approximate": true,
+          "qualifier": "余"
+        }
+      ],
+      "local_snapshot": "四川大学_1.html",
+      "retrieved_on": "2026-12-02"
+    },
+    "大连海事大学": {
+      "enrollment": [
+        {
+          "scope": "全日制本科生",
+          "count": 18406,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.dlmu.edu.cn/wzsy/xxgk/xxjj.htm"
+        },
+        {
+          "scope": "研究生",
+          "count": 10436,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.dlmu.edu.cn/wzsy/xxgk/xxjj.htm"
+        }
+      ],
+      "local_snapshot": "大连海事大学_1.html",
+      "retrieved_on": "2026-12-02"
+    },
+    "大连理工大学": {
+      "enrollment": [
+        {
+          "scope": "在校学生总数",
+          "count": 50000,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.dlut.edu.cn/xxgk/xxjj.htm",
+          "approximate": true,
+          "qualifier": "余"
+        },
+        {
+          "scope": "本科生",
+          "count": 25500,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.dlut.edu.cn/xxgk/xxjj.htm",
+          "approximate": true,
+          "qualifier": "余"
+        }
+      ],
+      "local_snapshot": "大连理工大学_1.html",
+      "retrieved_on": "2026-12-02",
+      "campuses": [
+        {
+          "name": "凌水主校区",
+          "source": "https://www.dlut.edu.cn/xxgk/xxjj.htm",
+          "location": "辽宁省大连市"
+        },
+        {
+          "name": "一二九校区",
+          "source": "https://www.dlut.edu.cn/xxgk/xxjj.htm",
+          "location": "辽宁省大连市"
+        },
+        {
+          "name": "开发区校区",
+          "source": "https://www.dlut.edu.cn/xxgk/xxjj.htm",
+          "location": "辽宁省大连市"
+        },
+        {
+          "name": "盘锦校区",
+          "source": "https://www.dlut.edu.cn/xxgk/xxjj.htm",
+          "location": "辽宁省盘锦市"
+        }
+      ]
+    },
+    "天津中医药大学": {
+      "enrollment": [
+        {
+          "scope": "全日制学生",
+          "count": 20000,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.tjutcm.edu.cn/tzgk/xxgk.htm",
+          "approximate": true,
+          "qualifier": "近"
+        }
+      ],
+      "local_snapshot": "天津中医药大学_1.html",
+      "retrieved_on": "2026-12-02",
+      "campuses": [
+        {
+          "name": "静海团泊校区",
+          "source": "https://www.tjutcm.edu.cn/tzgk/xxgk.htm"
+        },
+        {
+          "name": "南开玉泉路校区",
+          "source": "https://www.tjutcm.edu.cn/tzgk/xxgk.htm"
+        }
+      ]
+    },
+    "天津大学": {
+      "enrollment": [
+        {
+          "scope": "全日制在校生",
+          "count": 44400,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.tju.edu.cn/tdgk/xxjj.htm"
+        },
+        {
+          "scope": "本科生",
+          "count": 20100,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.tju.edu.cn/tdgk/xxjj.htm"
+        },
+        {
+          "scope": "硕士研究生",
+          "count": 16100,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.tju.edu.cn/tdgk/xxjj.htm"
+        },
+        {
+          "scope": "博士研究生",
+          "count": 8200,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.tju.edu.cn/tdgk/xxjj.htm"
+        }
+      ],
+      "local_snapshot": "天津大学_1.html",
+      "retrieved_on": "2026-12-02"
+    },
+    "太原理工大学": {
+      "local_snapshot": "太原理工大学_1.html",
+      "retrieved_on": "2026-12-02",
+      "campuses": [
+        {
+          "name": "明向校区",
+          "source": "https://www.tyut.edu.cn/xxgk1/xxjj.htm"
+        },
+        {
+          "name": "迎西校区",
+          "source": "https://www.tyut.edu.cn/xxgk1/xxjj.htm"
+        },
+        {
+          "name": "虎峪校区",
+          "source": "https://www.tyut.edu.cn/xxgk1/xxjj.htm"
+        },
+        {
+          "name": "柏林校区",
+          "source": "https://www.tyut.edu.cn/xxgk1/xxjj.htm"
+        }
+      ]
+    },
+    "宁夏大学": {
+      "enrollment": [
+        {
+          "scope": "全日制普通本科生",
+          "count": 20659,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.nxu.edu.cn/xxgk/ndjj.htm"
+        },
+        {
+          "scope": "全日制硕士研究生",
+          "count": 7216,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.nxu.edu.cn/xxgk/ndjj.htm"
+        },
+        {
+          "scope": "全日制博士研究生",
+          "count": 1153,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.nxu.edu.cn/xxgk/ndjj.htm"
+        }
+      ],
+      "local_snapshot": "宁夏大学_1.html",
+      "retrieved_on": "2026-12-02"
+    },
+    "安徽农业大学": {
+      "enrollment": [
+        {
+          "scope": "全日制普通在校生（含国际生）",
+          "count": 31154,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.ahau.edu.cn/xxgk/xxjj.htm"
+        },
+        {
+          "scope": "硕博研究生",
+          "count": 7900,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.ahau.edu.cn/xxgk/xxjj.htm"
+        }
+      ],
+      "local_snapshot": "安徽农业大学_1.html",
+      "retrieved_on": "2026-12-02"
+    },
+    "安徽师范大学": {
+      "enrollment": [
+        {
+          "scope": "各类在籍学生（含继续教育）",
+          "count": 51000,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.ahnu.edu.cn/xxgk.htm",
+          "approximate": true,
+          "qualifier": "余"
+        },
+        {
+          "scope": "普通本科生",
+          "count": 35100,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.ahnu.edu.cn/xxgk.htm",
+          "approximate": true,
+          "qualifier": "余"
+        },
+        {
+          "scope": "研究生",
+          "count": 9600,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.ahnu.edu.cn/xxgk.htm",
+          "approximate": true,
+          "qualifier": "余"
+        }
+      ],
+      "local_snapshot": "安徽师范大学_1.html",
+      "retrieved_on": "2026-12-02"
+    },
+    "对外经济贸易大学": {
+      "enrollment": [
+        {
+          "scope": "在校学生",
+          "count": 17000,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.uibe.edu.cn/xxgk/xxjj/index.htm",
+          "approximate": true,
+          "qualifier": "余"
+        },
+        {
+          "scope": "本科生",
+          "count": 9000,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.uibe.edu.cn/xxgk/xxjj/index.htm",
+          "approximate": true,
+          "qualifier": "余"
+        },
+        {
+          "scope": "研究生",
+          "count": 6500,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.uibe.edu.cn/xxgk/xxjj/index.htm",
+          "approximate": true,
+          "qualifier": "余"
+        }
+      ],
+      "local_snapshot": "对外经济贸易大学_1.html",
+      "retrieved_on": "2026-12-02"
+    },
+    "山东农业大学": {
+      "enrollment": [
+        {
+          "scope": "在校生",
+          "count": 37941,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.sdau.edu.cn/6/list.htm"
+        },
+        {
+          "scope": "本科生",
+          "count": 29501,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.sdau.edu.cn/6/list.htm"
+        },
+        {
+          "scope": "硕博研究生",
+          "count": 8440,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.sdau.edu.cn/6/list.htm"
+        }
+      ],
+      "local_snapshot": "山东农业大学_1.html",
+      "retrieved_on": "2026-12-02"
+    },
+    "山东大学": {
+      "campuses": [
+        {
+          "name": "青岛校区",
+          "location": "山东省青岛市即墨区蓝色硅谷核心区",
+          "source": "https://www.qdxq.sdu.edu.cn/jbhg/xqgk/xqjj.htm",
+          "enrollment": [
+            {
+              "scope": "在校生",
+              "count": 13574,
+              "as_of": "校区简介未注明统计日",
+              "source": "https://www.qdxq.sdu.edu.cn/jbhg/xqgk/xqjj.htm"
+            },
+            {
+              "scope": "本科生",
+              "count": 5914,
+              "as_of": "校区简介未注明统计日",
+              "source": "https://www.qdxq.sdu.edu.cn/jbhg/xqgk/xqjj.htm"
+            },
+            {
+              "scope": "硕博研究生",
+              "count": 7482,
+              "as_of": "校区简介未注明统计日",
+              "source": "https://www.qdxq.sdu.edu.cn/jbhg/xqgk/xqjj.htm"
+            }
+          ]
+        },
+        {
+          "name": "千佛山校区",
+          "location": "山东省济南市经十路17923号",
+          "source": "https://www.job.sdu.edu.cn/xqzy.htm",
+          "colleges_source": "https://www.job.sdu.edu.cn/xqzy.htm",
+          "colleges": [
+            "材料科学与工程学院",
+            "机械工程学院",
+            "控制科学与工程学院",
+            "能源与动力工程学院",
+            "电气工程学院",
+            "土建与水利学院",
+            "体育学院"
+          ]
+        }
+      ]
+    },
+    "山东师范大学": {
+      "enrollment": [
+        {
+          "scope": "本科生",
+          "count": 23958,
+          "as_of": "官网简介未注明统计日",
+          "source": "http://www.sdnu.edu.cn/overview/introduction.htm"
+        },
+        {
+          "scope": "研究生",
+          "count": 10443,
+          "as_of": "官网简介未注明统计日",
+          "source": "http://www.sdnu.edu.cn/overview/introduction.htm"
+        }
+      ],
+      "local_snapshot": "山东师范大学_1.html",
+      "retrieved_on": "2026-12-02",
+      "campuses": [
+        {
+          "name": "千佛山校区",
+          "source": "http://www.sdnu.edu.cn/overview/introduction.htm",
+          "location": "济南市",
+          "notes": "官网简介列明校区，位置标至城市。"
+        },
+        {
+          "name": "长清湖校区",
+          "source": "http://www.sdnu.edu.cn/overview/introduction.htm",
+          "location": "济南市",
+          "notes": "官网简介列明校区，位置标至城市。"
+        }
+      ]
+    },
+    "山东科技大学": {
+      "enrollment": [
+        {
+          "scope": "全日制本科生",
+          "count": 28700,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.sdust.edu.cn/xxgk/xxjj.htm",
+          "approximate": true,
+          "qualifier": "余"
+        },
+        {
+          "scope": "研究生",
+          "count": 11600,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.sdust.edu.cn/xxgk/xxjj.htm",
+          "approximate": true,
+          "qualifier": "余"
+        }
+      ],
+      "local_snapshot": "山东科技大学_1.html",
+      "retrieved_on": "2026-12-02"
+    },
+    "山西大学": {
+      "enrollment": [
+        {
+          "scope": "全日制本科生",
+          "count": 26502,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.sxu.edu.cn/xxgk/xxjj/index.html"
+        },
+        {
+          "scope": "全日制硕士研究生",
+          "count": 9854,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.sxu.edu.cn/xxgk/xxjj/index.html"
+        },
+        {
+          "scope": "全日制博士研究生",
+          "count": 1997,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.sxu.edu.cn/xxgk/xxjj/index.html"
+        }
+      ],
+      "local_snapshot": "山西大学_1.html",
+      "retrieved_on": "2026-12-02",
+      "campuses": [
+        {
+          "name": "坞城校区",
+          "source": "https://www.sxu.edu.cn/xxgk/xxjj/index.html"
+        },
+        {
+          "name": "东山校区",
+          "source": "https://www.sxu.edu.cn/xxgk/xxjj/index.html"
+        },
+        {
+          "name": "大东关校区",
+          "source": "https://www.sxu.edu.cn/xxgk/xxjj/index.html"
+        },
+        {
+          "name": "大同校区",
+          "source": "https://www.sxu.edu.cn/xxgk/xxjj/index.html"
+        }
+      ]
+    },
+    "广州中医药大学": {
+      "enrollment": [
+        {
+          "scope": "在校生",
+          "count": 23623,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.gzucm.edu.cn/xxgk/xxjj.htm"
+        },
+        {
+          "scope": "本科生",
+          "count": 14623,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.gzucm.edu.cn/xxgk/xxjj.htm"
+        },
+        {
+          "scope": "研究生",
+          "count": 8327,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.gzucm.edu.cn/xxgk/xxjj.htm"
+        }
+      ],
+      "local_snapshot": "广州中医药大学_1.html",
+      "retrieved_on": "2026-12-02"
+    },
+    "广州医科大学": {
+      "enrollment": [
+        {
+          "scope": "全日制在校生",
+          "count": 16000,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.gzhmu.edu.cn/xxgk/xxjj.htm",
+          "approximate": true,
+          "qualifier": "余"
+        },
+        {
+          "scope": "本科生",
+          "count": 10000,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.gzhmu.edu.cn/xxgk/xxjj.htm",
+          "approximate": true,
+          "qualifier": "约"
+        },
+        {
+          "scope": "研究生",
+          "count": 6000,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.gzhmu.edu.cn/xxgk/xxjj.htm",
+          "approximate": true,
+          "qualifier": "余"
+        }
+      ],
+      "local_snapshot": "广州医科大学_1.html",
+      "retrieved_on": "2026-12-02"
+    },
+    "广州大学": {
+      "enrollment": [
+        {
+          "scope": "全日制本科生",
+          "count": 29193,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.gzhu.edu.cn/xxgk/xxjj.htm"
+        },
+        {
+          "scope": "硕博研究生",
+          "count": 10268,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.gzhu.edu.cn/xxgk/xxjj.htm"
+        }
+      ],
+      "local_snapshot": "广州大学_1.html",
+      "retrieved_on": "2026-12-02"
+    },
+    "广西大学": {
+      "enrollment": [
+        {
+          "scope": "全日制本科生",
+          "count": 23419,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.gxu.edu.cn/xdgl1/xxgk1.htm"
+        },
+        {
+          "scope": "全日制研究生",
+          "count": 15875,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.gxu.edu.cn/xdgl1/xxgk1.htm"
+        },
+        {
+          "scope": "非全日制研究生",
+          "count": 2529,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.gxu.edu.cn/xdgl1/xxgk1.htm"
+        }
+      ],
+      "local_snapshot": "广西大学_1.html",
+      "retrieved_on": "2026-12-02"
+    },
+    "昆明理工大学": {
+      "enrollment": [
+        {
+          "scope": "在校学生",
+          "count": 52985,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.kust.edu.cn/xxgk/xxjj.htm"
+        },
+        {
+          "scope": "本科生",
+          "count": 32102,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.kust.edu.cn/xxgk/xxjj.htm"
+        },
+        {
+          "scope": "研究生",
+          "count": 20883,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.kust.edu.cn/xxgk/xxjj.htm"
+        }
+      ],
+      "local_snapshot": "昆明理工大学_1.html",
+      "retrieved_on": "2026-12-02",
+      "campuses": [
+        {
+          "name": "呈贡校区",
+          "source": "https://www.kust.edu.cn/xxgk/xxjj.htm",
+          "location": "云南省昆明市呈贡大学城"
+        },
+        {
+          "name": "莲华校区",
+          "source": "https://www.kust.edu.cn/xxgk/xxjj.htm",
+          "location": "昆明市",
+          "notes": "官网简介列明校区，位置标至城市。"
+        },
+        {
+          "name": "新迎校区",
+          "source": "https://www.kust.edu.cn/xxgk/xxjj.htm",
+          "location": "昆明市",
+          "notes": "官网简介列明校区，位置标至城市。"
+        }
+      ]
+    },
+    "暨南大学": {
+      "enrollment": [
+        {
+          "scope": "全日制在校生",
+          "count": 50000,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.jnu.edu.cn/2561/list.htm",
+          "approximate": true,
+          "qualifier": "余"
+        },
+        {
+          "scope": "港澳台侨及国际学生",
+          "count": 18000,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.jnu.edu.cn/2561/list.htm",
+          "approximate": true,
+          "qualifier": "余"
+        }
+      ],
+      "local_snapshot": "暨南大学_1.html",
+      "retrieved_on": "2026-12-02"
+    },
+    "杭州师范大学": {
+      "enrollment": [
+        {
+          "scope": "全日制在校生",
+          "count": 32491,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.hznu.edu.cn/c/2020-01-12/2303453.shtml"
+        },
+        {
+          "scope": "全日制研究生",
+          "count": 4519,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.hznu.edu.cn/c/2020-01-12/2303453.shtml"
+        }
+      ],
+      "local_snapshot": "杭州师范大学_1.html",
+      "retrieved_on": "2026-12-02"
+    },
+    "武汉理工大学": {
+      "enrollment": [
+        {
+          "scope": "普通本科生",
+          "count": 37000,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.whut.edu.cn/xuexiaogaikuang/xxjj/",
+          "approximate": true,
+          "qualifier": "余"
+        },
+        {
+          "scope": "硕博研究生",
+          "count": 24000,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.whut.edu.cn/xuexiaogaikuang/xxjj/",
+          "approximate": true,
+          "qualifier": "余"
+        }
+      ],
+      "local_snapshot": "武汉理工大学_1.html",
+      "retrieved_on": "2026-12-02",
+      "campuses": [
+        {
+          "name": "马房山校区",
+          "source": "https://www.whut.edu.cn/xuexiaogaikuang/xxjj/",
+          "location": "武汉市",
+          "notes": "官网简介列明校区，位置标至城市。"
+        },
+        {
+          "name": "余家头校区",
+          "source": "https://www.whut.edu.cn/xuexiaogaikuang/xxjj/",
+          "location": "武汉市",
+          "notes": "官网简介列明校区，位置标至城市。"
+        },
+        {
+          "name": "南湖校区",
+          "source": "https://www.whut.edu.cn/xuexiaogaikuang/xxjj/",
+          "location": "武汉市",
+          "notes": "官网简介列明校区，位置标至城市。"
+        }
+      ]
+    },
+    "武汉科技大学": {
+      "enrollment": [
+        {
+          "scope": "全日制普通本科生",
+          "count": 25000,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.wust.edu.cn/xxgk.htm",
+          "approximate": true,
+          "qualifier": "余"
+        },
+        {
+          "scope": "硕博研究生",
+          "count": 10000,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.wust.edu.cn/xxgk.htm",
+          "approximate": true,
+          "qualifier": "余"
+        }
+      ],
+      "local_snapshot": "武汉科技大学_1.html",
+      "retrieved_on": "2026-12-02",
+      "campuses": [
+        {
+          "name": "青山校区",
+          "source": "https://www.wust.edu.cn/xxgk.htm",
+          "location": "武汉市",
+          "notes": "官网简介列明校区，位置标至城市。"
+        },
+        {
+          "name": "黄家湖校区",
+          "source": "https://www.wust.edu.cn/xxgk.htm",
+          "location": "武汉市",
+          "notes": "官网简介列明校区，位置标至城市。"
+        },
+        {
+          "name": "洪山校区",
+          "source": "https://www.wust.edu.cn/xxgk.htm",
+          "location": "武汉市",
+          "notes": "官网简介列明校区，位置标至城市。"
+        }
+      ]
+    },
+    "江南大学": {
+      "enrollment": [
+        {
+          "scope": "在校本科生",
+          "count": 22000,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.jiangnan.edu.cn/xxgk/xxjj.htm",
+          "approximate": true,
+          "qualifier": "余"
+        },
+        {
+          "scope": "硕博研究生",
+          "count": 16000,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.jiangnan.edu.cn/xxgk/xxjj.htm",
+          "approximate": true,
+          "qualifier": "余"
+        },
+        {
+          "scope": "留学生",
+          "count": 360,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.jiangnan.edu.cn/xxgk/xxjj.htm",
+          "approximate": true,
+          "qualifier": "余"
+        }
+      ],
+      "local_snapshot": "江南大学_1.html",
+      "retrieved_on": "2026-12-02",
+      "campuses": [
+        {
+          "name": "蠡湖校区",
+          "source": "https://www.jiangnan.edu.cn/xxgk/xxjj.htm"
+        },
+        {
+          "name": "宜兴东氿校区",
+          "source": "https://www.jiangnan.edu.cn/xxgk/xxjj.htm",
+          "location": "江苏省宜兴市"
+        },
+        {
+          "name": "江阴霞客湾校区",
+          "source": "https://www.jiangnan.edu.cn/xxgk/xxjj.htm",
+          "location": "江苏省江阴市"
+        }
+      ]
+    },
+    "江苏大学": {
+      "enrollment": [
+        {
+          "scope": "在校生",
+          "count": 48000,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.ujs.edu.cn/xxgk/xxgk.htm",
+          "approximate": true,
+          "qualifier": "余"
+        },
+        {
+          "scope": "研究生",
+          "count": 14000,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.ujs.edu.cn/xxgk/xxgk.htm",
+          "approximate": true,
+          "qualifier": "余"
+        }
+      ],
+      "local_snapshot": "江苏大学_1.html",
+      "retrieved_on": "2026-12-02"
+    },
+    "江西师范大学": {
+      "enrollment": [
+        {
+          "scope": "全日制本科生",
+          "count": 26400,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.jxnu.edu.cn:443/xxjj/list.htm",
+          "approximate": true,
+          "qualifier": "余"
+        },
+        {
+          "scope": "硕博研究生",
+          "count": 9600,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.jxnu.edu.cn:443/xxjj/list.htm",
+          "approximate": true,
+          "qualifier": "余"
+        }
+      ],
+      "local_snapshot": "江西师范大学_1.html",
+      "retrieved_on": "2026-12-02",
+      "campuses": [
+        {
+          "name": "瑶湖校区",
+          "source": "https://www.jxnu.edu.cn:443/xxjj/list.htm",
+          "location": "南昌市",
+          "notes": "官网简介列明校区，位置标至城市。"
+        },
+        {
+          "name": "青山湖校区",
+          "source": "https://www.jxnu.edu.cn:443/xxjj/list.htm",
+          "location": "南昌市",
+          "notes": "官网简介列明校区，位置标至城市。"
+        }
+      ]
+    },
+    "河北大学": {
+      "enrollment": [
+        {
+          "scope": "在校生",
+          "count": 42900,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.hbu.edu.cn/xxgk/xxjj.htm"
+        }
+      ],
+      "local_snapshot": "河北大学_1.html",
+      "retrieved_on": "2026-12-02"
+    },
+    "河北工业大学": {
+      "enrollment": [
+        {
+          "scope": "全日制本科生",
+          "count": 25000,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.hebut.edu.cn/gdgk/xxjj/index.htm",
+          "approximate": true,
+          "qualifier": "余"
+        },
+        {
+          "scope": "研究生",
+          "count": 12000,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.hebut.edu.cn/gdgk/xxjj/index.htm",
+          "approximate": true,
+          "qualifier": "余"
+        }
+      ],
+      "local_snapshot": "河北工业大学_1.html",
+      "retrieved_on": "2026-12-02"
+    },
+    "河海大学": {
+      "enrollment": [
+        {
+          "scope": "各类学历教育学生",
+          "count": 57215,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.hhu.edu.cn/xxjj_23318/list.htm"
+        },
+        {
+          "scope": "普通本科生",
+          "count": 22506,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.hhu.edu.cn/xxjj_23318/list.htm"
+        },
+        {
+          "scope": "研究生",
+          "count": 18370,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.hhu.edu.cn/xxjj_23318/list.htm"
+        }
+      ],
+      "local_snapshot": "河海大学_1.html",
+      "retrieved_on": "2026-12-02",
+      "campuses": [
+        {
+          "name": "西康路校区",
+          "source": "https://www.hhu.edu.cn/xxjj_23318/list.htm",
+          "location": "江苏省南京市"
+        },
+        {
+          "name": "江宁校区",
+          "source": "https://www.hhu.edu.cn/xxjj_23318/list.htm",
+          "location": "江苏省南京市"
+        },
+        {
+          "name": "常州校区",
+          "source": "https://www.hhu.edu.cn/xxjj_23318/list.htm",
+          "location": "江苏省常州市"
+        }
+      ]
+    },
+    "浙江农林大学": {
+      "enrollment": [
+        {
+          "scope": "本部全日制本科生",
+          "count": 20950,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.zafu.edu.cn/xqzl/xxgk.htm"
+        },
+        {
+          "scope": "本部研究生",
+          "count": 6168,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.zafu.edu.cn/xqzl/xxgk.htm"
+        },
+        {
+          "scope": "本部留学生",
+          "count": 1912,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.zafu.edu.cn/xqzl/xxgk.htm"
+        }
+      ],
+      "local_snapshot": "浙江农林大学_1.html",
+      "retrieved_on": "2026-12-02"
+    },
+    "浙江工业大学": {
+      "enrollment": [
+        {
+          "scope": "普通全日制在校本科生",
+          "count": 22000,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.zjut.edu.cn/4471/list.htm",
+          "approximate": true,
+          "qualifier": "余"
+        },
+        {
+          "scope": "各类研究生",
+          "count": 17000,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.zjut.edu.cn/4471/list.htm",
+          "approximate": true,
+          "qualifier": "余"
+        }
+      ],
+      "local_snapshot": "浙江工业大学_1.html",
+      "retrieved_on": "2026-12-02"
+    },
+    "浙江师范大学": {
+      "enrollment": [
+        {
+          "scope": "全日制本专科生（含独立学院）",
+          "count": 30780,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.zjnu.edu.cn/3999/list.htm"
+        },
+        {
+          "scope": "研究生（含非全日制）",
+          "count": 11959,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.zjnu.edu.cn/3999/list.htm"
+        }
+      ],
+      "local_snapshot": "浙江师范大学_1.html",
+      "retrieved_on": "2026-12-02"
+    },
+    "浙江理工大学": {
+      "enrollment": [
+        {
+          "scope": "全日制在校生（含独立学院）",
+          "count": 41008,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.zstu.edu.cn/xxgk/xxjj.htm"
+        },
+        {
+          "scope": "研究生",
+          "count": 10317,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.zstu.edu.cn/xxgk/xxjj.htm"
+        }
+      ],
+      "local_snapshot": "浙江理工大学_1.html",
+      "retrieved_on": "2026-12-02"
+    },
+    "深圳大学": {
+      "enrollment": [
+        {
+          "scope": "普通高等教育在校生",
+          "count": 50648,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.szu.edu.cn/xxgk/xxjj.htm"
+        },
+        {
+          "scope": "本科生",
+          "count": 29851,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.szu.edu.cn/xxgk/xxjj.htm"
+        },
+        {
+          "scope": "硕士研究生",
+          "count": 17597,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.szu.edu.cn/xxgk/xxjj.htm"
+        },
+        {
+          "scope": "博士研究生",
+          "count": 2075,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.szu.edu.cn/xxgk/xxjj.htm"
+        }
+      ],
+      "local_snapshot": "深圳大学_1.html",
+      "retrieved_on": "2026-12-02"
+    },
+    "湖南大学": {
+      "enrollment": [
+        {
+          "scope": "全日制在校生",
+          "count": 41000,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.hnu.edu.cn/hdgk/xxjj.htm",
+          "approximate": true,
+          "qualifier": "余"
+        },
+        {
+          "scope": "本科生",
+          "count": 23000,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.hnu.edu.cn/hdgk/xxjj.htm",
+          "approximate": true,
+          "qualifier": "余"
+        },
+        {
+          "scope": "研究生",
+          "count": 17000,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.hnu.edu.cn/hdgk/xxjj.htm",
+          "approximate": true,
+          "qualifier": "余"
+        }
+      ],
+      "local_snapshot": "湖南大学_1.html",
+      "retrieved_on": "2026-12-02",
+      "campuses": [
+        {
+          "name": "主校区",
+          "source": "https://www.hnu.edu.cn/hdgk/xxjj.htm"
+        },
+        {
+          "name": "财院校区",
+          "source": "https://www.hnu.edu.cn/hdgk/xxjj.htm"
+        },
+        {
+          "name": "科创港校区",
+          "source": "https://www.hnu.edu.cn/hdgk/xxjj.htm"
+        }
+      ]
+    },
+    "湖南师范大学": {
+      "enrollment": [
+        {
+          "scope": "在校学生",
+          "count": 50000,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.hunnu.edu.cn/xxgk1/xxjj.htm",
+          "approximate": true,
+          "qualifier": "近"
+        },
+        {
+          "scope": "研究生",
+          "count": 14000,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.hunnu.edu.cn/xxgk1/xxjj.htm",
+          "approximate": true,
+          "qualifier": "余"
+        }
+      ],
+      "local_snapshot": "湖南师范大学_1.html",
+      "retrieved_on": "2026-12-02"
+    },
+    "湘潭大学": {
+      "enrollment": [
+        {
+          "scope": "各类全日制在校生",
+          "count": 44000,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.xtu.edu.cn/xdgk/xxjj.htm",
+          "approximate": true,
+          "qualifier": "余"
+        },
+        {
+          "scope": "硕博研究生",
+          "count": 11000,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.xtu.edu.cn/xdgk/xxjj.htm",
+          "approximate": true,
+          "qualifier": "余"
+        }
+      ],
+      "local_snapshot": "湘潭大学_1.html",
+      "retrieved_on": "2026-12-02"
+    },
+    "燕山大学": {
+      "enrollment": [
+        {
+          "scope": "普通高等教育在校生",
+          "count": 36000,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.ysu.edu.cn/xxgk/xxjj.htm",
+          "approximate": true,
+          "qualifier": "余"
+        }
+      ],
+      "local_snapshot": "燕山大学_1.html",
+      "retrieved_on": "2026-12-02"
+    },
+    "电子科技大学": {
+      "local_snapshot": "电子科技大学_1.html",
+      "retrieved_on": "2026-12-02",
+      "campuses": [
+        {
+          "name": "清水河校区",
+          "source": "https://www.uestc.edu.cn/xxgk/xxjj.htm",
+          "location": "四川省成都市高新区（西区）西源大道2006号"
+        },
+        {
+          "name": "沙河校区",
+          "source": "https://www.uestc.edu.cn/xxgk/xxjj.htm",
+          "location": "四川省成都市成华区建设北路二段4号"
+        },
+        {
+          "name": "九里堤校区",
+          "source": "https://www.uestc.edu.cn/xxgk/xxjj.htm",
+          "location": "四川省成都市金牛区九里堤西路8号"
+        }
+      ]
+    },
+    "福州大学": {
+      "enrollment": [
+        {
+          "scope": "普通本科生（含至诚学院）",
+          "count": 42736,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.fzu.edu.cn/xxgk/xxjj.htm"
+        },
+        {
+          "scope": "各类硕博研究生",
+          "count": 20259,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.fzu.edu.cn/xxgk/xxjj.htm"
+        }
+      ],
+      "local_snapshot": "福州大学_1.html",
+      "retrieved_on": "2026-12-02"
+    },
+    "福建师范大学": {
+      "local_snapshot": "福建师范大学_1.html",
+      "retrieved_on": "2026-12-02",
+      "campuses": [
+        {
+          "name": "旗山校区",
+          "source": "https://www.fjnu.edu.cn/20/list.htm"
+        },
+        {
+          "name": "仓山校区",
+          "source": "https://www.fjnu.edu.cn/20/list.htm"
+        }
+      ]
+    },
+    "苏州大学": {
+      "enrollment": [
+        {
+          "scope": "全日制在校学生",
+          "count": 50000,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.suda.edu.cn/general_situation/xxjj.jsp",
+          "approximate": true,
+          "qualifier": "余"
+        }
+      ],
+      "local_snapshot": "苏州大学_1.html",
+      "retrieved_on": "2026-12-02",
+      "campuses": [
+        {
+          "name": "天赐庄校区",
+          "source": "https://www.suda.edu.cn/general_situation/xxjj.jsp",
+          "location": "苏州市",
+          "notes": "官网简介列明校区，位置标至城市。"
+        },
+        {
+          "name": "独墅湖校区",
+          "source": "https://www.suda.edu.cn/general_situation/xxjj.jsp",
+          "location": "苏州市",
+          "notes": "官网简介列明校区，位置标至城市。"
+        },
+        {
+          "name": "阳澄湖校区",
+          "source": "https://www.suda.edu.cn/general_situation/xxjj.jsp",
+          "location": "苏州市",
+          "notes": "官网简介列明校区，位置标至城市。"
+        },
+        {
+          "name": "未来校区",
+          "source": "https://www.suda.edu.cn/general_situation/xxjj.jsp",
+          "location": "苏州市",
+          "notes": "官网简介列明校区，位置标至城市。"
+        }
+      ]
+    },
+    "西北农林科技大学": {
+      "enrollment": [
+        {
+          "scope": "全日制在校生",
+          "count": 40000,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.nwafu.edu.cn/xxgk/xxjj/index.htm",
+          "approximate": true,
+          "qualifier": "超过"
+        }
+      ],
+      "local_snapshot": "西北农林科技大学_1.html",
+      "retrieved_on": "2026-12-02"
+    },
+    "西北大学": {
+      "enrollment": [
+        {
+          "scope": "在校生",
+          "count": 30800,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.nwu.edu.cn/xxgk/xxjj.htm",
+          "approximate": true,
+          "qualifier": "余"
+        },
+        {
+          "scope": "本科生",
+          "count": 14400,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.nwu.edu.cn/xxgk/xxjj.htm",
+          "approximate": true,
+          "qualifier": "余"
+        },
+        {
+          "scope": "研究生",
+          "count": 15600,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.nwu.edu.cn/xxgk/xxjj.htm",
+          "approximate": true,
+          "qualifier": "余"
+        }
+      ],
+      "local_snapshot": "西北大学_1.html",
+      "retrieved_on": "2026-12-02",
+      "campuses": [
+        {
+          "name": "太白校区",
+          "source": "https://www.nwu.edu.cn/xxgk/xxjj.htm",
+          "location": "西安市",
+          "notes": "官网简介列明校区，位置标至城市。"
+        },
+        {
+          "name": "桃园校区",
+          "source": "https://www.nwu.edu.cn/xxgk/xxjj.htm",
+          "location": "西安市",
+          "notes": "官网简介列明校区，位置标至城市。"
+        },
+        {
+          "name": "长安校区",
+          "source": "https://www.nwu.edu.cn/xxgk/xxjj.htm",
+          "location": "西安市",
+          "notes": "官网简介列明校区，位置标至城市。"
+        }
+      ]
+    },
+    "西南大学": {
+      "enrollment": [
+        {
+          "scope": "在校学生",
+          "count": 60000,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.swu.edu.cn/xxgk/xxjj.htm",
+          "approximate": true,
+          "qualifier": "余"
+        }
+      ],
+      "local_snapshot": "西南大学_1.html",
+      "retrieved_on": "2026-12-02",
+      "campuses": [
+        {
+          "name": "北碚校区",
+          "source": "https://www.swu.edu.cn/xxgk/xxjj.htm",
+          "location": "重庆市北碚区"
+        },
+        {
+          "name": "荣昌校区",
+          "source": "https://www.swu.edu.cn/xxgk/xxjj.htm",
+          "location": "重庆市荣昌区"
+        },
+        {
+          "name": "两江校区",
+          "source": "https://www.swu.edu.cn/xxgk/xxjj.htm",
+          "location": "重庆市两江地区"
+        }
+      ]
+    },
+    "西安交通大学": {
+      "campuses": [
+        {
+          "name": "兴庆校区",
+          "location": "陕西省西安市咸宁西路28号",
+          "source": "https://zs.xjtu.edu.cn/info/1656/6378.htm"
+        },
+        {
+          "name": "雁塔校区",
+          "location": "陕西省西安市朱雀大街205号",
+          "source": "https://zs.xjtu.edu.cn/info/1656/6378.htm"
+        },
+        {
+          "name": "曲江校区",
+          "location": "陕西省西安市雁翔路99号",
+          "source": "https://zs.xjtu.edu.cn/info/1656/6378.htm",
+          "colleges": [
+            "软件学院"
+          ],
+          "colleges_source": "https://qjxq.xjtu.edu.cn/info/1014/2140.htm",
+          "notes": "校区简介列出软件学院等入驻单位。"
+        },
+        {
+          "name": "中国西部科技创新港校区",
+          "location": "陕西省西安市长安区河堤路",
+          "source": "https://zs.xjtu.edu.cn/info/1656/6378.htm"
+        }
+      ]
+    },
+    "西安建筑科技大学": {
+      "enrollment": [
+        {
+          "scope": "在校学生",
+          "count": 34100,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.xauat.edu.cn/jdgk/xxjj.htm",
+          "approximate": true,
+          "qualifier": "余"
+        },
+        {
+          "scope": "本科生",
+          "count": 21000,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.xauat.edu.cn/jdgk/xxjj.htm",
+          "approximate": true,
+          "qualifier": "余"
+        },
+        {
+          "scope": "硕士生",
+          "count": 10500,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.xauat.edu.cn/jdgk/xxjj.htm",
+          "approximate": true,
+          "qualifier": "余"
+        },
+        {
+          "scope": "博士生",
+          "count": 2000,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.xauat.edu.cn/jdgk/xxjj.htm",
+          "approximate": true,
+          "qualifier": "余"
+        }
+      ],
+      "local_snapshot": "西安建筑科技大学_1.html",
+      "retrieved_on": "2026-12-02",
+      "campuses": [
+        {
+          "name": "草堂校区",
+          "source": "https://www.xauat.edu.cn/jdgk/xxjj.htm",
+          "location": "陕西省西安市高新区学府路1号"
+        }
+      ]
+    },
+    "西安理工大学": {
+      "enrollment": [
+        {
+          "scope": "普通全日制本科生",
+          "count": 18000,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.xaut.edu.cn/xxgk/xxjj.htm",
+          "approximate": true,
+          "qualifier": "余"
+        },
+        {
+          "scope": "硕博研究生",
+          "count": 11100,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.xaut.edu.cn/xxgk/xxjj.htm",
+          "approximate": true,
+          "qualifier": "余"
+        }
+      ],
+      "local_snapshot": "西安理工大学_1.html",
+      "retrieved_on": "2026-12-02",
+      "campuses": [
+        {
+          "name": "金花校区",
+          "source": "https://www.xaut.edu.cn/xxgk/xxjj.htm",
+          "location": "西安市",
+          "notes": "官网简介列明校区，位置标至城市。"
+        },
+        {
+          "name": "曲江校区",
+          "source": "https://www.xaut.edu.cn/xxgk/xxjj.htm",
+          "location": "西安市",
+          "notes": "官网简介列明校区，位置标至城市。"
+        },
+        {
+          "name": "莲湖校区",
+          "source": "https://www.xaut.edu.cn/xxgk/xxjj.htm",
+          "location": "西安市",
+          "notes": "官网简介列明校区，位置标至城市。"
+        }
+      ]
+    },
+    "西安电子科技大学": {
+      "enrollment": [
+        {
+          "scope": "全日制在校生",
+          "count": 42600,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.xidian.edu.cn/xxgk/xxjj.htm",
+          "approximate": true,
+          "qualifier": "余"
+        },
+        {
+          "scope": "本科生",
+          "count": 23600,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.xidian.edu.cn/xxgk/xxjj.htm",
+          "approximate": true,
+          "qualifier": "余"
+        },
+        {
+          "scope": "硕士生",
+          "count": 14300,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.xidian.edu.cn/xxgk/xxjj.htm",
+          "approximate": true,
+          "qualifier": "余"
+        },
+        {
+          "scope": "博士生",
+          "count": 4600,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.xidian.edu.cn/xxgk/xxjj.htm",
+          "approximate": true,
+          "qualifier": "余"
+        }
+      ],
+      "local_snapshot": "西安电子科技大学_1.html",
+      "retrieved_on": "2026-12-02"
+    },
+    "贵州大学": {
+      "enrollment": [
+        {
+          "scope": "全日制在校本科生",
+          "count": 34000,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.gzu.edu.cn/5/list.htm",
+          "approximate": true,
+          "qualifier": "余"
+        },
+        {
+          "scope": "在校研究生",
+          "count": 18586,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.gzu.edu.cn/5/list.htm"
+        }
+      ],
+      "local_snapshot": "贵州大学_1.html",
+      "retrieved_on": "2026-12-02"
+    },
+    "辽宁大学": {
+      "enrollment": [
+        {
+          "scope": "各类在校学生（含成人教育）",
+          "count": 37572,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.lnu.edu.cn/xxgk/xxjj.htm"
+        },
+        {
+          "scope": "本科生",
+          "count": 23189,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.lnu.edu.cn/xxgk/xxjj.htm"
+        },
+        {
+          "scope": "硕士研究生",
+          "count": 7783,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.lnu.edu.cn/xxgk/xxjj.htm"
+        },
+        {
+          "scope": "博士研究生",
+          "count": 1360,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.lnu.edu.cn/xxgk/xxjj.htm"
+        }
+      ],
+      "local_snapshot": "辽宁大学_1.html",
+      "retrieved_on": "2026-12-02",
+      "campuses": [
+        {
+          "name": "沈阳崇山校区",
+          "source": "https://www.lnu.edu.cn/xxgk/xxjj.htm",
+          "location": "辽宁省沈阳市皇姑区崇山中路66号"
+        },
+        {
+          "name": "沈阳蒲河校区",
+          "source": "https://www.lnu.edu.cn/xxgk/xxjj.htm",
+          "location": "辽宁省沈阳市沈北新区道义南大街58号"
+        },
+        {
+          "name": "辽阳武圣校区",
+          "source": "https://www.lnu.edu.cn/xxgk/xxjj.htm",
+          "location": "辽宁省辽阳市白塔区青年大街38号"
+        }
+      ]
+    },
+    "郑州大学": {
+      "enrollment": [
+        {
+          "scope": "全日制普通本科生",
+          "count": 43000,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.zzu.edu.cn/xxgk/xxjj.htm",
+          "approximate": true,
+          "qualifier": "余"
+        },
+        {
+          "scope": "研究生",
+          "count": 30000,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.zzu.edu.cn/xxgk/xxjj.htm",
+          "approximate": true,
+          "qualifier": "余"
+        }
+      ],
+      "local_snapshot": "郑州大学_1.html",
+      "retrieved_on": "2026-12-02",
+      "campuses": [
+        {
+          "name": "主校区",
+          "source": "https://www.zzu.edu.cn/xxgk/xxjj.htm",
+          "location": "河南省郑州市科学大道100号"
+        },
+        {
+          "name": "南校区",
+          "source": "https://www.zzu.edu.cn/xxgk/xxjj.htm",
+          "location": "河南省郑州市大学北路75号"
+        },
+        {
+          "name": "北校区",
+          "source": "https://www.zzu.edu.cn/xxgk/xxjj.htm",
+          "location": "河南省郑州市文化路97号"
+        },
+        {
+          "name": "东校区",
+          "source": "https://www.zzu.edu.cn/xxgk/xxjj.htm",
+          "location": "河南省郑州市大学北路40号"
+        }
+      ]
+    },
+    "重庆大学": {
+      "enrollment": [
+        {
+          "scope": "在校学生",
+          "count": 55000,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.cqu.edu.cn/xqgk/xxjj.htm",
+          "approximate": true,
+          "qualifier": "余"
+        },
+        {
+          "scope": "本科生",
+          "count": 26000,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.cqu.edu.cn/xqgk/xxjj.htm",
+          "approximate": true,
+          "qualifier": "余"
+        },
+        {
+          "scope": "研究生",
+          "count": 29000,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.cqu.edu.cn/xqgk/xxjj.htm",
+          "approximate": true,
+          "qualifier": "余"
+        }
+      ],
+      "local_snapshot": "重庆大学_1.html",
+      "retrieved_on": "2026-12-02"
+    },
+    "长春理工大学": {
+      "enrollment": [
+        {
+          "scope": "在校生总数",
+          "count": 27493,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.cust.edu.cn/xxgk2026/xxjj2026/index.htm"
+        },
+        {
+          "scope": "本科生",
+          "count": 19861,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.cust.edu.cn/xxgk2026/xxjj2026/index.htm"
+        },
+        {
+          "scope": "硕士研究生",
+          "count": 6312,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.cust.edu.cn/xxgk2026/xxjj2026/index.htm"
+        },
+        {
+          "scope": "博士研究生",
+          "count": 1115,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.cust.edu.cn/xxgk2026/xxjj2026/index.htm"
+        }
+      ],
+      "local_snapshot": "长春理工大学_1.html",
+      "retrieved_on": "2026-12-02"
+    },
+    "长沙理工大学": {
+      "enrollment": [
+        {
+          "scope": "全日制在校生",
+          "count": 55000,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.csust.edu.cn/xxgk/xxjj.htm",
+          "approximate": true,
+          "qualifier": "余"
+        },
+        {
+          "scope": "硕博研究生",
+          "count": 10000,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.csust.edu.cn/xxgk/xxjj.htm",
+          "approximate": true,
+          "qualifier": "余"
+        }
+      ],
+      "local_snapshot": "长沙理工大学_1.html",
+      "retrieved_on": "2026-12-02",
+      "campuses": [
+        {
+          "name": "金盆岭校区",
+          "source": "https://www.csust.edu.cn/xxgk/xxjj.htm",
+          "location": "长沙市",
+          "notes": "官网简介列明校区，位置标至城市。"
+        },
+        {
+          "name": "云塘校区",
+          "source": "https://www.csust.edu.cn/xxgk/xxjj.htm",
+          "location": "长沙市",
+          "notes": "官网简介列明校区，位置标至城市。"
+        }
+      ]
+    },
+    "陕西师范大学": {
+      "enrollment": [
+        {
+          "scope": "全日制本科生",
+          "count": 19000,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.snnu.edu.cn/xxgk/xxjj.htm",
+          "approximate": true,
+          "qualifier": "余"
+        },
+        {
+          "scope": "研究生",
+          "count": 12200,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.snnu.edu.cn/xxgk/xxjj.htm",
+          "approximate": true,
+          "qualifier": "余"
+        }
+      ],
+      "local_snapshot": "陕西师范大学_1.html",
+      "retrieved_on": "2026-12-02"
+    },
+    "陕西科技大学": {
+      "enrollment": [
+        {
+          "scope": "全日制在校生",
+          "count": 25000,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.sust.edu.cn/xxgk/xxjj.htm",
+          "approximate": true,
+          "qualifier": "余"
+        },
+        {
+          "scope": "硕博研究生",
+          "count": 6000,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.sust.edu.cn/xxgk/xxjj.htm",
+          "approximate": true,
+          "qualifier": "余"
+        }
+      ],
+      "local_snapshot": "陕西科技大学_1.html",
+      "retrieved_on": "2026-12-02",
+      "campuses": [
+        {
+          "name": "西安未央校区",
+          "source": "https://www.sust.edu.cn/xxgk/xxjj.htm",
+          "location": "陕西省西安市"
+        },
+        {
+          "name": "西安太华路校区",
+          "source": "https://www.sust.edu.cn/xxgk/xxjj.htm",
+          "location": "陕西省西安市"
+        },
+        {
+          "name": "咸阳校区",
+          "source": "https://www.sust.edu.cn/xxgk/xxjj.htm",
+          "location": "陕西省咸阳市"
+        }
+      ]
+    },
+    "青岛大学": {
+      "enrollment": [
+        {
+          "scope": "在校生",
+          "count": 42000,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.qdu.edu.cn/xxgk/xxjj.htm",
+          "approximate": true,
+          "qualifier": "余"
+        },
+        {
+          "scope": "本科生",
+          "count": 29000,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.qdu.edu.cn/xxgk/xxjj.htm",
+          "approximate": true,
+          "qualifier": "余"
+        },
+        {
+          "scope": "研究生",
+          "count": 12900,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.qdu.edu.cn/xxgk/xxjj.htm",
+          "approximate": true,
+          "qualifier": "余"
+        }
+      ],
+      "local_snapshot": "青岛大学_1.html",
+      "retrieved_on": "2026-12-02",
+      "campuses": [
+        {
+          "name": "浮山校区",
+          "source": "https://www.qdu.edu.cn/xxgk/xxjj.htm",
+          "location": "青岛市",
+          "notes": "官网简介列明校区，位置标至城市。"
+        },
+        {
+          "name": "金家岭校区",
+          "source": "https://www.qdu.edu.cn/xxgk/xxjj.htm",
+          "location": "青岛市",
+          "notes": "官网简介列明校区，位置标至城市。"
+        },
+        {
+          "name": "松山校区",
+          "source": "https://www.qdu.edu.cn/xxgk/xxjj.htm",
+          "location": "青岛市",
+          "notes": "官网简介列明校区，位置标至城市。"
+        }
+      ]
+    },
+    "青海大学": {
+      "enrollment": [
+        {
+          "scope": "全日制在校生",
+          "count": 28000,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.qhu.edu.cn/xxgk/xxjj/index.htm",
+          "approximate": true,
+          "qualifier": "近"
+        },
+        {
+          "scope": "本科生",
+          "count": 22000,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.qhu.edu.cn/xxgk/xxjj/index.htm",
+          "approximate": true,
+          "qualifier": "近"
+        },
+        {
+          "scope": "研究生",
+          "count": 6000,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.qhu.edu.cn/xxgk/xxjj/index.htm",
+          "approximate": true,
+          "qualifier": "余"
+        }
+      ],
+      "local_snapshot": "青海大学_1.html",
+      "retrieved_on": "2026-12-02"
+    },
+    "首都师范大学": {
+      "enrollment": [
+        {
+          "scope": "各类在校学生（含成人教育）",
+          "count": 25979,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.cnu.edu.cn/xxgk/xxjj/index.htm"
+        },
+        {
+          "scope": "本科生",
+          "count": 13296,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.cnu.edu.cn/xxgk/xxjj/index.htm"
+        },
+        {
+          "scope": "硕士研究生",
+          "count": 7671,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.cnu.edu.cn/xxgk/xxjj/index.htm"
+        },
+        {
+          "scope": "博士研究生",
+          "count": 2081,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.cnu.edu.cn/xxgk/xxjj/index.htm"
+        }
+      ],
+      "local_snapshot": "首都师范大学_1.html",
+      "retrieved_on": "2026-12-02"
+    }
+  }
+}

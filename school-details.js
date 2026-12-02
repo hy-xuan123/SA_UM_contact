@@ -1,0 +1,408 @@
+const schoolLookup = (() => {
+  const datasets = {
+    admissions: 'dataset/guangdong_admissions.json',
+    verifiedAdmissions: 'dataset/verified_admission_results.json',
+    campus: 'dataset/campus_profiles.json',
+    enrollment: 'dataset/enrollment_profiles.json',
+    directory: 'dataset/school_directory.json',
+  };
+  const data = {};
+  const failed = new Set();
+  const schoolByName = new Map();
+  const number = new Intl.NumberFormat('zh-CN');
+
+  function normalize(value) {
+    return String(value ?? '').normalize('NFKC').toLowerCase().replace(/\s+/g, '');
+  }
+
+  function load(readJson, refresh) {
+    for (const [key, path] of Object.entries(datasets)) {
+      readJson(path).then(json => {
+        data[key] = json;
+      }).catch(() => {
+        failed.add(key);
+      }).then(refresh);
+    }
+  }
+
+  function build(contactSchools) {
+    schoolByName.clear();
+    const official = Object.entries(data.directory?.schools || {});
+    const officialNames = new Map(official.map(([name]) => [normalize(name), name]));
+    const aliasOwners = new Map();
+    for (const [name, record] of official) {
+      for (const alias of record.aliases || []) {
+        const id = normalize(alias);
+        if (aliasOwners.has(id) && aliasOwners.get(id) !== name) aliasOwners.set(id, null);
+        else aliasOwners.set(id, name);
+      }
+    }
+    const officialName = name => officialNames.get(normalize(name)) || aliasOwners.get(normalize(name)) || name;
+    for (const school of contactSchools) {
+      if (!school.name) continue;
+      const name = officialName(school.name);
+      const id = normalize(name);
+      if (schoolByName.has(id) && normalize(school.name) !== id) continue;
+      schoolByName.set(id, { ...school, name, contactName: school.name, contactSchool: true });
+    }
+    for (const key of ['directory', 'admissions', 'verifiedAdmissions', 'campus', 'enrollment']) {
+      for (const [listedName, record] of Object.entries(data[key]?.schools || {})) {
+        const name = officialName(listedName);
+        const id = normalize(name);
+        const school = schoolByName.get(id) || { name, contactSchool: false };
+        if (key === 'verifiedAdmissions') {
+          school.verifiedAdmissions = [...(school.verifiedAdmissions || []), ...record];
+        } else if (key === 'admissions' && school[key]) {
+          const merged = [...school[key].records, ...record.records];
+          const groups = new Map(merged.map(row => [
+            [row.year, row.subject, row.batch, row.school_code, row.group].join('|'), row
+          ]));
+          school[key] = {
+            ...record,
+            aliases: [...(school[key].aliases || []), ...(record.aliases || [])],
+            records: [...groups.values()]
+          };
+        } else if (!school[key] || normalize(listedName) === id) {
+          school[key] = record;
+        }
+        school.school_type ||= record.school_type;
+        if (key === 'directory') {
+          school.school_type = record.school_type || school.school_type;
+          school.city ||= record.city;
+          school.province ||= record.province;
+          school.level ||= record.level;
+          school.department ||= record.authority;
+        }
+        schoolByName.set(id, school);
+      }
+    }
+    for (const school of schoolByName.values()) {
+      const canonical = normalize(school.name);
+      const aliases = new Map();
+      for (const key of ['directory', 'admissions', 'campus', 'enrollment']) {
+        for (const alias of school[key]?.aliases || []) {
+          const normalized = normalize(alias);
+          if (normalized && normalized !== canonical && !aliases.has(normalized)) {
+            aliases.set(normalized, alias);
+          }
+        }
+      }
+      school.aliases = [...aliases.values()];
+    }
+    return [...schoolByName.values()].filter(school => school.contactSchool);
+  }
+
+  function exact(query, schools) {
+    const key = normalize(query);
+    if (!key) return undefined;
+    const canonical = schools.find(school => normalize(school.name) === key);
+    if (canonical) return canonical;
+    const aliases = schools.filter(school => school.aliases.some(alias => normalize(alias) === key));
+    if (aliases.length) return aliases.length === 1 ? aliases[0] : undefined;
+    const profiles = schools.filter(school => profileNames(school).some(name => normalize(school.name + name) === key));
+    return profiles.length === 1 ? profiles[0] : undefined;
+  }
+
+  function search(query) {
+    const key = normalize(query);
+    if (!key) return [];
+    const result = [];
+    for (const school of schoolByName.values()) {
+      const name = normalize(school.name);
+      const aliases = school.aliases.map(normalize);
+      if (name === key) result.push([0, school]);
+      else if (aliases.includes(key)) result.push([1, school]);
+      else if (name.startsWith(key) || aliases.some(alias => alias.startsWith(key))) result.push([2, school]);
+      else if (name.includes(key) || aliases.some(alias => alias.includes(key))) result.push([3, school]);
+      else if (matchesSecondary(school, key)) result.push([4, school]);
+    }
+    return result.sort((a, b) => a[0] - b[0] || a[1].name.localeCompare(b[1].name, 'zh-CN'))
+      .map(([, school]) => school);
+  }
+
+  function matchesSecondary(school, key) {
+    const fields = [school.city, school.province, school.school_type];
+    for (const name of profileNames(school)) fields.push(name, school.name + name);
+    for (const dept of Object.values(school.depts || {})) {
+      if (dept) fields.push(dept.url, dept.wechat, dept.contact_note, dept.email, dept.phone);
+    }
+    return fields.flat().some(value => normalize(value).includes(key));
+  }
+
+  function profileNames(school) {
+    return [
+      ...campusEntries(school).map(({ campus }) => campus.name),
+      ...(school.campus?.college_placements || []).map(entry => entry.college),
+    ];
+  }
+
+  function element(tag, text, className) {
+    const node = document.createElement(tag);
+    if (text != null) node.textContent = text;
+    if (className) node.className = className;
+    return node;
+  }
+
+  function block(title) {
+    const section = element('section', null, 'lookup-block');
+    section.append(element('h4', title));
+    return section;
+  }
+
+  function resolvedSource(ref, key, label) {
+    if (!ref) return null;
+    const source = typeof ref === 'string' ? data[key]?.sources?.[ref] || { url: ref } : ref;
+    try {
+      const url = new URL(source.url);
+      if (url.protocol === 'https:' || url.protocol === 'http:') {
+        return { url: url.href, label: source.label || label };
+      }
+    } catch {
+      return null;
+    }
+    return null;
+  }
+
+  function sourceLinks(refs, key, label = '来源') {
+    const links = element('div', null, 'source-links');
+    const seen = new Set();
+    for (const ref of refs) {
+      const source = resolvedSource(ref, key, label);
+      if (!source || seen.has(source.url)) continue;
+      seen.add(source.url);
+      const link = element('a', source.label);
+      link.href = source.url;
+      link.target = '_blank';
+      link.rel = 'noopener noreferrer';
+      links.append(link);
+    }
+    return links;
+  }
+
+  function scoreTable(records, heading, canonicalName) {
+    const table = element('table', null, 'score-table');
+    table.createCaption().textContent = heading;
+    const header = table.createTHead().insertRow();
+    for (const label of ['院校代码', '专业组', '最低分', '最低排位']) {
+      const th = element('th', label);
+      th.scope = 'col';
+      header.append(th);
+    }
+    const rows = table.createTBody();
+    for (const record of records) {
+      const row = rows.insertRow();
+      const school = row.insertCell();
+      school.textContent = record.school_code || '—';
+      if (record.admission_name && normalize(record.admission_name) !== normalize(canonicalName)) {
+        school.append(element('p', record.admission_name));
+      }
+      row.insertCell().textContent = record.group || '—';
+      row.insertCell().textContent = Number.isFinite(record.score) ? record.score : '—';
+      row.insertCell().textContent = Number.isFinite(record.rank) ? number.format(record.rank) : '—';
+    }
+    return table;
+  }
+
+  function renderAdmissions(school) {
+    const section = block('广东高考投档分数线');
+    const records = school.admissions?.records || [];
+    const verified = school.verifiedAdmissions || [];
+    const missingProjection = failed.has('admissions') ? '广东投档数据加载失败，请刷新重试。'
+      : data.admissions ? '现有广东普通本科正式投档数据中未查到相应记录。'
+      : '正在加载广东投档数据…';
+    if (!records.length && !verified.length) {
+      section.append(element('p', missingProjection));
+      return section;
+    }
+    if (records.length) section.append(element('p', '按科类、批次和专业组展示正式投档最低分与最低排位。'));
+    const years = [...new Set([...records, ...verified].map(record => Number(record.year)))].sort((a, b) => b - a);
+    const year = element('select');
+    const label = element('label', '高考年份', 'year-control');
+    label.append(year);
+    for (const value of years) {
+      const option = element('option', `${value} 年`);
+      option.value = value;
+      year.append(option);
+    }
+    const savedYear = document.getElementById('d-admissions').querySelector('select');
+    if (savedYear?.dataset.school === school.name && savedYear.dataset.selected && years.includes(Number(savedYear.value))) {
+      year.value = savedYear.value;
+      year.dataset.selected = 'true';
+    }
+    year.dataset.school = school.name;
+    section.append(label);
+    const results = element('div');
+    section.append(results);
+
+    function showYear() {
+      const selected = records.filter(record => Number(record.year) === Number(year.value));
+      const groups = new Map();
+      for (const record of selected) {
+        const label = [record.subject, record.batch].filter(Boolean).join(' · ');
+        if (!groups.has(label)) groups.set(label, []);
+        groups.get(label).push(record);
+      }
+      results.replaceChildren();
+      if (!selected.length) results.append(element('p', missingProjection));
+      for (const [heading, rows] of groups) results.append(scoreTable(rows, heading, school.name));
+      if (selected.some(record => record.score == null || record.rank == null)) {
+        results.append(element('p', '表中的「—」表示该项无投档数值。'));
+      }
+      const refs = [...new Set(selected.map(record => record.source))];
+      const announcements = refs.map(ref => {
+        const url = data.admissions.sources?.[ref]?.announcement;
+        return url ? { url, label: '广东省教育考试院公告' } : null;
+      });
+      if (refs.length) results.append(sourceLinks([...announcements, ...refs], 'admissions', '正式投档表'));
+      const selectedVerified = verified.filter(record => Number(record.year) === Number(year.value));
+      if (selectedVerified.length) results.append(renderVerifiedAdmissions(selectedVerified));
+    }
+
+    year.addEventListener('change', () => {
+      year.dataset.selected = 'true';
+      showYear();
+    });
+    showYear();
+    return section;
+  }
+
+  function renderVerifiedAdmissions(records) {
+    const section = element('section', null, 'verified-admissions');
+    section.append(element('h5', '学校公布的录取最低分'));
+    const list = element('ul', null, 'profile-list');
+    for (const record of records) {
+      const item = element('li');
+      item.append(element('strong', `${record.subject} ${number.format(record.score)} 分`));
+      if (record.scope) item.append(element('p', record.scope));
+      item.append(sourceLinks([record.source], 'verifiedAdmissions', '学校录取公告'));
+      list.append(item);
+    }
+    section.append(list);
+    return section;
+  }
+
+  function renderEnrollment(items, key) {
+    const list = element('ul', null, 'profile-list');
+    for (const item of items) {
+      const count = number.format(item.count);
+      const qualifier = item.qualifier || (item.approximate ? '约' : '');
+      const amount = ['余', '多'].includes(qualifier) ? count + qualifier : qualifier + count;
+      const when = item.as_of ? `（${item.as_of}）` : '';
+      const line = element('li', `${item.scope || '在读学生'} ${amount} 人${when}`);
+      const links = sourceLinks([item.source], key);
+      if (links.childElementCount) line.append(links);
+      list.append(line);
+    }
+    return list;
+  }
+
+  function campusEntries(school) {
+    const entries = new Map();
+    for (const key of ['campus', 'enrollment']) {
+      for (const campus of school[key]?.campuses || []) {
+        const normalized = normalize(campus.name);
+        if (!normalized) continue;
+        const primary = entries.get(normalized);
+        if (!primary) {
+          entries.set(normalized, { campus, key });
+        } else {
+          primary.campus = {
+            ...campus,
+            ...primary.campus,
+            supplemental_source: campus.source,
+          };
+        }
+      }
+    }
+    return [...entries.values()];
+  }
+
+  function renderCampus(campus, key) {
+    const card = element('article', null, 'campus-card');
+    card.append(element('h5', campus.name));
+    const coordinates = Number.isFinite(campus.latitude) && Number.isFinite(campus.longitude)
+      ? `${campus.latitude}, ${campus.longitude}` : '';
+    card.append(element('p', campus.location || coordinates || '地理位置暂无资料'));
+    if (campus.enrollment?.length) card.append(renderEnrollment(campus.enrollment, key));
+    else card.append(element('p', '校区在读人数暂无可核验数据。'));
+    if (campus.colleges?.length) card.append(element('p', `已核实学院　${campus.colleges.join('、')}`));
+    else card.append(element('p', '校区学院名单暂无可核验数据。'));
+    if (campus.notes) card.append(element('p', campus.notes));
+    card.append(sourceLinks([campus.source, campus.colleges_source, campus.additional_source, campus.supplemental_source], key));
+    return card;
+  }
+
+  function renderPlacements(placements) {
+    const section = block('目标学院本科生所在校区');
+    const list = element('ul', null, 'profile-list');
+    for (const entry of placements) {
+      const row = element('li');
+      row.append(element('span', [entry.college, entry.campus].join(' · ')));
+      if (entry.scope || entry.as_of) {
+        row.append(element('p', [entry.scope, entry.as_of].filter(Boolean).join(' · ')));
+      }
+      row.append(sourceLinks([entry.source, entry.additional_source], 'campus'));
+      list.append(row);
+    }
+    if (placements.length) section.append(list);
+    else section.append(element('p', data.campus || failed.has('campus')
+      ? '暂无可核验的本科生校区安排。' : '正在加载校区资料…'));
+    return section;
+  }
+
+  function renderProfile(school) {
+    const content = document.createDocumentFragment();
+    const enrollment = school.campus?.enrollment?.length
+      ? { records: school.campus.enrollment, key: 'campus' }
+      : { records: school.enrollment?.enrollment || [], key: 'enrollment' };
+    const totals = block('学校在读规模');
+    if (enrollment.records.length) totals.append(renderEnrollment(enrollment.records, enrollment.key));
+    else totals.append(element('p', !data.enrollment && !failed.has('enrollment')
+      ? '正在加载学校在读规模…' : '暂无可核验的学校在读人数。'));
+    content.append(totals);
+
+    content.append(renderPlacements((school.campus?.college_placements || []).filter(entry => entry.undergraduate)));
+    const campuses = block('校区信息');
+    const campusRows = campusEntries(school);
+    for (const { campus, key } of campusRows) campuses.append(renderCampus(campus, key));
+    if (!campusRows.length) campuses.append(element('p', failed.has('campus') ? '校区资料加载失败，请刷新重试。'
+      : data.campus ? '暂无可核验的校区资料。' : '正在加载校区资料…'));
+    content.append(campuses);
+
+    const related = school.directory?.related_independent_schools || [];
+    if (related.length) {
+      const section = block('关联院校（独立招生）');
+      const list = element('ul', null, 'profile-list');
+      for (const name of related) {
+        const item = element('li');
+        const button = element('button', name, 'related-school');
+        button.type = 'button';
+        button.dataset.schoolName = name;
+        item.append(button);
+        list.append(item);
+      }
+      section.append(list);
+      content.append(section);
+    }
+    if (school.directory) {
+      const links = sourceLinks([data.directory.source], 'directory', '教育部院校名录');
+      const renameSource = sourceLinks([school.campus?.alias_source], 'campus', '校名来源');
+      if (links.childElementCount || renameSource.childElementCount) {
+        const sources = block('院校名录与校名来源');
+        sources.append(links, renameSource);
+        content.append(sources);
+      }
+    }
+    return content;
+  }
+
+  function render(school) {
+    const aliases = document.getElementById('d-aliases');
+    aliases.hidden = !school.aliases.length;
+    aliases.textContent = school.aliases.length ? `曾用名或其他名称　${school.aliases.join('、')}` : '';
+    document.getElementById('d-admissions').replaceChildren(renderAdmissions(school));
+    document.getElementById('d-profile').replaceChildren(renderProfile(school));
+  }
+
+  return { load, build, search, exact, render };
+})();

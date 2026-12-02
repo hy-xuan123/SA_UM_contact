@@ -1,0 +1,282 @@
+{
+  "province": "广东省",
+  "schools": {
+    "北京联合大学": [
+      {
+        "year": 2026,
+        "subject": "历史类",
+        "score": 546,
+        "source": "https://zsxx.buu.edu.cn/news/show-1309.html",
+        "scope": "广东普通本科 201 专业组"
+      },
+      {
+        "year": 2026,
+        "subject": "历史类",
+        "score": 557,
+        "source": "https://zsxx.buu.edu.cn/news/show-1309.html",
+        "scope": "广东普通本科 202 专业组"
+      },
+      {
+        "year": 2026,
+        "subject": "物理类",
+        "score": 564,
+        "source": "https://zsxx.buu.edu.cn/news/show-1309.html",
+        "scope": "广东普通本科 203 专业组"
+      }
+    ],
+    "华北水利水电大学": [
+      {
+        "year": 2026,
+        "subject": "物理类",
+        "score": 552,
+        "source": "https://www2.ncwu.edu.cn/zhaoshengwang/lntj/gds.htm",
+        "scope": "广东本科物理类（各普通专业最低）"
+      },
+      {
+        "year": 2026,
+        "subject": "物理类",
+        "score": 458,
+        "source": "https://www2.ncwu.edu.cn/zhaoshengwang/lntj/gds.htm",
+        "scope": "广东本科中外合作办学（给排水科学与工程）"
+      }
+    ],
+    "大湾区大学": [
+      {
+        "year": 2026,
+        "subject": "物理类",
+        "score": 625,
+        "source": "https://www.gbu.edu.cn/Uploads/Picture/2026/10/30/u6ae46f317dda0.pdf#page=4",
+        "scope": "广东本科物理类（学校信息公开年度报告）"
+      }
+    ],
+    "山东交通学院": [
+      {
+        "year": 2026,
+        "subject": "历史类",
+        "score": 513,
+        "source": "https://xxgk.sdjtu.edu.cn/info/1013/9578.htm",
+        "scope": "广东普通本科"
+      },
+      {
+        "year": 2026,
+        "subject": "物理类",
+        "score": 498,
+        "source": "https://xxgk.sdjtu.edu.cn/info/1013/9578.htm",
+        "scope": "广东普通本科"
+      },
+      {
+        "year": 2026,
+        "subject": "物理类",
+        "score": 483,
+        "source": "https://xxgk.sdjtu.edu.cn/info/1013/9578.htm",
+        "scope": "广东普通本科中外合作"
+      }
+    ],
+    "广东白云学院": [
+      {
+        "year": 2026,
+        "subject": "物理类",
+        "score": 453,
+        "source": "https://zsb.baiyunu.edu.cn/info/10571/24521.htm",
+        "scope": "广东本科（普通组）最低，物理 205 组、历史 221 组"
+      },
+      {
+        "year": 2026,
+        "subject": "历史类",
+        "score": 478,
+        "source": "https://zsb.baiyunu.edu.cn/info/10571/24521.htm",
+        "scope": "广东本科（普通组）最低，物理 205 组、历史 221 组"
+      },
+      {
+        "year": 2026,
+        "subject": "物理类",
+        "score": 437,
+        "source": "https://zsb.baiyunu.edu.cn/info/10571/24521.htm",
+        "scope": "广东本科国际班最低，物理 216 组、历史 227 组"
+      },
+      {
+        "year": 2026,
+        "subject": "历史类",
+        "score": 469,
+        "source": "https://zsb.baiyunu.edu.cn/info/10571/24521.htm",
+        "scope": "广东本科国际班最低，物理 216 组、历史 227 组"
+      },
+      {
+        "year": 2026,
+        "subject": "物理类",
+        "score": 440,
+        "source": "https://zsb.baiyunu.edu.cn/info/10571/24521.htm",
+        "scope": "广东本科校企联合培养最低，217 组"
+      }
+    ],
+    "广州新华学院": [
+      {
+        "year": 2026,
+        "subject": "历史类",
+        "score": 499,
+        "source": "https://zsb.xhsysu.edu.cn/info/1009/4752.htm",
+        "scope": "广东普通本科（各专业最低）"
+      },
+      {
+        "year": 2026,
+        "subject": "物理类",
+        "score": 475,
+        "source": "https://zsb.xhsysu.edu.cn/info/1009/4752.htm",
+        "scope": "广东普通本科（各专业最低）"
+      },
+      {
+        "year": 2025,
+        "subject": "历史类",
+        "score": 503,
+        "source": "https://zsb.xhsysu.edu.cn/info/1009/4613.htm",
+        "scope": "广东普通本科（各专业最低）"
+      },
+      {
+        "year": 2025,
+        "subject": "物理类",
+        "score": 472,
+        "source": "https://zsb.xhsysu.edu.cn/info/1009/4613.htm",
+        "scope": "广东普通本科（各专业最低）"
+      }
+    ],
+    "江西农业大学南昌商学院": [
+      {
+        "year": 2026,
+        "subject": "历史类",
+        "score": 505,
+        "source": "https://zs.ncbcjxau.edu.cn/news-show-100.html",
+        "scope": "广东普通本科"
+      },
+      {
+        "year": 2026,
+        "subject": "物理类",
+        "score": 485,
+        "source": "https://zs.ncbcjxau.edu.cn/news-show-100.html",
+        "scope": "广东普通本科"
+      }
+    ],
+    "深圳大学": [
+      {
+        "year": 2026,
+        "subject": "物理类",
+        "score": 593,
+        "source": "https://zs.szu.edu.cn/info/1153/2985.htm",
+        "scope": "广东本科普通类（学校分表统计）"
+      },
+      {
+        "year": 2026,
+        "subject": "历史类",
+        "score": 582,
+        "source": "https://zs.szu.edu.cn/info/1153/2985.htm",
+        "scope": "广东本科普通类（学校分表统计）"
+      },
+      {
+        "year": 2026,
+        "subject": "物理类",
+        "score": 584,
+        "source": "https://zs.szu.edu.cn/info/1153/2985.htm",
+        "scope": "广东本科中外合作办学"
+      },
+      {
+        "year": 2026,
+        "subject": "物理类",
+        "score": 572,
+        "source": "https://zs.szu.edu.cn/info/1153/2985.htm",
+        "scope": "广东本科地方专项"
+      },
+      {
+        "year": 2026,
+        "subject": "历史类",
+        "score": 563,
+        "source": "https://zs.szu.edu.cn/info/1153/2985.htm",
+        "scope": "广东本科地方专项"
+      },
+      {
+        "year": 2025,
+        "subject": "物理类",
+        "score": 594,
+        "source": "https://zs.szu.edu.cn/info/1153/2985.htm",
+        "scope": "广东本科普通类（学校分表统计）"
+      },
+      {
+        "year": 2025,
+        "subject": "历史类",
+        "score": 592,
+        "source": "https://zs.szu.edu.cn/info/1153/2985.htm",
+        "scope": "广东本科普通类（学校分表统计）"
+      },
+      {
+        "year": 2025,
+        "subject": "物理类",
+        "score": 583,
+        "source": "https://zs.szu.edu.cn/info/1153/2985.htm",
+        "scope": "广东本科中外合作办学"
+      },
+      {
+        "year": 2025,
+        "subject": "物理类",
+        "score": 571,
+        "source": "https://zs.szu.edu.cn/info/1153/2985.htm",
+        "scope": "广东本科地方专项"
+      },
+      {
+        "year": 2025,
+        "subject": "历史类",
+        "score": 570,
+        "source": "https://zs.szu.edu.cn/info/1153/2985.htm",
+        "scope": "广东本科地方专项"
+      },
+      {
+        "year": 2024,
+        "subject": "物理类",
+        "score": 588,
+        "source": "https://zs.szu.edu.cn/info/1153/2985.htm",
+        "scope": "广东本科普通类（学校分表统计）"
+      },
+      {
+        "year": 2024,
+        "subject": "历史类",
+        "score": 574,
+        "source": "https://zs.szu.edu.cn/info/1153/2985.htm",
+        "scope": "广东本科普通类（学校分表统计）"
+      },
+      {
+        "year": 2024,
+        "subject": "物理类",
+        "score": 578,
+        "source": "https://zs.szu.edu.cn/info/1153/2985.htm",
+        "scope": "广东本科中外合作办学"
+      },
+      {
+        "year": 2024,
+        "subject": "物理类",
+        "score": 557,
+        "source": "https://zs.szu.edu.cn/info/1153/2985.htm",
+        "scope": "广东本科地方专项"
+      },
+      {
+        "year": 2024,
+        "subject": "历史类",
+        "score": 557,
+        "source": "https://zs.szu.edu.cn/info/1153/2985.htm",
+        "scope": "广东本科地方专项"
+      }
+    ],
+    "重庆工程学院": [
+      {
+        "year": 2026,
+        "subject": "物理类",
+        "score": 489,
+        "source": "https://www.cqie.edu.cn/zsw/article/98012878440062977",
+        "scope": "广东普通本科（各招生专业或专业类最低）"
+      },
+      {
+        "year": 2026,
+        "subject": "历史类",
+        "score": 507,
+        "source": "https://www.cqie.edu.cn/zsw/article/98012878440062977",
+        "scope": "广东普通本科（各招生专业或专业类最低）"
+      }
+    ]
+  }
+}

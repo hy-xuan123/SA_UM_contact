@@ -96,6 +96,7 @@
     display: flex; flex-direction: column;
   }
   .sidebar .search { padding: 12px; border-bottom: 1px solid var(--border); }
+  .sidebar .search label { display: block; margin-bottom: 5px; font-size: 13px; font-weight: 600; }
   .sidebar .search input {
     width: 100%; padding: 8px 12px;
     border: 1px solid var(--border); border-radius: 8px;
@@ -105,14 +106,15 @@
   .list { flex: 1; overflow-y: auto; padding: 8px; }
   .list-item {
     display: flex; align-items: center; gap: 10px;
+    width: 100%; border: 0; background: transparent; text-align: left; color: inherit; font: inherit;
     padding: 9px 10px; border-radius: 8px; cursor: pointer; transition: background .12s;
   }
   .list-item:hover { background: #f0f4ff; }
   .list-item.active { background: #e0eaff; box-shadow: inset 3px 0 0 var(--primary); }
   .list-item .dot { width: 10px; height: 10px; border-radius: 50%; flex-shrink: 0; }
   .list-item .info { flex: 1; min-width: 0; }
-  .list-item .name { font-size: 14px; font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-  .list-item .meta { font-size: 12px; color: var(--muted); }
+  .list-item .name { display: block; font-size: 14px; font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .list-item .meta { display: block; font-size: 12px; color: var(--muted); }
   .list-item .badge { font-size: 11px; padding: 2px 7px; border-radius: 10px; color: #fff; font-weight: 600; flex-shrink: 0; }
 
   .map-wrap { flex: 1; position: relative; }
@@ -120,17 +122,51 @@
 
   .detail {
     position: absolute; top: 16px; right: 16px;
-    width: 340px; max-height: calc(100% - 32px); overflow-y: auto;
+    width: min(460px, calc(100% - 32px)); max-height: calc(100% - 32px); overflow-y: auto;
     background: var(--panel); border: 1px solid var(--border);
     border-radius: 12px; box-shadow: 0 8px 24px rgba(0,0,0,.12);
     padding: 16px; display: none; z-index: 1000;
   }
   .detail.show { display: block; }
-  .detail .close { position: absolute; top: 10px; right: 12px; cursor: pointer; color: var(--muted); font-size: 18px; line-height: 1; }
+  .detail .close {
+    position: absolute; top: 8px; right: 8px; width: 28px; height: 28px;
+    border: 0; border-radius: 6px; background: transparent; cursor: pointer;
+    color: var(--muted); font-size: 21px; line-height: 1;
+  }
+  .detail .close:hover { background: var(--bg); }
   .detail h3 { font-size: 16px; margin-bottom: 2px; padding-right: 20px; }
   .detail .tier-tag { display: inline-block; font-size: 12px; padding: 2px 8px; border-radius: 10px; color: #fff; margin: 6px 0 10px; }
   .detail .row { font-size: 13px; margin: 5px 0; color: var(--muted); }
   .detail .row .k { display: inline-block; width: 70px; flex-shrink: 0; font-weight: 600; color: var(--text); }
+  .detail [hidden] { display: none; }
+  .detail p, .detail .row { overflow-wrap: anywhere; }
+  .lookup-block { margin-top: 12px; border-top: 1px solid var(--border); padding-top: 10px; }
+  .lookup-block h4 { margin-bottom: 6px; font-size: 14px; color: var(--primary); }
+  .lookup-block p, .lookup-block .source-links { margin: 5px 0; font-size: 12px; color: var(--muted); }
+  .lookup-block .year-control { display: flex; gap: 8px; align-items: center; margin: 8px 0; font-size: 13px; }
+  .lookup-block select {
+    padding: 4px 7px; border: 1px solid var(--border); border-radius: 6px;
+    background: var(--panel); color: var(--text); font: inherit;
+  }
+  .lookup-block .score-table { width: 100%; margin-top: 7px; border-collapse: collapse; font-size: 12px; }
+  .score-table caption { text-align: left; color: var(--text); font-weight: 600; margin: 6px 0 3px; }
+  .score-table th, .score-table td { text-align: left; border-bottom: 1px solid var(--border); padding: 5px 4px; }
+  .score-table th { background: var(--bg); font-weight: 600; }
+  .score-table td:nth-last-child(-n+2) { font-variant-numeric: tabular-nums; }
+  .lookup-block a { color: var(--primary); }
+  .lookup-block .source-links a { display: inline-block; margin-right: 8px; }
+  .lookup-block .profile-list { list-style: none; margin: 5px 0; font-size: 13px; }
+  .lookup-block .profile-list li { margin: 4px 0; }
+  .lookup-block .campus-card { margin-top: 7px; padding: 8px; background: #f8fafc; border-radius: 8px; }
+  .lookup-block .campus-card h5 { margin: 0 0 4px; font-size: 13px; }
+  .lookup-block .verified-admissions {
+    margin-top: 9px; padding: 8px; border-radius: 8px; background: #f8fafc;
+  }
+  .lookup-block .verified-admissions h5 { font-size: 13px; }
+  .lookup-block .related-school {
+    padding: 0; border: 0; background: transparent; color: var(--primary);
+    font: inherit; text-align: left; text-decoration: underline; cursor: pointer;
+  }
 
   /* 部门区块 */
   .dept-block { margin-top: 8px; border-top: 1px dashed var(--border); padding-top: 8px; }
@@ -184,6 +220,23 @@
     animation: pulse 1.2s infinite;
   }
   @keyframes pulse { 0%,100%{transform:scale(1)} 50%{transform:scale(1.15)} }
+  @media (max-width: 680px) {
+    header { padding: 10px 12px; gap: 8px 12px; }
+    header .stat { display: none; }
+    header .sub { flex-basis: 100%; }
+    .tabs { padding: 7px 12px; gap: 5px; }
+    .tabs .tier-group, .tabs .prov-group { flex-wrap: nowrap; overflow-x: auto; gap: 6px; }
+    .tabs .tab, .tabs .prov-group .tab { padding: 4px 9px; }
+    .tabs .prov-group { padding-top: 5px; }
+    .main { flex-direction: column; }
+    .sidebar { width: 100%; min-width: 0; height: min(164px, 37%); border: 0; }
+    .sidebar .search { padding: 6px 10px; }
+    .sidebar .search input { font-size: 16px; }
+    .list { padding: 3px 6px; }
+    .list-item { padding: 5px 8px; }
+    .detail { top: 3px; right: 6px; width: calc(100% - 12px); max-height: calc(100% - 9px); padding: 12px; }
+    .legend { bottom: 8px; left: 8px; }
+  }
 </style>
 </head>
 <body>
@@ -216,22 +269,26 @@
 <div class="main">
   <div class="sidebar">
     <div class="search">
-      <input type="text" id="search" placeholder="搜索高校名称 / 城市 / 部门..." />
+      <label for="search">搜索高校</label>
+      <input type="search" id="search" placeholder="校名、曾用名、校区或学院" autocomplete="off" />
     </div>
     <div class="list" id="list"></div>
   </div>
   <div class="map-wrap">
     <div id="map"></div>
     <div class="detail" id="detail">
-      <span class="close" onclick="closeDetail()">×</span>
+      <button type="button" class="close" aria-label="关闭学校详情" onclick="closeDetail()">×</button>
       <h3 id="d-name"></h3>
       <span class="tier-tag" id="d-tier"></span>
+      <p class="row" id="d-aliases" hidden></p>
       <div class="row"><span class="k">省份</span><span id="d-province"></span></div>
       <div class="row"><span class="k">城市</span><span id="d-city"></span></div>
       <div class="row"><span class="k">层次</span><span id="d-level"></span></div>
       <div class="row"><span class="k">性质</span><span id="d-type"></span></div>
       <div class="row"><span class="k">主管</span><span id="d-dept"></span></div>
       <div class="row"><span class="k">官网</span><span id="d-web"></span></div>
+      <div id="d-admissions"></div>
+      <div id="d-profile"></div>
       <div id="d-depts"></div>
       <div id="d-colleges"></div>
     </div>
@@ -245,6 +302,7 @@
 </div>
 
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="school-details.js"></script>
 <script>
 const TIER_COLOR = { '985': '#dc2626', '211': '#ea580c', '双一流': '#16a34a', '软科top150': '#7c3aed' };
 const DEPT_LABEL = { 'career': '就业中心', 'grad': '研究生院', 'intl': '国际处' };
@@ -254,9 +312,10 @@ let ALL = [];
 let COLLEGES = {};
 let currentFilter = { p: 'all', t: null };
 let searchText = '';
-let markers = {};
+let visibleSchools = [];
 let map, markerLayer;
 let activeName = null;
+let lastUpdate = '';
 
 function initMap() {
   map = L.map('map').setView([35.5, 105.0], 4);
@@ -312,8 +371,8 @@ function buildProvTabs() {
 function tierColor(t) { return TIER_COLOR[t] || '#64748b'; }
 
 function renderMarkers(data) {
+  if (!markerLayer) return;
   markerLayer.clearLayers();
-  markers = {};
   data.forEach(u => {
     if (u.lat == null || u.lon == null) return;
     const color = tierColor(u.tier);
@@ -324,8 +383,9 @@ function renderMarkers(data) {
     });
     const m = L.marker([u.lat, u.lon], { icon }).addTo(markerLayer);
     m.on('click', () => selectUniv(u));
-    m.bindTooltip(u.name, { direction: 'top', offset: [0, -8] });
-    markers[u.name] = m;
+    const label = document.createElement('span');
+    label.textContent = u.name;
+    m.bindTooltip(label, { direction: 'top', offset: [0, -8] });
   });
 }
 
@@ -334,16 +394,30 @@ function renderList(data) {
   list.innerHTML = '';
   if (!data.length) { list.innerHTML = '<div class="empty">无匹配结果</div>'; return; }
   data.forEach(u => {
-    const item = document.createElement('div');
+    const item = document.createElement('button');
+    item.type = 'button';
     item.className = 'list-item' + (u.name === activeName ? ' active' : '');
-    item.innerHTML = `
-      <span class="dot" style="background:${tierColor(u.tier)}"></span>
-      <div class="info">
-        <div class="name">${u.name}</div>
-        <div class="meta">${u.city} · ${u.tier}</div>
-      </div>
-      <span class="badge" style="background:${tierColor(u.tier)}">${u.tier}</span>
-    `;
+    const dot = document.createElement('span');
+    dot.className = 'dot';
+    dot.style.background = tierColor(u.tier);
+    const info = document.createElement('span');
+    info.className = 'info';
+    const name = document.createElement('span');
+    name.className = 'name';
+    name.textContent = u.name;
+    const meta = document.createElement('span');
+    meta.className = 'meta';
+    meta.textContent = [u.city || u.province, u.school_type || u.tier].filter(Boolean).join(' · ');
+    info.append(name, meta);
+    item.append(dot, info);
+    if (u.tier) {
+      const badge = document.createElement('span');
+      badge.className = 'badge';
+      badge.style.background = tierColor(u.tier);
+      badge.textContent = u.tier;
+      item.append(badge);
+    }
+    item.setAttribute('aria-current', String(u.name === activeName));
     item.onclick = () => selectUniv(u);
     list.appendChild(item);
   });
@@ -390,7 +464,7 @@ function renderDepts(u) {
 
 function renderColleges(u) {
   const el = document.getElementById('d-colleges');
-  const list = COLLEGES[u.name] || [];
+  const list = COLLEGES[u.contactName] || COLLEGES[u.name] || [];
   if (!list.length) {
     el.innerHTML = '<div class="college-block"><h4>理工学院</h4><div class="null-tag">未抓取到理工学院数据</div></div>';
     return;
@@ -409,34 +483,24 @@ function renderColleges(u) {
 }
 
 function applyFilter() {
-  let data = ALL;
-  if (currentFilter.p !== 'all') data = data.filter(u => u.province === currentFilter.p);
-  if (currentFilter.t) data = data.filter(u => u.tier === currentFilter.t);
-  if (searchText) {
-    const kw = searchText.toLowerCase();
-    data = data.filter(u => {
-      if (u.name.toLowerCase().includes(kw) || u.city.toLowerCase().includes(kw)) return true;
-      if (u.province && u.province.includes(kw)) return true;
-      if (u.depts) {
-        for (const v of Object.values(u.depts)) {
-          if (!v) continue;
-          if ((v.url||'').toLowerCase().includes(kw) ||
-              (v.wechat||'').toLowerCase().includes(kw) ||
-              (v.email||[]).some(e => e.toLowerCase().includes(kw)) ||
-              (v.phone||[]).some(p => p.includes(kw)) ||
-              (v.contact_note||'').includes(kw)) return true;
-        }
-      }
-      return false;
-    });
+  if (!searchText) {
+    visibleSchools = ALL.filter(u => (currentFilter.p === 'all' || u.province === currentFilter.p) &&
+      (!currentFilter.t || u.tier === currentFilter.t));
+  } else {
+    visibleSchools = schoolLookup.search(searchText);
   }
-  renderList(data);
-  renderMarkers(data);
-  updateStat(data);
-  fitBounds(data);
+  const exact = schoolLookup.exact(searchText, visibleSchools);
+  const active = schoolLookup.exact(activeName, visibleSchools);
+  if (activeName && !active && !exact) closeDetail();
+  renderList(visibleSchools);
+  renderMarkers(visibleSchools);
+  updateStat(visibleSchools);
+  fitBounds(visibleSchools);
+  if (exact || active) selectUniv(exact || active);
 }
 
 function fitBounds(data) {
+  if (!map) return;
   const pts = data.filter(u => u.lat != null && u.lon != null).map(u => [u.lat, u.lon]);
   if (!pts.length) return;
   if (pts.length === 1) map.setView(pts[0], 12);
@@ -445,29 +509,40 @@ function fitBounds(data) {
 
 function updateStat(data) {
   const counts = { '985': 0, '211': 0, '双一流': 0, '软科top150': 0 };
-  data.forEach(u => counts[u.tier]++);
+  data.forEach(u => {
+    if (Object.hasOwn(counts, u.tier)) counts[u.tier]++;
+  });
   document.getElementById('stat').innerHTML =
     `共 <b>${data.length}</b> 所 ` +
     `<span style="color:var(--c985)">985 ×${counts['985']}</span> ` +
     `<span style="color:var(--c211)">211 ×${counts['211']}</span> ` +
     `<span style="color:var(--cfirst)">双一流 ×${counts['双一流']}</span> ` +
-    `<span style="color:var(--csr)">软科top150 ×${counts['软科top150']}</span>`;
+    `<span style="color:var(--csr)">软科top150 ×${counts['软科top150']}</span>` +
+    (lastUpdate ? `<span style="color:#e11d48;font-weight:700"> · ${relativeTime(lastUpdate)}更新</span>` : '');
 }
 
 function selectUniv(u) {
+  const changed = activeName !== u.name;
   activeName = u.name;
-  document.querySelectorAll('.list-item').forEach(el =>
-    el.classList.toggle('active', el.querySelector('.name').textContent === u.name));
+  document.querySelectorAll('.list-item').forEach(el => {
+    const selected = el.querySelector('.name').textContent === u.name;
+    el.classList.toggle('active', selected);
+    el.setAttribute('aria-current', String(selected));
+  });
   document.getElementById('d-name').textContent = u.name;
   const tierEl = document.getElementById('d-tier');
-  tierEl.textContent = u.tier;
+  tierEl.textContent = u.tier || '';
+  tierEl.hidden = !u.tier;
   tierEl.style.background = tierColor(u.tier);
-  document.getElementById('d-province').textContent = u.province;
-  document.getElementById('d-city').textContent = u.city;
-  document.getElementById('d-level').textContent = u.level;
-  document.getElementById('d-type').textContent = u.school_type;
-  document.getElementById('d-dept').textContent = u.department || '-';
+  for (const [id, value] of Object.entries({
+    province: u.province, city: u.city, level: u.level, type: u.school_type, dept: u.department
+  })) {
+    const field = document.getElementById('d-' + id);
+    field.textContent = value || '-';
+    field.parentElement.hidden = !u.contactSchool && !value;
+  }
   const webEl = document.getElementById('d-web');
+  webEl.parentElement.hidden = !u.contactSchool && !u.website;
   if (u.website) {
     webEl.innerHTML = `<a href="${u.website}" target="_blank">${u.website}</a>`;
     if (u.web_fail_reason) {
@@ -476,21 +551,32 @@ function selectUniv(u) {
   } else {
     webEl.innerHTML = '-';
   }
-  renderDepts(u);
-  renderColleges(u);
-  document.getElementById('detail').classList.add('show');
-  if (u.lat != null && u.lon != null) map.setView([u.lat, u.lon], Math.max(map.getZoom(), 12));
+  for (const id of ['d-depts', 'd-colleges']) document.getElementById(id).hidden = !u.contactSchool;
+  if (u.contactSchool) {
+    renderDepts(u);
+    renderColleges(u);
+  }
+  schoolLookup.render(u);
+  const detail = document.getElementById('detail');
+  detail.classList.add('show');
+  if (changed) detail.scrollTop = 0;
+  if (map && u.lat != null && u.lon != null) map.setView([u.lat, u.lon], Math.max(map.getZoom(), 12));
 }
 
 function closeDetail() {
   document.getElementById('detail').classList.remove('show');
   activeName = null;
-  document.querySelectorAll('.list-item').forEach(el => el.classList.remove('active'));
+  document.querySelectorAll('.list-item').forEach(el => {
+    el.classList.remove('active');
+    el.setAttribute('aria-current', 'false');
+  });
 }
 
 document.getElementById('tabs').addEventListener('click', e => {
   const tab = e.target.closest('.tab');
   if (!tab) return;
+  searchText = '';
+  document.getElementById('search').value = '';
   if (tab.dataset.p !== undefined) { currentFilter.p = tab.dataset.p; currentFilter.t = null; }
   else if (tab.dataset.t !== undefined) { currentFilter.t = tab.dataset.t; currentFilter.p = 'all'; }
   document.querySelectorAll('.tab').forEach(t => {
@@ -502,23 +588,61 @@ document.getElementById('tabs').addEventListener('click', e => {
   applyFilter();
 });
 
-document.getElementById('search').addEventListener('input', e => {
-  searchText = e.target.value.trim();
+function updateSearch(value) {
+  searchText = value.trim();
+  if (searchText) {
+    currentFilter = { p: 'all', t: null };
+    document.querySelectorAll('.tab').forEach(t => t.classList.toggle('active', t.dataset.p === 'all'));
+  }
   applyFilter();
+}
+
+const searchInput = document.getElementById('search');
+searchInput.addEventListener('input', e => {
+  if (!e.isComposing) updateSearch(searchInput.value);
+});
+searchInput.addEventListener('compositionend', () => updateSearch(searchInput.value));
+searchInput.addEventListener('keydown', e => {
+  if (e.isComposing || e.key !== 'Enter' || !visibleSchools.length) return;
+  e.preventDefault();
+  selectUniv(visibleSchools[0]);
+});
+document.getElementById('d-profile').addEventListener('click', e => {
+  const target = e.target.closest('[data-school-name]');
+  if (!target) return;
+  searchInput.value = target.dataset.schoolName;
+  updateSearch(searchInput.value);
 });
 
-fetch('dataset/index.json')
-  .then(r => r.json())
-  .then(data => { ALL = data; initMap(); buildProvTabs(); applyFilter(); })
+function loadJson(path) {
+  return fetch(path).then(response => {
+    if (!response.ok) throw new Error(`HTTP ${response.status}`);
+    return response.json();
+  });
+}
+
+let contactSchools = [];
+function refreshSchools() {
+  ALL = schoolLookup.build(contactSchools);
+  applyFilter();
+}
+
+if (typeof L !== 'undefined') initMap();
+loadJson('dataset/index.json')
+  .then(data => { contactSchools = data; refreshSchools(); buildProvTabs(); })
   .catch(err => {
-    document.getElementById('list').innerHTML = '<div class="empty">数据加载失败：' + err.message + '</div>';
+    if (!searchText) document.getElementById('list').textContent = '地图院校数据加载失败：' + err.message;
   });
 
 // 理工学院数据（点击学校后展示）
-fetch('dataset/colleges.json')
-  .then(r => r.json())
-  .then(d => { COLLEGES = d; })
+loadJson('dataset/colleges.json')
+  .then(d => {
+    COLLEGES = d;
+    const active = ALL.find(u => u.name === activeName);
+    if (active?.contactSchool) renderColleges(active);
+  })
   .catch(() => {});
+schoolLookup.load(loadJson, refreshSchools);
 
 // 更新标注：读取 update_meta.json，计算相对时间（日/月），近期更新则显示 new!
 function relativeTime(lastStr) {
@@ -544,8 +668,8 @@ fetch('dataset/update_meta.json')
       document.getElementById('new-summary').style.display = 'inline';
       document.getElementById('new-update').style.display = 'inline';
     }
-    const stat = document.getElementById('stat');
-    stat.innerHTML += `<span style="color:#e11d48;font-weight:700"> · ${relativeTime(meta.last_update)}更新</span>`;
+    lastUpdate = meta.last_update;
+    updateStat(visibleSchools);
   })
   .catch(() => {});
 </script>
