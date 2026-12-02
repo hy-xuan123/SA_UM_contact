@@ -396,7 +396,7 @@ def write_reports(folder, data, map_names, directory, priority):
             writer.writerows(rows)
 
     campuses, colleges, coverage, campus_coverage = [], [], [], []
-    priority_colleges, priority_gaps = [], []
+    priority_colleges, priority_gaps = defaultdict(list), defaultdict(list)
     for school, row in data["schools"].items():
         roster = directory[school].colleges
         school_colleges = set(roster) | row["colleges"].keys()
@@ -405,6 +405,7 @@ def write_reports(folder, data, map_names, directory, priority):
         teaching = sum(bool(row["colleges"].get(name) or any(p["kind"] in {"本科就读", "新生就读"}
                          for p in roster.get(name, {}).get("placements", []))) for name in school_colleges)
         if school in priority:
+            tier = priority[school]
             for name in sorted(school_colleges):
                 evidence = roster.get(name, {})
                 placements = evidence.get("placements", [])
@@ -423,16 +424,16 @@ def write_reports(folder, data, map_names, directory, priority):
                     else:
                         reason = "缺该届本科教学校区依据，或招生资料未单列该学院"
                     refs = sorted(set(evidence.get("sources", ())) | {p["source"] for p in applicable})
-                    priority_colleges.append([school, name, year, "、".join(sorted(all_places)),
-                                               sum(known.values()) if known else None, reason, " | ".join(refs)])
+                    priority_colleges[tier].append([school, name, year, "、".join(sorted(all_places)),
+                                                     sum(known.values()) if known else None, reason, " | ".join(refs)])
             for year in YEARS:
                 summary = row["annual"].get(year, {})
                 for reason, count in summary.get("gaps", {}).items():
-                    priority_gaps.append([school, year, reason, count, ""])
+                    priority_gaps[tier].append([school, year, reason, count, ""])
                 missing_regions = [region for region in REGIONS if region not in summary.get("regions", {})]
                 if missing_regions:
                     reason = "有未分省计划，以下地区缺分省记录" if summary.get("unsplit") else "缺已核对的分省记录，无法区分未招生和未取得原表"
-                    priority_gaps.append([school, year, reason, None, "、".join(missing_regions)])
+                    priority_gaps[tier].append([school, year, reason, None, "、".join(missing_regions)])
         campus_coverage.append([school, "是" if school in map_names else "否", len(school_colleges), placed,
                                 teaching, len(school_colleges) - placed, len(row["campuses"]),
                                 sum(bool(c["assigned"] or c["campus_only"]) for c in row["campuses"])])
@@ -457,8 +458,9 @@ def write_reports(folder, data, map_names, directory, priority):
     table("各校区全国招生名额.csv", ["学校", "校区", "地址", "年份", "按学院归集", "仅确认校区", "地址来源"], campuses)
     table("学院各校区全国招生名额.csv", ["学校", "学院", "校区", *YEARS, "已知合计"], colleges)
     table("高校院系校区覆盖.csv", ["学校", "原地图学校", "已收录院系", "有校区资料", "有本科教学资料", "校区待核验", "已收录校区", "可估算名额的校区"], campus_coverage)
-    table("985逐校逐院待核验.csv", ["学校", "学院", "入学届别", "已收录地点", "已归集名额", "核验结果或缺失原因", "院系及地点来源"], priority_colleges)
-    table("985逐校逐年缺口.csv", ["学校", "年份", "缺失原因", "涉及名额", "涉及省级地区"], priority_gaps)
+    for tier in sorted(set(priority.values())):
+        table(f"{tier}逐校逐院待核验.csv", ["学校", "学院", "入学届别", "已收录地点", "已归集名额", "核验结果或缺失原因", "院系及地点来源"], priority_colleges[tier])
+        table(f"{tier}逐校逐年缺口.csv", ["学校", "年份", "缺失原因", "涉及名额", "涉及省级地区"], priority_gaps[tier])
 
 
 def main():
@@ -484,7 +486,8 @@ def main():
         data = results(db, directory, targets)
         assert db.execute("PRAGMA quick_check").fetchone() == ("ok",)
     temporary.replace(destination)
-    priority = {row["name"] for row in load(args.dataset / "index.json") if row.get("tier") == "985"}
+    priority = {row["name"]: row["tier"] for row in load(args.dataset / "index.json")
+                if row.get("tier") in {"985", "211", "双一流"}}
     write_reports(args.archive, data, map_names, directory, priority)
     args.output.write_text(json.dumps(data, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8")
     print(f"{len(data['schools'])} schools, {len(data['sources'])} source URLs")
