@@ -497,12 +497,18 @@ const schoolLookup = (() => {
         const [total, assigned, campusOnly, , urls] = annual.unsplit;
         section.append(element('p', `${year} 年 · 全国未分省计划 ${number.format(total)} 个 · 按学院归集 ${number.format(assigned)} 个 · 仅确认校区 ${number.format(campusOnly)} 个 · 校区待核验 ${number.format(annual.pending)} 个`));
         section.append(sourceLinks(urls.map(index => sources[index]), 'nationalPlan', '校方未分省原表'));
+        for (const [reason, count] of Object.entries(annual.gaps || {})) {
+          section.append(element('p', `${reason} · ${number.format(count)} 个`));
+        }
         continue;
       }
       const details = element('details', null, 'plan-table');
       const count = Object.keys(annual.regions).length;
       details.append(element('summary', `${year} 年 · ${count}/${provinces.length} 个地区有记录 · ${number.format(annual.total)} 个计划名额`));
       details.append(element('p', `按学院归集 ${number.format(annual.assigned)} 个，已确认校区、学院待核验 ${number.format(annual.campus_only)} 个，校区待核验 ${number.format(annual.pending)} 个。`));
+      for (const [reason, count] of Object.entries(annual.gaps || {})) {
+        details.append(element('p', `${reason} · ${number.format(count)} 个`));
+      }
       details.addEventListener('toggle', () => {
         if (!details.open || details.querySelector('table')) return;
         const table = element('table', null, 'score-table');
@@ -521,7 +527,7 @@ const schoolLookup = (() => {
           if (!values) {
             const pending = line.insertCell();
             pending.colSpan = 4;
-            pending.textContent = '待核验';
+            pending.textContent = '暂无可核验的分省计划明细';
             continue;
           }
           const [total, assigned, campusOnly, origin, urls, complete] = values;
@@ -672,8 +678,9 @@ const schoolLookup = (() => {
           card.append(element('p', `${quota.name} · ${number.format(quota.total)} 人 · ${yearly.join('、')}`));
           card.append(sourceLinks(quota.sources, 'collegeCampus', '计划归属来源'));
         }
-        if (!row.placements.length && !Object.keys(national[row.name] || {}).length) {
-          card.append(element('p', '校区归属待核验。'));
+        const hasNationalQuota = Object.keys(national[row.name] || {}).length > 0;
+        if (!row.placements.length && !hasNationalQuota) {
+          card.append(element('p', '校区归属待核验，缺少对应届别的本科就读地点依据。'));
           if (row.sources.length) card.append(sourceLinks(row.sources, 'collegeCampus', '学院资料'));
         } else {
           const places = new Map();
@@ -693,6 +700,7 @@ const schoolLookup = (() => {
             card.append(element('p', [place.campus, address, place.scope, dates, place.major].filter(Boolean).join(' · ')));
             card.append(sourceLinks([...place.sources], 'collegeCampus', '校区归属来源'));
           }
+          if (!hasNationalQuota) card.append(element('p', '全国名额待归集，现有地点资料与分省招生明细尚无法按届别核对。'));
         }
         list.append(card);
       }
