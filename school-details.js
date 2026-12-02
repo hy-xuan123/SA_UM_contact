@@ -8,6 +8,7 @@ const schoolLookup = (() => {
     locations: 'dataset/campus_locations.json',
     plans: 'dataset/guangdong_plan.json',
     referencePlans: 'dataset/guangdong_plan_reference.json',
+    collegeCampus: 'dataset/college_campus_directory.json',
   };
   const data = {};
   const failed = new Set();
@@ -48,7 +49,7 @@ const schoolLookup = (() => {
       if (schoolByName.has(id) && normalize(school.name) !== id) continue;
       schoolByName.set(id, { ...school, name, contactName: school.name, contactSchool: true });
     }
-    for (const key of ['directory', 'admissions', 'verifiedAdmissions', 'campus', 'enrollment', 'locations', 'plans', 'referencePlans']) {
+    for (const key of ['directory', 'admissions', 'verifiedAdmissions', 'campus', 'enrollment', 'locations', 'plans', 'referencePlans', 'collegeCampus']) {
       for (const [listedName, record] of Object.entries(data[key]?.schools || {})) {
         const name = officialName(listedName);
         const id = normalize(name);
@@ -134,8 +135,11 @@ const schoolLookup = (() => {
 
   function profileNames(school) {
     return [
-      ...campusEntries(school).map(({ campus }) => campus.name),
+      ...['campus', 'enrollment', 'locations', 'collegeCampus'].flatMap(key =>
+        (school[key]?.campuses || []).map(campus => campus.name)),
       ...(school.campus?.college_placements || []).map(entry => entry.college),
+      ...(school.collegeCampus?.colleges || []).flatMap(entry =>
+        [entry.name, ...entry.placements.map(place => place.campus)]),
     ];
   }
 
@@ -333,6 +337,30 @@ const schoolLookup = (() => {
         }
       }
     }
+    const directory = school.collegeCampus;
+    if (directory) {
+      const colleges = new Map();
+      for (const college of directory.colleges) {
+        for (const row of college.placements) {
+          const id = names.get(normalize(row.campus)) || normalize(row.campus);
+          if (!colleges.has(id)) colleges.set(id, new Set());
+          colleges.get(id).add(college.name);
+        }
+      }
+      for (const campus of directory.campuses) {
+        const name = normalize(campus.name);
+        const id = names.get(name) || name;
+        if (!entries.has(id)) entries.set(id, { key: 'collegeCampus', campus: { name: campus.name } });
+        const current = entries.get(id).campus;
+        if (campus.location && !current.address_checked) {
+          current.location = campus.location;
+          current.address_source = campus.source;
+          current.address_checked = Boolean(campus.source);
+        }
+        current.college_coverage = colleges.get(id)?.size;
+        current.college_plan = campus.total == null ? null : campus;
+      }
+    }
     const main = normalize(school.locations?.main_campus);
     return [...entries.values()].sort((a, b) =>
       Number(normalize(b.campus.name) === main) - Number(normalize(a.campus.name) === main)
@@ -354,12 +382,19 @@ const schoolLookup = (() => {
     if (campus.enrollment?.length) card.append(renderEnrollment(campus.enrollment, key));
     else card.append(element('p', '校区实际在读人数暂无可核验数据。'));
     const names = [campus.name, ...(campus.aliases || [])].map(normalize);
-    for (const row of plans?.campuses || []) {
-      if (!names.includes(normalize(row.name))) continue;
-      const kind = reference ? '广东招生计划参考小计' : '广东招生计划归集';
-      card.append(element('p', `${kind} ${number.format(row.total)} 人 · ${row.scope} · ${Object.keys(row.by_year).join('、')} 年`));
+    if (campus.college_plan) {
+      const { total, annual, colleges_mapped: collegeCount } = campus.college_plan;
+      card.append(element('p', `按学院归集广东计划 ${number.format(total)} 人 · ${collegeCount} 个学院 · ${Object.keys(annual).join('、')} 年`));
+    } else {
+      for (const row of plans?.campuses || []) {
+        if (!names.includes(normalize(row.name))) continue;
+        const kind = row.scope?.includes('报到') ? '广东招生计划报到参考'
+          : reference ? '广东招生计划参考小计' : '广东招生计划归集';
+        card.append(element('p', `${kind} ${number.format(row.total)} 人 · ${row.scope} · ${Object.keys(row.by_year).join('、')} 年`));
+      }
     }
     if (campus.colleges?.length) card.append(element('p', `已核实学院　${campus.colleges.join('、')}`));
+    else if (campus.college_coverage) card.append(element('p', `已有 ${campus.college_coverage} 个院系的校区资料，详见上方逐学院明细。`));
     else card.append(element('p', '校区学院名单暂无可核验数据。'));
     if (campus.notes) card.append(element('p', campus.notes));
     card.append(sourceLinks([
@@ -431,8 +466,13 @@ const schoolLookup = (() => {
     if (plan.majors?.length) section.append(planTable('按专业或招生大类', plan.majors, years, allMajors));
     if (plan.colleges?.length) section.append(planTable('按学院（已确认归属）', plan.colleges, years,
       plan.total != null && Object.values(plan.annual).every(y => y.college_mapped === y.total)));
-    if (plan.campuses?.length) section.append(planTable(reference ? '按校区（办学地点参考）' : '按校区（已确认归属）', plan.campuses, years,
-      !reference && allMajors && Object.values(plan.annual).every(y => y.campus_mapped === y.total)));
+    if (plan.campuses?.length) {
+      const includesRegistration = plan.campuses.some(row => row.scope?.includes('报到'));
+      const caption = includesRegistration ? '按校区（含新生报到安排）'
+        : reference ? '按校区（办学地点参考）' : '按校区（已确认归属）';
+      section.append(planTable(caption, plan.campuses, years,
+        !reference && allMajors && Object.values(plan.annual).every(y => y.campus_mapped === y.total)));
+    }
     return section;
   }
 
@@ -454,6 +494,107 @@ const schoolLookup = (() => {
     return section;
   }
 
+  function renderCollegeChoices(school) {
+    const section = block('学院校区与广东招生计划人数');
+    const profile = school.collegeCampus;
+    if (!profile) {
+      section.append(element('p', '暂无学院与校区归属资料。'));
+      return section;
+    }
+    const years = data.collegeCampus.years;
+    const campuses = new Map(profile.campuses.map(campus => [campus.name, campus]));
+    const figures = profile.campuses.filter(campus => Number.isFinite(campus.total));
+    const annual = Object.values(profile.annual);
+    const known = annual.reduce((sum, year) => sum + year.total, 0);
+    const assigned = annual.reduce((sum, year) => sum + year.allocated, 0);
+    const label = profile.roster_complete ? '校方公布院系名录' : '已收录院系';
+    const located = profile.colleges.filter(row => row.placements.length).length;
+    section.append(element('p', `${label} ${profile.colleges.length} 个，其中 ${located} 个有校区资料。按同届、同专业的学院与校区归属加总广东计划名额。`));
+    if (annual.length) {
+      section.append(element('p', `已归集 ${number.format(assigned)} 个，已收录 ${number.format(known)} 个名额。`));
+    }
+    if (annual.some(year => year.reference)) {
+      section.append(element('p', '部分年度来自二次资料。'));
+    }
+    if (!profile.four_year_comparable && annual.length) {
+      section.append(element('p', '部分年份或计划类型尚未完全核齐。'));
+    }
+    if (figures.length) {
+      section.append(planTable('校区招生计划汇总', figures.map(row => ({
+        name: row.name, by_year: row.annual, total: row.total,
+      })), years, profile.four_year_comparable && annual.every(y => y.total === y.allocated)));
+    }
+    if (annual.length) {
+      const remainder = years.map(year => {
+        const row = profile.annual[year];
+        return row ? `${year} 年 ${number.format(row.not_allocated)}` : `${year} 年资料缺失`;
+      });
+      section.append(element('p', `校区或学院归属待核验　${remainder.join(' · ')}`));
+    }
+    if (!profile.colleges.length) {
+      section.append(element('p', '院系名单待核验。'));
+      return section;
+    }
+    const details = element('details', null, 'college-campus-list');
+    const heading = element('summary', '查看逐学院校区与人数');
+    details.append(heading);
+    const filter = element('input');
+    filter.type = 'search';
+    filter.placeholder = '输入学院或校区名称';
+    filter.setAttribute('aria-label', '查找学院或校区');
+    const list = element('div');
+    details.append(filter, list);
+    const renderRows = () => {
+      const query = normalize(filter.value);
+      const rows = profile.colleges.filter(row => !query || [
+        row.name, ...row.placements.map(place => place.campus), ...row.campus_plan.map(place => place.name),
+      ].some(value => normalize(value).includes(query)));
+      list.replaceChildren();
+      for (const row of rows) {
+        const card = element('article', null, 'campus-card');
+        card.append(element('h5', row.name));
+        const total = Number.isFinite(row.total) ? `已收录广东计划 ${number.format(row.total)} 人` : '该院广东计划待核验';
+        card.append(element('p', total));
+        for (const quota of row.campus_plan) {
+          const yearly = years.filter(year => quota.annual[year] != null).map(year => `${year} 年 ${number.format(quota.annual[year])}`);
+          card.append(element('p', `${quota.name} · ${number.format(quota.total)} 人 · ${yearly.join('、')}`));
+          card.append(sourceLinks(quota.sources, 'collegeCampus', '计划归属来源'));
+        }
+        if (!row.placements.length) {
+          card.append(element('p', '校区归属待核验。'));
+          if (row.sources.length) card.append(sourceLinks(row.sources, 'collegeCampus', '学院资料'));
+        } else {
+          const places = new Map();
+          for (const place of row.placements) {
+            const id = [place.campus, place.scope, place.major || ''].join('|');
+            if (places.has(id)) {
+              const saved = places.get(id);
+              saved.years = [...new Set([...saved.years, ...(place.years || [])])].sort();
+              saved.sources.add(place.source);
+            } else {
+              places.set(id, { ...place, years: place.years || [], sources: new Set([place.source]) });
+            }
+          }
+          for (const place of places.values()) {
+            const address = campuses.get(place.campus)?.location;
+            const dates = place.years.length ? `${place.years.join('、')} 级` : place.as_of;
+            card.append(element('p', [place.campus, address, place.scope, dates, place.major].filter(Boolean).join(' · ')));
+            card.append(sourceLinks([...place.sources], 'collegeCampus', '校区归属来源'));
+          }
+        }
+        list.append(card);
+      }
+      if (!rows.length) list.append(element('p', '没有匹配的学院。'));
+    };
+    details.addEventListener('toggle', () => {
+      if (details.open && !list.childElementCount) renderRows();
+    });
+    filter.addEventListener('input', renderRows);
+    section.append(details);
+    if (profile.roster_sources.length) section.append(sourceLinks(profile.roster_sources, 'collegeCampus', '院系名录来源'));
+    return section;
+  }
+
   function renderProfile(school) {
     const content = document.createDocumentFragment();
     const enrollment = school.campus?.enrollment?.length
@@ -465,7 +606,8 @@ const schoolLookup = (() => {
       ? '正在加载学校在读规模…' : '暂无可核验的学校在读人数。'));
     content.append(totals, renderPlans(school));
 
-    content.append(renderPlacements((school.campus?.college_placements || []).filter(entry => entry.undergraduate)));
+    if (school.collegeCampus) content.append(renderCollegeChoices(school));
+    else content.append(renderPlacements((school.campus?.college_placements || []).filter(entry => entry.undergraduate)));
     const campuses = block('校区信息');
     const campusRows = campusEntries(school);
     const main = normalize(school.locations?.main_campus);
