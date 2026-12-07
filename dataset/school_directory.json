@@ -35,7 +35,8 @@
       "authority": "湖北省教育厅",
       "remark": "民办",
       "school_id": "4142013236",
-      "school_type": "民办本科"
+      "school_type": "独立学院",
+      "school_type_source": "https://www.moe.gov.cn/jyb_xxgk/xxgk/zhengce/guizhang/202112/t20211206_585052.html"
     },
     "三明学院": {
       "province": "福建省",
@@ -158,7 +159,8 @@
       "authority": "上海市教委",
       "remark": "民办",
       "school_id": "4131013636",
-      "school_type": "民办本科"
+      "school_type": "独立学院",
+      "school_type_source": "https://www.moe.gov.cn/jyb_xxgk/xxgk/zhengce/guizhang/202112/t20211206_585052.html"
     },
     "上海大学": {
       "province": "上海市",
@@ -206,7 +208,8 @@
       "authority": "上海市教委",
       "remark": "民办",
       "school_id": "4131013893",
-      "school_type": "民办本科"
+      "school_type": "独立学院",
+      "school_type_source": "https://www.moe.gov.cn/jyb_xxgk/xxgk/zhengce/guizhang/202112/t20211206_585052.html"
     },
     "上海应用技术大学": {
       "province": "上海市",
@@ -380,7 +383,8 @@
       "authority": "浙江省教育厅",
       "remark": "民办",
       "school_id": "4133014207",
-      "school_type": "民办本科"
+      "school_type": "独立学院",
+      "school_type_source": "https://www.moe.gov.cn/jyb_xxgk/xxgk/zhengce/guizhang/202112/t20211206_585052.html"
     },
     "上海音乐学院": {
       "province": "上海市",
@@ -506,7 +510,8 @@
       "authority": "江苏省教育厅",
       "remark": "民办",
       "school_id": "4132012689",
-      "school_type": "民办本科"
+      "school_type": "独立学院",
+      "school_type_source": "https://www.moe.gov.cn/jyb_xxgk/xxgk/zhengce/guizhang/202112/t20211206_585052.html"
     },
     "东莞城市学院": {
       "province": "广东省",
@@ -584,7 +589,8 @@
       "authority": "湖南省教育厅",
       "remark": "民办",
       "school_id": "4143012656",
-      "school_type": "民办本科"
+      "school_type": "独立学院",
+      "school_type_source": "https://www.moe.gov.cn/jyb_xxgk/xxgk/zhengce/guizhang/202112/t20211206_585052.html"
     },
     "中南民族大学": {
       "province": "湖北省",
@@ -816,7 +822,8 @@
       "authority": "江苏省教育厅",
       "remark": "民办",
       "school_id": "4132013579",
-      "school_type": "民办本科"
+      "school_type": "独立学院",
+      "school_type_source": "https://www.moe.gov.cn/jyb_xxgk/xxgk/zhengce/guizhang/202112/t20211206_585052.html"
     },
     "中国矿业大学（北京）": {
       "province": "北京市",
@@ -891,7 +898,8 @@
       "authority": "浙江省教育厅",
       "remark": "民办",
       "school_id": "4133013292",
-      "school_type": "民办本科"
+      "school_type": "独立学院",
+      "school_type_source": "https://www.moe.gov.cn/jyb_xxgk/xxgk/zhengce/guizhang/202112/t20211206_585052.html"
     },
     "中国青年政治学院": {
       "province": "北京市",
@@ -1545,7 +1553,8 @@
       "authority": "内蒙古自治区教育厅",
       "remark": "民办",
       "school_id": "4115014199",
-      "school_type": "民办本科"
+      "school_type": "独立学院",
+      "school_type_source": "https://www.moe.gov.cn/jyb_xxgk/xxgk/zhengce/guizhang/202112/t20211206_585052.html"
     },
     "内蒙古工业大学": {
       "province": "内蒙古自治区",
@@ -1677,7 +1686,8 @@
       "authority": "河北省教育厅",
       "remark": "民办",
       "school_id": "4113013899",
-      "school_type": "民办本科"
+      "school_type": "独立学院",
+      "school_type_source": "https://www.moe.gov.cn/jyb_xxgk/xxgk/zhengce/guizhang/202112/t20211206_585052.html"
     },
     "北京交通大学": {
       "province": "北京市",
@@ -1791,7 +1801,8 @@
       "authority": "北京市教委",
       "remark": "民办",
       "school_id": "4111013904",
-      "school_type": "民办本科"
+      "school_type": "独立学院",
+      "school_type_source": "https://www.moe.gov.cn/jyb_xxgk/xxgk/zhengce/guizhang/202112/t20211206_585052.html"
     },
     "北京工商大学": {
       "province": "北京市",
@@ -1814,6 +1825,7 @@
       "school_id": "4111010027",
       "school_type": "公办本科",
       "related_independent_schools": [
+        "北京师范大学珠海分校",
         "北师香港浸会大学"
       ]
     },
@@ -1824,7 +1836,12 @@
       "authority": "广东省教育厅",
       "remark": "民办",
       "school_id": "4144013177",
-      "school_type": "民办本科"
+      "school_type": "独立学院",
+      "school_type_source": "https://news.bnu.edu.cn/zx/zhxw/110003.htm",
+      "admission_note": "学校公告明确于2021年停止招生、2024年终止办学。新设的北京师范大学珠海校区有独立的招生代码。",
+      "admission_note_sources": [
+        "https://news.bnu.edu.cn/zx/zhxw/109390.htm"
+      ]
     },
     "北京建筑大学": {
       "province": "北京市",
@@ -1923,7 +1940,8 @@
       "authority": "天津市教委",
       "remark": "民办",
       "school_id": "4112013898",
-      "school_type": "民办本科"
+      "school_type": "独立学院",
+      "school_type_source": "https://www.moe.gov.cn/jyb_xxgk/xxgk/zhengce/guizhang/202112/t20211206_585052.html"
     },
     "北京科技职业大学": {
       "province": "北京市",
@@ -1959,7 +1977,8 @@
       "authority": "北京市教委",
       "remark": "民办",
       "school_id": "4111014201",
-      "school_type": "民办本科"
+      "school_type": "独立学院",
+      "school_type_source": "https://www.moe.gov.cn/jyb_xxgk/xxgk/zhengce/guizhang/202112/t20211206_585052.html"
     },
     "北京联合大学": {
       "province": "北京市",
@@ -2028,7 +2047,8 @@
       "authority": "北京市教委",
       "remark": "民办",
       "school_id": "4111013901",
-      "school_type": "民办本科"
+      "school_type": "独立学院",
+      "school_type_source": "https://www.moe.gov.cn/jyb_xxgk/xxgk/zhengce/guizhang/202112/t20211206_585052.html"
     },
     "北京金融科技学院": {
       "province": "北京市",
@@ -2218,7 +2238,8 @@
       "authority": "河北省教育厅",
       "remark": "民办",
       "school_id": "4113013596",
-      "school_type": "民办本科"
+      "school_type": "独立学院",
+      "school_type_source": "https://www.moe.gov.cn/jyb_xxgk/xxgk/zhengce/guizhang/202112/t20211206_585052.html"
     },
     "华北理工大学轻工学院": {
       "province": "河北省",
@@ -2227,7 +2248,8 @@
       "authority": "河北省教育厅",
       "remark": "民办",
       "school_id": "4113013408",
-      "school_type": "民办本科"
+      "school_type": "独立学院",
+      "school_type_source": "https://www.moe.gov.cn/jyb_xxgk/xxgk/zhengce/guizhang/202112/t20211206_585052.html"
     },
     "华北电力大学": {
       "province": "北京市",
@@ -2257,7 +2279,8 @@
       "authority": "广东省教育厅",
       "remark": "民办",
       "school_id": "4144012623",
-      "school_type": "民办本科"
+      "school_type": "独立学院",
+      "school_type_source": "https://www.moe.gov.cn/jyb_xxgk/xxgk/zhengce/guizhang/202112/t20211206_585052.html"
     },
     "华南师范大学": {
       "province": "广东省",
@@ -2299,7 +2322,8 @@
       "authority": "江苏省教育厅",
       "remark": "民办",
       "school_id": "4132013981",
-      "school_type": "民办本科"
+      "school_type": "独立学院",
+      "school_type_source": "https://www.moe.gov.cn/jyb_xxgk/xxgk/zhengce/guizhang/202112/t20211206_585052.html"
     },
     "南京传媒学院": {
       "province": "江苏省",
@@ -2365,7 +2389,8 @@
       "authority": "江苏省教育厅",
       "remark": "民办",
       "school_id": "4132013980",
-      "school_type": "民办本科"
+      "school_type": "独立学院",
+      "school_type_source": "https://www.moe.gov.cn/jyb_xxgk/xxgk/zhengce/guizhang/202112/t20211206_585052.html"
     },
     "南京大学": {
       "province": "江苏省",
@@ -2386,7 +2411,8 @@
       "authority": "江苏省教育厅",
       "remark": "民办",
       "school_id": "4132013646",
-      "school_type": "民办本科"
+      "school_type": "独立学院",
+      "school_type_source": "https://www.moe.gov.cn/jyb_xxgk/xxgk/zhengce/guizhang/202112/t20211206_585052.html"
     },
     "南京审计大学": {
       "province": "江苏省",
@@ -2407,7 +2433,8 @@
       "authority": "江苏省教育厅",
       "remark": "民办",
       "school_id": "4132013994",
-      "school_type": "民办本科"
+      "school_type": "独立学院",
+      "school_type_source": "https://www.moe.gov.cn/jyb_xxgk/xxgk/zhengce/guizhang/202112/t20211206_585052.html"
     },
     "南京工业大学": {
       "province": "江苏省",
@@ -2428,7 +2455,8 @@
       "authority": "江苏省教育厅",
       "remark": "民办",
       "school_id": "4132013905",
-      "school_type": "民办本科"
+      "school_type": "独立学院",
+      "school_type_source": "https://www.moe.gov.cn/jyb_xxgk/xxgk/zhengce/guizhang/202112/t20211206_585052.html"
     },
     "南京工业职业技术大学": {
       "province": "江苏省",
@@ -2474,7 +2502,8 @@
       "authority": "江苏省教育厅",
       "remark": "民办",
       "school_id": "4132013906",
-      "school_type": "民办本科"
+      "school_type": "独立学院",
+      "school_type_source": "https://www.moe.gov.cn/jyb_xxgk/xxgk/zhengce/guizhang/202112/t20211206_585052.html"
     },
     "南京师范大学泰州学院": {
       "province": "江苏省",
@@ -2483,7 +2512,8 @@
       "authority": "江苏省教育厅",
       "remark": "民办",
       "school_id": "4132013843",
-      "school_type": "民办本科"
+      "school_type": "独立学院",
+      "school_type_source": "https://www.moe.gov.cn/jyb_xxgk/xxgk/zhengce/guizhang/202112/t20211206_585052.html"
     },
     "南京晓庄学院": {
       "province": "江苏省",
@@ -2532,7 +2562,8 @@
       "authority": "江苏省教育厅",
       "remark": "民办",
       "school_id": "4132013842",
-      "school_type": "民办本科"
+      "school_type": "独立学院",
+      "school_type_source": "https://www.moe.gov.cn/jyb_xxgk/xxgk/zhengce/guizhang/202112/t20211206_585052.html"
     },
     "南京理工大学紫金学院": {
       "province": "江苏省",
@@ -2541,7 +2572,8 @@
       "authority": "江苏省教育厅",
       "remark": "民办",
       "school_id": "4132013654",
-      "school_type": "民办本科"
+      "school_type": "独立学院",
+      "school_type_source": "https://www.moe.gov.cn/jyb_xxgk/xxgk/zhengce/guizhang/202112/t20211206_585052.html"
     },
     "南京航空航天大学": {
       "province": "江苏省",
@@ -2562,7 +2594,8 @@
       "authority": "江苏省教育厅",
       "remark": "民办",
       "school_id": "4132013655",
-      "school_type": "民办本科"
+      "school_type": "独立学院",
+      "school_type_source": "https://www.moe.gov.cn/jyb_xxgk/xxgk/zhengce/guizhang/202112/t20211206_585052.html"
     },
     "南京艺术学院": {
       "province": "江苏省",
@@ -2607,7 +2640,8 @@
       "authority": "江苏省教育厅",
       "remark": "民办",
       "school_id": "4132013990",
-      "school_type": "民办本科"
+      "school_type": "独立学院",
+      "school_type_source": "https://www.moe.gov.cn/jyb_xxgk/xxgk/zhengce/guizhang/202112/t20211206_585052.html"
     },
     "南京邮电大学": {
       "province": "江苏省",
@@ -2628,7 +2662,8 @@
       "authority": "江苏省教育厅",
       "remark": "民办",
       "school_id": "4132013989",
-      "school_type": "民办本科"
+      "school_type": "独立学院",
+      "school_type_source": "https://www.moe.gov.cn/jyb_xxgk/xxgk/zhengce/guizhang/202112/t20211206_585052.html"
     },
     "南华大学": {
       "province": "湖南省",
@@ -2649,7 +2684,8 @@
       "authority": "湖南省教育厅",
       "remark": "民办",
       "school_id": "4143012650",
-      "school_type": "民办本科"
+      "school_type": "独立学院",
+      "school_type_source": "https://www.moe.gov.cn/jyb_xxgk/xxgk/zhengce/guizhang/202112/t20211206_585052.html"
     },
     "南宁学院": {
       "province": "广西壮族自治区",
@@ -2679,7 +2715,8 @@
       "authority": "广西壮族自治区教育厅",
       "remark": "民办",
       "school_id": "4145013642",
-      "school_type": "民办本科"
+      "school_type": "独立学院",
+      "school_type_source": "https://www.moe.gov.cn/jyb_xxgk/xxgk/zhengce/guizhang/202112/t20211206_585052.html"
     },
     "南宁理工学院": {
       "province": "广西壮族自治区",
@@ -2730,7 +2767,8 @@
       "authority": "天津市教委",
       "remark": "民办",
       "school_id": "4112013663",
-      "school_type": "民办本科"
+      "school_type": "独立学院",
+      "school_type_source": "https://www.moe.gov.cn/jyb_xxgk/xxgk/zhengce/guizhang/202112/t20211206_585052.html"
     },
     "南方医科大学": {
       "province": "广东省",
@@ -2800,7 +2838,8 @@
       "authority": "江西省教育厅",
       "remark": "民办",
       "school_id": "4136013430",
-      "school_type": "民办本科"
+      "school_type": "独立学院",
+      "school_type_source": "https://www.moe.gov.cn/jyb_xxgk/xxgk/zhengce/guizhang/202112/t20211206_585052.html"
     },
     "南昌大学科学技术学院": {
       "province": "江西省",
@@ -2809,7 +2848,8 @@
       "authority": "江西省教育厅",
       "remark": "民办",
       "school_id": "4136013429",
-      "school_type": "民办本科"
+      "school_type": "独立学院",
+      "school_type_source": "https://www.moe.gov.cn/jyb_xxgk/xxgk/zhengce/guizhang/202112/t20211206_585052.html"
     },
     "南昌工学院": {
       "province": "江西省",
@@ -2896,7 +2936,8 @@
       "authority": "江西省教育厅",
       "remark": "民办",
       "school_id": "4136013433",
-      "school_type": "民办本科"
+      "school_type": "独立学院",
+      "school_type_source": "https://www.moe.gov.cn/jyb_xxgk/xxgk/zhengce/guizhang/202112/t20211206_585052.html"
     },
     "南通大学": {
       "province": "江苏省",
@@ -2917,7 +2958,8 @@
       "authority": "江苏省教育厅",
       "remark": "民办",
       "school_id": "4132013993",
-      "school_type": "民办本科"
+      "school_type": "独立学院",
+      "school_type_source": "https://www.moe.gov.cn/jyb_xxgk/xxgk/zhengce/guizhang/202112/t20211206_585052.html"
     },
     "南通理工学院": {
       "province": "江苏省",
@@ -2983,7 +3025,8 @@
       "authority": "福建省教育厅",
       "remark": "民办",
       "school_id": "4135013469",
-      "school_type": "民办本科"
+      "school_type": "独立学院",
+      "school_type_source": "https://www.moe.gov.cn/jyb_xxgk/xxgk/zhengce/guizhang/202112/t20211206_585052.html"
     },
     "厦门工学院": {
       "province": "福建省",
@@ -3232,7 +3275,8 @@
       "authority": "吉林省教育厅",
       "remark": "民办",
       "school_id": "4122013622",
-      "school_type": "民办本科"
+      "school_type": "独立学院",
+      "school_type_source": "https://www.moe.gov.cn/jyb_xxgk/xxgk/zhengce/guizhang/202112/t20211206_585052.html"
     },
     "吉林建筑大学": {
       "province": "吉林省",
@@ -3325,7 +3369,8 @@
       "authority": "浙江省教育厅",
       "remark": "民办",
       "school_id": "4133014206",
-      "school_type": "民办本科"
+      "school_type": "独立学院",
+      "school_type_source": "https://www.moe.gov.cn/jyb_xxgk/xxgk/zhengce/guizhang/202112/t20211206_585052.html"
     },
     "吕梁学院": {
       "province": "山西省",
@@ -3744,7 +3789,8 @@
       "authority": "四川省教育厅",
       "remark": "民办",
       "school_id": "4151014039",
-      "school_type": "民办本科"
+      "school_type": "独立学院",
+      "school_type_source": "https://www.moe.gov.cn/jyb_xxgk/xxgk/zhengce/guizhang/202112/t20211206_585052.html"
     },
     "四川工业科技学院": {
       "province": "四川省",
@@ -3993,7 +4039,8 @@
       "authority": "辽宁省教育厅",
       "remark": "民办",
       "school_id": "4121013212",
-      "school_type": "民办本科"
+      "school_type": "独立学院",
+      "school_type_source": "https://www.moe.gov.cn/jyb_xxgk/xxgk/zhengce/guizhang/202112/t20211206_585052.html"
     },
     "大连外国语大学": {
       "province": "辽宁省",
@@ -4032,7 +4079,8 @@
       "authority": "辽宁省教育厅",
       "remark": "民办",
       "school_id": "4121013203",
-      "school_type": "民办本科"
+      "school_type": "独立学院",
+      "school_type_source": "https://www.moe.gov.cn/jyb_xxgk/xxgk/zhengce/guizhang/202112/t20211206_585052.html"
     },
     "大连工程学院": {
       "province": "辽宁省",
@@ -4218,7 +4266,8 @@
       "authority": "天津市教委",
       "remark": "民办",
       "school_id": "4112013661",
-      "school_type": "民办本科"
+      "school_type": "独立学院",
+      "school_type_source": "https://www.moe.gov.cn/jyb_xxgk/xxgk/zhengce/guizhang/202112/t20211206_585052.html"
     },
     "天津商业大学": {
       "province": "天津市",
@@ -4239,7 +4288,8 @@
       "authority": "天津市教委",
       "remark": "民办",
       "school_id": "4112013660",
-      "school_type": "民办本科"
+      "school_type": "独立学院",
+      "school_type_source": "https://www.moe.gov.cn/jyb_xxgk/xxgk/zhengce/guizhang/202112/t20211206_585052.html"
     },
     "天津城建大学": {
       "province": "天津市",
@@ -4269,7 +4319,8 @@
       "authority": "天津市教委",
       "remark": "民办",
       "school_id": "4112013658",
-      "school_type": "民办本科"
+      "school_type": "独立学院",
+      "school_type_source": "https://www.moe.gov.cn/jyb_xxgk/xxgk/zhengce/guizhang/202112/t20211206_585052.html"
     },
     "天津大学": {
       "province": "天津市",
@@ -4320,7 +4371,8 @@
       "authority": "天津市教委",
       "remark": "民办",
       "school_id": "4112013896",
-      "school_type": "民办本科"
+      "school_type": "独立学院",
+      "school_type_source": "https://www.moe.gov.cn/jyb_xxgk/xxgk/zhengce/guizhang/202112/t20211206_585052.html"
     },
     "天津理工大学": {
       "province": "天津市",
@@ -4341,7 +4393,8 @@
       "authority": "天津市教委",
       "remark": "民办",
       "school_id": "4112013897",
-      "school_type": "民办本科"
+      "school_type": "独立学院",
+      "school_type_source": "https://www.moe.gov.cn/jyb_xxgk/xxgk/zhengce/guizhang/202112/t20211206_585052.html"
     },
     "天津科技大学": {
       "province": "天津市",
@@ -4419,7 +4472,8 @@
       "authority": "天津市教委",
       "remark": "民办",
       "school_id": "4112014087",
-      "school_type": "民办本科"
+      "school_type": "独立学院",
+      "school_type_source": "https://www.moe.gov.cn/jyb_xxgk/xxgk/zhengce/guizhang/202112/t20211206_585052.html"
     },
     "天津音乐学院": {
       "province": "天津市",
@@ -4509,7 +4563,8 @@
       "authority": "宁夏回族自治区教育厅",
       "remark": "民办",
       "school_id": "4164013325",
-      "school_type": "民办本科"
+      "school_type": "独立学院",
+      "school_type_source": "https://www.moe.gov.cn/jyb_xxgk/xxgk/zhengce/guizhang/202112/t20211206_585052.html"
     },
     "宁夏工商职业技术大学": {
       "province": "宁夏回族自治区",
@@ -4611,7 +4666,8 @@
       "authority": "浙江省教育厅",
       "remark": "民办",
       "school_id": "4133013277",
-      "school_type": "民办本科"
+      "school_type": "独立学院",
+      "school_type_source": "https://www.moe.gov.cn/jyb_xxgk/xxgk/zhengce/guizhang/202112/t20211206_585052.html"
     },
     "宁波工程学院": {
       "province": "浙江省",
@@ -4740,7 +4796,8 @@
       "authority": "安徽省教育厅",
       "remark": "民办",
       "school_id": "4134013618",
-      "school_type": "民办本科"
+      "school_type": "独立学院",
+      "school_type_source": "https://www.moe.gov.cn/jyb_xxgk/xxgk/zhengce/guizhang/202112/t20211206_585052.html"
     },
     "安徽外国语学院": {
       "province": "安徽省",
@@ -5341,7 +5398,8 @@
       "authority": "山东省教育厅",
       "remark": "民办",
       "school_id": "4137013999",
-      "school_type": "民办本科"
+      "school_type": "独立学院",
+      "school_type_source": "https://www.moe.gov.cn/jyb_xxgk/xxgk/zhengce/guizhang/202112/t20211206_585052.html"
     },
     "山东财经大学燕山学院": {
       "province": "山东省",
@@ -5350,7 +5408,8 @@
       "authority": "山东省教育厅",
       "remark": "民办",
       "school_id": "4137013383",
-      "school_type": "民办本科"
+      "school_type": "独立学院",
+      "school_type_source": "https://www.moe.gov.cn/jyb_xxgk/xxgk/zhengce/guizhang/202112/t20211206_585052.html"
     },
     "山东青年政治学院": {
       "province": "山东省",
@@ -5590,7 +5649,13 @@
       "authority": "山西省教育厅",
       "remark": "民办",
       "school_id": "4114013608",
-      "school_type": "民办本科"
+      "school_type": "独立学院",
+      "school_type_source": "https://www.moe.gov.cn/jyb_xxgk/xxgk/zhengce/guizhang/202112/t20211206_585052.html",
+      "admission_note": "教育部已批准变更社会方举办者。公开报道援引省教育厅答复称2020年起暂停招生，未查到恢复招生公告及广东投档线。",
+      "admission_note_sources": [
+        "https://www.moe.gov.cn/srcsite/A03/s181/202611/t20261120_1459004.html",
+        "https://acabridge.cn/zxhz/202610/t20261014_2782455.shtml"
+      ]
     },
     "岭南师范学院": {
       "province": "广东省",
@@ -5668,7 +5733,8 @@
       "authority": "江苏省教育厅",
       "remark": "民办",
       "school_id": "4132013992",
-      "school_type": "民办本科"
+      "school_type": "独立学院",
+      "school_type_source": "https://www.moe.gov.cn/jyb_xxgk/xxgk/zhengce/guizhang/202112/t20211206_585052.html"
     },
     "常州工学院": {
       "province": "江苏省",
@@ -5758,7 +5824,8 @@
       "authority": "广东省教育厅",
       "remark": "民办",
       "school_id": "4144012620",
-      "school_type": "民办本科"
+      "school_type": "独立学院",
+      "school_type_source": "https://www.moe.gov.cn/jyb_xxgk/xxgk/zhengce/guizhang/202112/t20211206_585052.html"
     },
     "广东工业大学": {
       "province": "广东省",
@@ -6167,7 +6234,8 @@
       "authority": "广西壮族自治区教育厅",
       "remark": "民办",
       "school_id": "4145013643",
-      "school_type": "民办本科"
+      "school_type": "独立学院",
+      "school_type_source": "https://www.moe.gov.cn/jyb_xxgk/xxgk/zhengce/guizhang/202112/t20211206_585052.html"
     },
     "广西农业职业技术大学": {
       "province": "广西壮族自治区",
@@ -6260,7 +6328,8 @@
       "authority": "广西壮族自治区教育厅",
       "remark": "民办",
       "school_id": "4145013640",
-      "school_type": "民办本科"
+      "school_type": "独立学院",
+      "school_type_source": "https://www.moe.gov.cn/jyb_xxgk/xxgk/zhengce/guizhang/202112/t20211206_585052.html"
     },
     "广西民族师范学院": {
       "province": "广西壮族自治区",
@@ -6395,7 +6464,8 @@
       "authority": "陕西省教育厅",
       "remark": "民办",
       "school_id": "4161013683",
-      "school_type": "民办本科"
+      "school_type": "独立学院",
+      "school_type_source": "https://www.moe.gov.cn/jyb_xxgk/xxgk/zhengce/guizhang/202112/t20211206_585052.html"
     },
     "延边大学": {
       "province": "吉林省",
@@ -6617,7 +6687,8 @@
       "authority": "四川省教育厅",
       "remark": "民办",
       "school_id": "4151013668",
-      "school_type": "民办本科"
+      "school_type": "独立学院",
+      "school_type_source": "https://www.moe.gov.cn/jyb_xxgk/xxgk/zhengce/guizhang/202112/t20211206_585052.html"
     },
     "成都美术学院": {
       "province": "四川省",
@@ -6716,7 +6787,8 @@
       "authority": "江苏省教育厅",
       "remark": "民办",
       "school_id": "4132013987",
-      "school_type": "民办本科"
+      "school_type": "独立学院",
+      "school_type_source": "https://www.moe.gov.cn/jyb_xxgk/xxgk/zhengce/guizhang/202112/t20211206_585052.html"
     },
     "扬州职业技术大学": {
       "province": "江苏省",
@@ -6866,7 +6938,8 @@
       "authority": "新疆维吾尔自治区教育厅",
       "remark": "民办",
       "school_id": "4165013559",
-      "school_type": "民办本科"
+      "school_type": "独立学院",
+      "school_type_source": "https://www.moe.gov.cn/jyb_xxgk/xxgk/zhengce/guizhang/202112/t20211206_585052.html"
     },
     "新疆农业职业技术大学": {
       "province": "新疆维吾尔自治区",
@@ -7220,7 +7293,8 @@
       "authority": "云南省教育厅",
       "remark": "民办",
       "school_id": "4153013332",
-      "school_type": "民办本科"
+      "school_type": "独立学院",
+      "school_type_source": "https://www.moe.gov.cn/jyb_xxgk/xxgk/zhengce/guizhang/202112/t20211206_585052.html"
     },
     "昆明城市学院": {
       "province": "云南省",
@@ -7280,7 +7354,8 @@
       "authority": "云南省教育厅",
       "remark": "民办",
       "school_id": "4153013329",
-      "school_type": "民办本科"
+      "school_type": "独立学院",
+      "school_type_source": "https://www.moe.gov.cn/jyb_xxgk/xxgk/zhengce/guizhang/202112/t20211206_585052.html"
     },
     "昆明科技职业大学": {
       "province": "云南省",
@@ -7493,7 +7568,8 @@
       "authority": "浙江省教育厅",
       "remark": "民办",
       "school_id": "4133013286",
-      "school_type": "民办本科"
+      "school_type": "独立学院",
+      "school_type_source": "https://www.moe.gov.cn/jyb_xxgk/xxgk/zhengce/guizhang/202112/t20211206_585052.html"
     },
     "杭州电子科技大学": {
       "province": "浙江省",
@@ -7514,7 +7590,8 @@
       "authority": "浙江省教育厅",
       "remark": "民办",
       "school_id": "4133013279",
-      "school_type": "民办本科"
+      "school_type": "独立学院",
+      "school_type_source": "https://www.moe.gov.cn/jyb_xxgk/xxgk/zhengce/guizhang/202112/t20211206_585052.html"
     },
     "杭州职业技术大学": {
       "province": "浙江省",
@@ -7793,7 +7870,8 @@
       "authority": "湖北省教育厅",
       "remark": "民办",
       "school_id": "4142013253",
-      "school_type": "民办本科"
+      "school_type": "独立学院",
+      "school_type_source": "https://www.moe.gov.cn/jyb_xxgk/xxgk/zhengce/guizhang/202112/t20211206_585052.html"
     },
     "武汉华夏理工学院": {
       "province": "湖北省",
@@ -7874,7 +7952,8 @@
       "authority": "湖北省教育厅",
       "remark": "民办",
       "school_id": "4142013239",
-      "school_type": "民办本科"
+      "school_type": "独立学院",
+      "school_type_source": "https://www.moe.gov.cn/jyb_xxgk/xxgk/zhengce/guizhang/202112/t20211206_585052.html"
     },
     "武汉工程科技学院": {
       "province": "湖北省",
@@ -7958,7 +8037,8 @@
       "authority": "湖北省教育厅",
       "remark": "民办",
       "school_id": "4142013240",
-      "school_type": "民办本科"
+      "school_type": "独立学院",
+      "school_type_source": "https://www.moe.gov.cn/jyb_xxgk/xxgk/zhengce/guizhang/202112/t20211206_585052.html"
     },
     "武汉职业技术大学": {
       "province": "湖北省",
@@ -8084,7 +8164,8 @@
       "authority": "江苏省教育厅",
       "remark": "民办",
       "school_id": "4132013986",
-      "school_type": "民办本科"
+      "school_type": "独立学院",
+      "school_type_source": "https://www.moe.gov.cn/jyb_xxgk/xxgk/zhengce/guizhang/202112/t20211206_585052.html"
     },
     "江苏师范大学": {
       "province": "江苏省",
@@ -8105,7 +8186,8 @@
       "authority": "江苏省教育厅",
       "remark": "民办",
       "school_id": "4132013988",
-      "school_type": "民办本科"
+      "school_type": "独立学院",
+      "school_type_source": "https://www.moe.gov.cn/jyb_xxgk/xxgk/zhengce/guizhang/202112/t20211206_585052.html"
     },
     "江苏建筑职业技术大学": {
       "province": "江苏省",
@@ -8159,7 +8241,8 @@
       "authority": "江苏省教育厅",
       "remark": "民办",
       "school_id": "4132013991",
-      "school_type": "民办本科"
+      "school_type": "独立学院",
+      "school_type_source": "https://www.moe.gov.cn/jyb_xxgk/xxgk/zhengce/guizhang/202112/t20211206_585052.html"
     },
     "江苏第二师范学院": {
       "province": "江苏省",
@@ -8210,7 +8293,8 @@
       "authority": "江西省教育厅",
       "remark": "民办",
       "school_id": "4136013436",
-      "school_type": "民办本科"
+      "school_type": "独立学院",
+      "school_type_source": "https://www.moe.gov.cn/jyb_xxgk/xxgk/zhengce/guizhang/202112/t20211206_585052.html"
     },
     "江西外语外贸职业大学": {
       "province": "江西省",
@@ -8255,7 +8339,8 @@
       "authority": "江西省教育厅",
       "remark": "民办",
       "school_id": "4136013438",
-      "school_type": "民办本科"
+      "school_type": "独立学院",
+      "school_type_source": "https://www.moe.gov.cn/jyb_xxgk/xxgk/zhengce/guizhang/202112/t20211206_585052.html"
     },
     "江西应用科技学院": {
       "province": "江西省",
@@ -8366,7 +8451,8 @@
       "authority": "江西省教育厅",
       "remark": "民办",
       "school_id": "4136013441",
-      "school_type": "民办本科"
+      "school_type": "独立学院",
+      "school_type_source": "https://www.moe.gov.cn/jyb_xxgk/xxgk/zhengce/guizhang/202112/t20211206_585052.html"
     },
     "江西软件职业技术大学": {
       "province": "江西省",
@@ -8477,7 +8563,8 @@
       "authority": "辽宁省教育厅",
       "remark": "民办",
       "school_id": "4121013199",
-      "school_type": "民办本科"
+      "school_type": "独立学院",
+      "school_type_source": "https://www.moe.gov.cn/jyb_xxgk/xxgk/zhengce/guizhang/202112/t20211206_585052.html"
     },
     "沈阳工学院": {
       "province": "辽宁省",
@@ -8552,7 +8639,8 @@
       "authority": "辽宁省教育厅",
       "remark": "民办",
       "school_id": "4121013200",
-      "school_type": "民办本科"
+      "school_type": "独立学院",
+      "school_type_source": "https://www.moe.gov.cn/jyb_xxgk/xxgk/zhengce/guizhang/202112/t20211206_585052.html"
     },
     "沈阳药科大学": {
       "province": "辽宁省",
@@ -8657,7 +8745,8 @@
       "authority": "河北省教育厅",
       "remark": "民办",
       "school_id": "4113013595",
-      "school_type": "民办本科"
+      "school_type": "独立学院",
+      "school_type_source": "https://www.moe.gov.cn/jyb_xxgk/xxgk/zhengce/guizhang/202112/t20211206_585052.html"
     },
     "河北北方学院": {
       "province": "河北省",
@@ -8687,7 +8776,8 @@
       "authority": "河北省教育厅",
       "remark": "民办",
       "school_id": "4113013415",
-      "school_type": "民办本科"
+      "school_type": "独立学院",
+      "school_type_source": "https://www.moe.gov.cn/jyb_xxgk/xxgk/zhengce/guizhang/202112/t20211206_585052.html"
     },
     "河北地质大学": {
       "province": "河北省",
@@ -8708,7 +8798,8 @@
       "authority": "河北省教育厅",
       "remark": "民办",
       "school_id": "4113013594",
-      "school_type": "民办本科"
+      "school_type": "独立学院",
+      "school_type_source": "https://www.moe.gov.cn/jyb_xxgk/xxgk/zhengce/guizhang/202112/t20211206_585052.html"
     },
     "河北外国语学院": {
       "province": "河北省",
@@ -8738,7 +8829,8 @@
       "authority": "河北省教育厅",
       "remark": "民办",
       "school_id": "4113013404",
-      "school_type": "民办本科"
+      "school_type": "独立学院",
+      "school_type_source": "https://www.moe.gov.cn/jyb_xxgk/xxgk/zhengce/guizhang/202112/t20211206_585052.html"
     },
     "河北工业大学": {
       "province": "河北省",
@@ -8777,7 +8869,8 @@
       "authority": "河北省教育厅",
       "remark": "民办",
       "school_id": "4113013578",
-      "school_type": "民办本科"
+      "school_type": "独立学院",
+      "school_type_source": "https://www.moe.gov.cn/jyb_xxgk/xxgk/zhengce/guizhang/202112/t20211206_585052.html"
     },
     "河北工程技术学院": {
       "province": "河北省",
@@ -8807,7 +8900,8 @@
       "authority": "河北省教育厅",
       "remark": "民办",
       "school_id": "4113013411",
-      "school_type": "民办本科"
+      "school_type": "独立学院",
+      "school_type_source": "https://www.moe.gov.cn/jyb_xxgk/xxgk/zhengce/guizhang/202112/t20211206_585052.html"
     },
     "河北建筑工程学院": {
       "province": "河北省",
@@ -8909,7 +9003,8 @@
       "authority": "河北省教育厅",
       "remark": "民办",
       "school_id": "4113013414",
-      "school_type": "民办本科"
+      "school_type": "独立学院",
+      "school_type_source": "https://www.moe.gov.cn/jyb_xxgk/xxgk/zhengce/guizhang/202112/t20211206_585052.html"
     },
     "河北美术学院": {
       "province": "河北省",
@@ -9374,7 +9469,8 @@
       "authority": "浙江省教育厅",
       "remark": "民办",
       "school_id": "4133013285",
-      "school_type": "民办本科"
+      "school_type": "独立学院",
+      "school_type_source": "https://www.moe.gov.cn/jyb_xxgk/xxgk/zhengce/guizhang/202112/t20211206_585052.html"
     },
     "浙江传媒学院": {
       "province": "浙江省",
@@ -9404,7 +9500,8 @@
       "authority": "浙江省教育厅",
       "remark": "民办",
       "school_id": "4133013283",
-      "school_type": "民办本科"
+      "school_type": "独立学院",
+      "school_type_source": "https://www.moe.gov.cn/jyb_xxgk/xxgk/zhengce/guizhang/202112/t20211206_585052.html"
     },
     "浙江外国语学院": {
       "province": "浙江省",
@@ -9447,7 +9544,8 @@
       "authority": "浙江省教育厅",
       "remark": "民办",
       "school_id": "4133013275",
-      "school_type": "民办本科"
+      "school_type": "独立学院",
+      "school_type_source": "https://www.moe.gov.cn/jyb_xxgk/xxgk/zhengce/guizhang/202112/t20211206_585052.html"
     },
     "浙江工商大学": {
       "province": "浙江省",
@@ -9468,7 +9566,8 @@
       "authority": "浙江省教育厅",
       "remark": "民办",
       "school_id": "4133013290",
-      "school_type": "民办本科"
+      "school_type": "独立学院",
+      "school_type_source": "https://www.moe.gov.cn/jyb_xxgk/xxgk/zhengce/guizhang/202112/t20211206_585052.html"
     },
     "浙江师范大学": {
       "province": "浙江省",
@@ -9489,7 +9588,8 @@
       "authority": "浙江省教育厅",
       "remark": "民办",
       "school_id": "4133013276",
-      "school_type": "民办本科"
+      "school_type": "独立学院",
+      "school_type_source": "https://www.moe.gov.cn/jyb_xxgk/xxgk/zhengce/guizhang/202112/t20211206_585052.html"
     },
     "浙江广厦建设职业技术大学": {
       "province": "浙江省",
@@ -9567,7 +9667,8 @@
       "authority": "浙江省教育厅",
       "remark": "民办",
       "school_id": "4133013280",
-      "school_type": "民办本科"
+      "school_type": "独立学院",
+      "school_type_source": "https://www.moe.gov.cn/jyb_xxgk/xxgk/zhengce/guizhang/202112/t20211206_585052.html"
     },
     "浙江科技大学": {
       "province": "浙江省",
@@ -9621,7 +9722,8 @@
       "authority": "浙江省教育厅",
       "remark": "民办",
       "school_id": "4133013294",
-      "school_type": "民办本科"
+      "school_type": "独立学院",
+      "school_type_source": "https://www.moe.gov.cn/jyb_xxgk/xxgk/zhengce/guizhang/202112/t20211206_585052.html"
     },
     "浙江越秀外国语学院": {
       "province": "浙江省",
@@ -9921,7 +10023,8 @@
       "authority": "浙江省教育厅",
       "remark": "民办",
       "school_id": "4133013284",
-      "school_type": "民办本科"
+      "school_type": "独立学院",
+      "school_type_source": "https://www.moe.gov.cn/jyb_xxgk/xxgk/zhengce/guizhang/202112/t20211206_585052.html"
     },
     "温州商学院": {
       "province": "浙江省",
@@ -10044,7 +10147,8 @@
       "authority": "湖北省教育厅",
       "remark": "民办",
       "school_id": "4142013249",
-      "school_type": "民办本科"
+      "school_type": "独立学院",
+      "school_type_source": "https://www.moe.gov.cn/jyb_xxgk/xxgk/zhengce/guizhang/202112/t20211206_585052.html"
     },
     "湖北商贸学院": {
       "province": "湖北省",
@@ -10074,7 +10178,8 @@
       "authority": "湖北省教育厅",
       "remark": "民办",
       "school_id": "4142013234",
-      "school_type": "民办本科"
+      "school_type": "独立学院",
+      "school_type_source": "https://www.moe.gov.cn/jyb_xxgk/xxgk/zhengce/guizhang/202112/t20211206_585052.html"
     },
     "湖北工业大学": {
       "province": "湖北省",
@@ -10095,7 +10200,8 @@
       "authority": "湖北省教育厅",
       "remark": "民办",
       "school_id": "4142013238",
-      "school_type": "民办本科"
+      "school_type": "独立学院",
+      "school_type_source": "https://www.moe.gov.cn/jyb_xxgk/xxgk/zhengce/guizhang/202112/t20211206_585052.html"
     },
     "湖北工程学院": {
       "province": "湖北省",
@@ -10116,7 +10222,8 @@
       "authority": "湖北省教育厅",
       "remark": "民办",
       "school_id": "4142013258",
-      "school_type": "民办本科"
+      "school_type": "独立学院",
+      "school_type_source": "https://www.moe.gov.cn/jyb_xxgk/xxgk/zhengce/guizhang/202112/t20211206_585052.html"
     },
     "湖北师范大学": {
       "province": "湖北省",
@@ -10137,7 +10244,8 @@
       "authority": "湖北省教育厅",
       "remark": "民办",
       "school_id": "4142013256",
-      "school_type": "民办本科"
+      "school_type": "独立学院",
+      "school_type_source": "https://www.moe.gov.cn/jyb_xxgk/xxgk/zhengce/guizhang/202112/t20211206_585052.html"
     },
     "湖北恩施学院": {
       "province": "湖北省",
@@ -10173,7 +10281,8 @@
       "authority": "湖北省教育厅",
       "remark": "民办",
       "school_id": "4142013257",
-      "school_type": "民办本科"
+      "school_type": "独立学院",
+      "school_type_source": "https://www.moe.gov.cn/jyb_xxgk/xxgk/zhengce/guizhang/202112/t20211206_585052.html"
     },
     "湖北民族大学": {
       "province": "湖北省",
@@ -10206,7 +10315,8 @@
       "authority": "湖北省教育厅",
       "remark": "民办",
       "school_id": "4142013248",
-      "school_type": "民办本科"
+      "school_type": "独立学院",
+      "school_type_source": "https://www.moe.gov.cn/jyb_xxgk/xxgk/zhengce/guizhang/202112/t20211206_585052.html"
     },
     "湖北理工学院": {
       "province": "湖北省",
@@ -10254,7 +10364,8 @@
       "authority": "湖北省教育厅",
       "remark": "民办",
       "school_id": "4142013251",
-      "school_type": "民办本科"
+      "school_type": "独立学院",
+      "school_type_source": "https://www.moe.gov.cn/jyb_xxgk/xxgk/zhengce/guizhang/202112/t20211206_585052.html"
     },
     "湖北美术学院": {
       "province": "湖北省",
@@ -10293,7 +10404,8 @@
       "authority": "湖南省教育厅",
       "remark": "民办",
       "school_id": "4143012661",
-      "school_type": "民办本科"
+      "school_type": "独立学院",
+      "school_type_source": "https://www.moe.gov.cn/jyb_xxgk/xxgk/zhengce/guizhang/202112/t20211206_585052.html"
     },
     "湖南交通工程学院": {
       "province": "湖南省",
@@ -10341,7 +10453,8 @@
       "authority": "湖南省教育厅",
       "remark": "民办",
       "school_id": "4143012653",
-      "school_type": "民办本科"
+      "school_type": "独立学院",
+      "school_type_source": "https://www.moe.gov.cn/jyb_xxgk/xxgk/zhengce/guizhang/202112/t20211206_585052.html"
     },
     "湖南化工职业技术大学": {
       "province": "湖南省",
@@ -10413,7 +10526,8 @@
       "authority": "湖南省教育厅",
       "remark": "民办",
       "school_id": "4143012604",
-      "school_type": "民办本科"
+      "school_type": "独立学院",
+      "school_type_source": "https://www.moe.gov.cn/jyb_xxgk/xxgk/zhengce/guizhang/202112/t20211206_585052.html"
     },
     "湖南工商大学": {
       "province": "湖南省",
@@ -10455,7 +10569,8 @@
       "authority": "湖南省教育厅",
       "remark": "民办",
       "school_id": "4143012660",
-      "school_type": "民办本科"
+      "school_type": "独立学院",
+      "school_type_source": "https://www.moe.gov.cn/jyb_xxgk/xxgk/zhengce/guizhang/202112/t20211206_585052.html"
     },
     "湖南工艺美术职业大学": {
       "province": "湖南省",
@@ -10563,7 +10678,8 @@
       "authority": "湖南省教育厅",
       "remark": "民办",
       "school_id": "4143012649",
-      "school_type": "民办本科"
+      "school_type": "独立学院",
+      "school_type_source": "https://www.moe.gov.cn/jyb_xxgk/xxgk/zhengce/guizhang/202112/t20211206_585052.html"
     },
     "湖南科技学院": {
       "province": "湖南省",
@@ -10676,7 +10792,8 @@
       "authority": "湖南省教育厅",
       "remark": "民办",
       "school_id": "4143012599",
-      "school_type": "民办本科"
+      "school_type": "独立学院",
+      "school_type_source": "https://www.moe.gov.cn/jyb_xxgk/xxgk/zhengce/guizhang/202112/t20211206_585052.html"
     },
     "湘潭理工学院": {
       "province": "湖南省",
@@ -10886,7 +11003,8 @@
       "authority": "河北省教育厅",
       "remark": "民办",
       "school_id": "4113013592",
-      "school_type": "民办本科"
+      "school_type": "独立学院",
+      "school_type_source": "https://www.moe.gov.cn/jyb_xxgk/xxgk/zhengce/guizhang/202112/t20211206_585052.html"
     },
     "牡丹江医科大学": {
       "province": "黑龙江省",
@@ -11064,7 +11182,13 @@
       "authority": "广东省教育厅",
       "remark": "民办",
       "school_id": "4144011545",
-      "school_type": "民办本科"
+      "school_type": "独立学院",
+      "school_type_source": "https://www.moe.gov.cn/jyb_xxgk/xxgk/zhengce/guizhang/202112/t20211206_585052.html",
+      "admission_note": "2026年校方公开分省计划表列出13个省级地区、3,726个名额。录取公告另报实际录取3,763人，其中广东3,504人。",
+      "admission_note_sources": [
+        "https://zsb.zsc.edu.cn/zsdtlm/zskx/1jr4lvmeg67hj.shtml",
+        "https://www.zsc.edu.cn/newscenter/xxyw/1jvd9nsbkp10j.shtml"
+      ]
     },
     "电子科技大学成都学院": {
       "province": "四川省",
@@ -11073,7 +11197,8 @@
       "authority": "四川省教育厅",
       "remark": "民办",
       "school_id": "4151013665",
-      "school_type": "民办本科"
+      "school_type": "独立学院",
+      "school_type_source": "https://www.moe.gov.cn/jyb_xxgk/xxgk/zhengce/guizhang/202112/t20211206_585052.html"
     },
     "白城师范学院": {
       "province": "吉林省",
@@ -11172,7 +11297,8 @@
       "authority": "河北省教育厅",
       "remark": "民办",
       "school_id": "4113013593",
-      "school_type": "民办本科"
+      "school_type": "独立学院",
+      "school_type_source": "https://www.moe.gov.cn/jyb_xxgk/xxgk/zhengce/guizhang/202112/t20211206_585052.html"
     },
     "石河子大学": {
       "province": "新疆维吾尔自治区",
@@ -11229,7 +11355,8 @@
       "authority": "福建省教育厅",
       "remark": "民办",
       "school_id": "4135013470",
-      "school_type": "民办本科"
+      "school_type": "独立学院",
+      "school_type_source": "https://www.moe.gov.cn/jyb_xxgk/xxgk/zhengce/guizhang/202112/t20211206_585052.html"
     },
     "福州工商学院": {
       "province": "福建省",
@@ -11292,7 +11419,8 @@
       "authority": "福建省教育厅",
       "remark": "民办",
       "school_id": "4135014046",
-      "school_type": "民办本科"
+      "school_type": "独立学院",
+      "school_type_source": "https://www.moe.gov.cn/jyb_xxgk/xxgk/zhengce/guizhang/202112/t20211206_585052.html"
     },
     "福建医科大学": {
       "province": "福建省",
@@ -11331,7 +11459,8 @@
       "authority": "福建省教育厅",
       "remark": "民办",
       "school_id": "4135013472",
-      "school_type": "民办本科"
+      "school_type": "独立学院",
+      "school_type_source": "https://www.moe.gov.cn/jyb_xxgk/xxgk/zhengce/guizhang/202112/t20211206_585052.html"
     },
     "福建技术师范学院": {
       "province": "福建省",
@@ -11484,7 +11613,8 @@
       "authority": "山东省教育厅",
       "remark": "民办",
       "school_id": "4137013373",
-      "school_type": "民办本科"
+      "school_type": "独立学院",
+      "school_type_source": "https://www.moe.gov.cn/jyb_xxgk/xxgk/zhengce/guizhang/202112/t20211206_585052.html"
     },
     "肇庆医学院": {
       "province": "广东省",
@@ -11575,7 +11705,8 @@
       "authority": "江苏省教育厅",
       "remark": "民办",
       "school_id": "4132013984",
-      "school_type": "民办本科"
+      "school_type": "独立学院",
+      "school_type_source": "https://www.moe.gov.cn/jyb_xxgk/xxgk/zhengce/guizhang/202112/t20211206_585052.html"
     },
     "苏州工学院": {
       "province": "江苏省",
@@ -11611,7 +11742,8 @@
       "authority": "江苏省教育厅",
       "remark": "民办",
       "school_id": "4132013985",
-      "school_type": "民办本科"
+      "school_type": "独立学院",
+      "school_type_source": "https://www.moe.gov.cn/jyb_xxgk/xxgk/zhengce/guizhang/202112/t20211206_585052.html"
     },
     "苏州职业技术大学": {
       "province": "江苏省",
@@ -11766,7 +11898,8 @@
       "authority": "湖南省教育厅",
       "remark": "民办",
       "school_id": "4143012659",
-      "school_type": "民办本科"
+      "school_type": "独立学院",
+      "school_type_source": "https://www.moe.gov.cn/jyb_xxgk/xxgk/zhengce/guizhang/202112/t20211206_585052.html"
     },
     "衢州学院": {
       "province": "浙江省",
@@ -11838,7 +11971,8 @@
       "authority": "陕西省教育厅",
       "remark": "民办",
       "school_id": "4161013678",
-      "school_type": "民办本科"
+      "school_type": "独立学院",
+      "school_type_source": "https://www.moe.gov.cn/jyb_xxgk/xxgk/zhengce/guizhang/202112/t20211206_585052.html"
     },
     "西北工业大学": {
       "province": "陕西省",
@@ -11916,7 +12050,8 @@
       "authority": "四川省教育厅",
       "remark": "民办",
       "school_id": "4151014262",
-      "school_type": "民办本科"
+      "school_type": "独立学院",
+      "school_type_source": "https://www.moe.gov.cn/jyb_xxgk/xxgk/zhengce/guizhang/202112/t20211206_585052.html"
     },
     "西南医科大学": {
       "province": "四川省",
@@ -12003,7 +12138,8 @@
       "authority": "四川省教育厅",
       "remark": "民办",
       "school_id": "4151014037",
-      "school_type": "民办本科"
+      "school_type": "独立学院",
+      "school_type_source": "https://www.moe.gov.cn/jyb_xxgk/xxgk/zhengce/guizhang/202112/t20211206_585052.html"
     },
     "西安交通大学": {
       "province": "陕西省",
@@ -12024,7 +12160,8 @@
       "authority": "陕西省教育厅",
       "remark": "民办",
       "school_id": "4161013677",
-      "school_type": "民办本科"
+      "school_type": "独立学院",
+      "school_type_source": "https://www.moe.gov.cn/jyb_xxgk/xxgk/zhengce/guizhang/202112/t20211206_585052.html"
     },
     "西安交通工程学院": {
       "province": "陕西省",
@@ -12144,7 +12281,8 @@
       "authority": "陕西省教育厅",
       "remark": "民办",
       "school_id": "4161013679",
-      "school_type": "民办本科"
+      "school_type": "独立学院",
+      "school_type_source": "https://www.moe.gov.cn/jyb_xxgk/xxgk/zhengce/guizhang/202112/t20211206_585052.html"
     },
     "西安思源学院": {
       "province": "陕西省",
@@ -12225,7 +12363,8 @@
       "authority": "陕西省教育厅",
       "remark": "民办",
       "school_id": "4161014041",
-      "school_type": "民办本科"
+      "school_type": "独立学院",
+      "school_type_source": "https://www.moe.gov.cn/jyb_xxgk/xxgk/zhengce/guizhang/202112/t20211206_585052.html"
     },
     "西安电子科技大学": {
       "province": "陕西省",
@@ -12246,7 +12385,12 @@
       "authority": "陕西省教育厅",
       "remark": "民办",
       "school_id": "4161013685",
-      "school_type": "民办本科"
+      "school_type": "独立学院",
+      "school_type_source": "https://www.moe.gov.cn/jyb_xxgk/xxgk/zhengce/guizhang/202112/t20211206_585052.html",
+      "admission_note": "仍列在教育部名录。近期报道援引陕西省教育厅消息称已停止办学，未查到恢复招生的公告、广东投档线或可核验的现行教学校区。",
+      "admission_note_sources": [
+        "https://ehsb.hspress.net/shtml/hsb/20260709/736130.shtml"
+      ]
     },
     "西安石油大学": {
       "province": "陕西省",
@@ -12276,7 +12420,8 @@
       "authority": "陕西省教育厅",
       "remark": "民办",
       "school_id": "4161014042",
-      "school_type": "民办本科"
+      "school_type": "独立学院",
+      "school_type_source": "https://www.moe.gov.cn/jyb_xxgk/xxgk/zhengce/guizhang/202112/t20211206_585052.html"
     },
     "西安美术学院": {
       "province": "陕西省",
@@ -12324,7 +12469,8 @@
       "authority": "陕西省教育厅",
       "remark": "民办",
       "school_id": "4161013680",
-      "school_type": "民办本科"
+      "school_type": "独立学院",
+      "school_type_source": "https://www.moe.gov.cn/jyb_xxgk/xxgk/zhengce/guizhang/202112/t20211206_585052.html"
     },
     "西安邮电大学": {
       "province": "陕西省",
@@ -12456,7 +12602,8 @@
       "authority": "贵州省教育厅",
       "remark": "民办",
       "school_id": "4152013647",
-      "school_type": "民办本科"
+      "school_type": "独立学院",
+      "school_type_source": "https://www.moe.gov.cn/jyb_xxgk/xxgk/zhengce/guizhang/202112/t20211206_585052.html"
     },
     "贵州交通职业大学": {
       "province": "贵州省",
@@ -12492,7 +12639,8 @@
       "authority": "贵州省教育厅",
       "remark": "民办",
       "school_id": "4152013676",
-      "school_type": "民办本科"
+      "school_type": "独立学院",
+      "school_type_source": "https://www.moe.gov.cn/jyb_xxgk/xxgk/zhengce/guizhang/202112/t20211206_585052.html"
     },
     "贵州商学院": {
       "province": "贵州省",
@@ -12766,7 +12914,8 @@
       "authority": "江西省教育厅",
       "remark": "民办",
       "school_id": "4136013439",
-      "school_type": "民办本科"
+      "school_type": "独立学院",
+      "school_type_source": "https://www.moe.gov.cn/jyb_xxgk/xxgk/zhengce/guizhang/202112/t20211206_585052.html"
     },
     "赣南科技学院": {
       "province": "江西省",
@@ -12826,7 +12975,8 @@
       "authority": "辽宁省教育厅",
       "remark": "民办",
       "school_id": "4121013609",
-      "school_type": "民办本科"
+      "school_type": "独立学院",
+      "school_type_source": "https://www.moe.gov.cn/jyb_xxgk/xxgk/zhengce/guizhang/202112/t20211206_585052.html"
     },
     "辽宁传媒学院": {
       "province": "辽宁省",
@@ -12901,7 +13051,8 @@
       "authority": "辽宁省教育厅",
       "remark": "民办",
       "school_id": "4121013215",
-      "school_type": "民办本科"
+      "school_type": "独立学院",
+      "school_type_source": "https://www.moe.gov.cn/jyb_xxgk/xxgk/zhengce/guizhang/202112/t20211206_585052.html"
     },
     "辽宁理工学院": {
       "province": "辽宁省",
@@ -13039,7 +13190,8 @@
       "authority": "贵州省教育厅",
       "remark": "民办",
       "school_id": "4152013653",
-      "school_type": "民办本科"
+      "school_type": "独立学院",
+      "school_type_source": "https://www.moe.gov.cn/jyb_xxgk/xxgk/zhengce/guizhang/202112/t20211206_585052.html"
     },
     "遵义师范学院": {
       "province": "贵州省",
@@ -13451,7 +13603,8 @@
       "authority": "重庆市教委",
       "remark": "民办",
       "school_id": "4150013591",
-      "school_type": "民办本科"
+      "school_type": "独立学院",
+      "school_type_source": "https://www.moe.gov.cn/jyb_xxgk/xxgk/zhengce/guizhang/202112/t20211206_585052.html"
     },
     "重庆工程学院": {
       "province": "重庆市",
@@ -13706,7 +13859,8 @@
       "authority": "辽宁省教育厅",
       "remark": "民办",
       "school_id": "4121013213",
-      "school_type": "民办本科"
+      "school_type": "独立学院",
+      "school_type_source": "https://www.moe.gov.cn/jyb_xxgk/xxgk/zhengce/guizhang/202112/t20211206_585052.html"
     },
     "长安大学": {
       "province": "陕西省",
@@ -13727,7 +13881,8 @@
       "authority": "陕西省教育厅",
       "remark": "民办",
       "school_id": "4161014034",
-      "school_type": "民办本科"
+      "school_type": "独立学院",
+      "school_type_source": "https://www.moe.gov.cn/jyb_xxgk/xxgk/zhengce/guizhang/202112/t20211206_585052.html"
     },
     "长春中医药大学": {
       "province": "吉林省",
@@ -13781,7 +13936,8 @@
       "authority": "吉林省教育厅",
       "remark": "民办",
       "school_id": "4122013623",
-      "school_type": "民办本科"
+      "school_type": "独立学院",
+      "school_type_source": "https://www.moe.gov.cn/jyb_xxgk/xxgk/zhengce/guizhang/202112/t20211206_585052.html"
     },
     "长春工业大学": {
       "province": "吉林省",
@@ -13802,7 +13958,8 @@
       "authority": "吉林省教育厅",
       "remark": "民办",
       "school_id": "4122013601",
-      "school_type": "民办本科"
+      "school_type": "独立学院",
+      "school_type_source": "https://www.moe.gov.cn/jyb_xxgk/xxgk/zhengce/guizhang/202112/t20211206_585052.html"
     },
     "长春工程学院": {
       "province": "吉林省",
@@ -13926,7 +14083,8 @@
       "authority": "湖北省教育厅",
       "remark": "民办",
       "school_id": "4142013246",
-      "school_type": "民办本科"
+      "school_type": "独立学院",
+      "school_type_source": "https://www.moe.gov.cn/jyb_xxgk/xxgk/zhengce/guizhang/202112/t20211206_585052.html"
     },
     "长江师范学院": {
       "province": "重庆市",
@@ -14007,7 +14165,8 @@
       "authority": "湖南省教育厅",
       "remark": "民办",
       "school_id": "4143013635",
-      "school_type": "民办本科"
+      "school_type": "独立学院",
+      "school_type_source": "https://www.moe.gov.cn/jyb_xxgk/xxgk/zhengce/guizhang/202112/t20211206_585052.html"
     },
     "长沙科技学院": {
       "province": "湖南省",
@@ -14250,7 +14409,8 @@
       "authority": "陕西省教育厅",
       "remark": "民办",
       "school_id": "4161013681",
-      "school_type": "民办本科"
+      "school_type": "独立学院",
+      "school_type_source": "https://www.moe.gov.cn/jyb_xxgk/xxgk/zhengce/guizhang/202112/t20211206_585052.html"
     },
     "陕西警察学院": {
       "province": "陕西省",
@@ -14295,7 +14455,8 @@
       "authority": "福建省教育厅",
       "remark": "民办",
       "school_id": "4135013471",
-      "school_type": "民办本科"
+      "school_type": "独立学院",
+      "school_type_source": "https://www.moe.gov.cn/jyb_xxgk/xxgk/zhengce/guizhang/202112/t20211206_585052.html"
     },
     "青岛农业大学": {
       "province": "山东省",
@@ -14316,7 +14477,8 @@
       "authority": "山东省教育厅",
       "remark": "民办",
       "school_id": "4137013997",
-      "school_type": "民办本科"
+      "school_type": "独立学院",
+      "school_type_source": "https://www.moe.gov.cn/jyb_xxgk/xxgk/zhengce/guizhang/202112/t20211206_585052.html"
     },
     "青岛城市学院": {
       "province": "山东省",
@@ -14433,7 +14595,8 @@
       "authority": "青海省教育厅",
       "remark": "民办",
       "school_id": "4163013674",
-      "school_type": "民办本科"
+      "school_type": "独立学院",
+      "school_type_source": "https://www.moe.gov.cn/jyb_xxgk/xxgk/zhengce/guizhang/202112/t20211206_585052.html"
     },
     "青海师范大学": {
       "province": "青海省",
@@ -14556,7 +14719,8 @@
       "authority": "北京市教委",
       "remark": "民办",
       "school_id": "4111013629",
-      "school_type": "民办本科"
+      "school_type": "独立学院",
+      "school_type_source": "https://www.moe.gov.cn/jyb_xxgk/xxgk/zhengce/guizhang/202112/t20211206_585052.html"
     },
     "首都经济贸易大学": {
       "province": "北京市",
@@ -14820,7 +14984,8 @@
       "authority": "黑龙江省教育厅",
       "remark": "民办",
       "school_id": "4123013304",
-      "school_type": "民办本科"
+      "school_type": "独立学院",
+      "school_type_source": "https://www.moe.gov.cn/jyb_xxgk/xxgk/zhengce/guizhang/202112/t20211206_585052.html"
     },
     "黑龙江科技大学": {
       "province": "黑龙江省",

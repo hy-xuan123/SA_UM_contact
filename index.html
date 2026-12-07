@@ -265,6 +265,7 @@
     <span class="tab" data-t="211">211</span>
     <span class="tab" data-t="双一流">双一流</span>
     <span class="tab" data-t="软科top150">软科top150</span>
+    <button type="button" class="tab" data-t="独立学院">独立学院</button>
   </div>
   <div class="prov-group" id="prov-tabs">
     <span class="group-label">省份</span>
@@ -488,11 +489,13 @@ function renderColleges(u) {
 }
 
 function applyFilter() {
-  if (!searchText) {
+  if (searchText) {
+    visibleSchools = schoolLookup.search(searchText);
+  } else if (currentFilter.t === '独立学院') {
+    visibleSchools = schoolLookup.search(currentFilter.t);
+  } else {
     visibleSchools = ALL.filter(u => (currentFilter.p === 'all' || u.province === currentFilter.p) &&
       (!currentFilter.t || u.tier === currentFilter.t));
-  } else {
-    visibleSchools = schoolLookup.search(searchText);
   }
   const exact = schoolLookup.exact(searchText, visibleSchools);
   const active = schoolLookup.exact(activeName, visibleSchools);

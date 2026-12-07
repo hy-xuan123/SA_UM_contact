@@ -111,6 +111,10 @@ const schoolLookup = (() => {
   function search(query) {
     const key = normalize(query);
     if (!key) return [];
+    if (key === '独立学院') {
+      return [...schoolByName.values()].filter(school => school.directory?.school_type === '独立学院')
+        .sort((a, b) => a.name.localeCompare(b.name, 'zh-CN'));
+    }
     const result = [];
     for (const school of schoolByName.values()) {
       const name = normalize(school.name);
@@ -717,6 +721,12 @@ const schoolLookup = (() => {
 
   function renderProfile(school) {
     const content = document.createDocumentFragment();
+    if (school.directory?.admission_note) {
+      const status = block('招生状态');
+      status.append(element('p', school.directory.admission_note));
+      status.append(sourceLinks(school.directory.admission_note_sources, 'directory', '招生状态来源'));
+      content.append(status);
+    }
     const enrollment = school.campus?.enrollment?.length
       ? { records: school.campus.enrollment, key: 'campus' }
       : { records: school.enrollment?.enrollment || [], key: 'enrollment' };
@@ -765,9 +775,10 @@ const schoolLookup = (() => {
     if (school.directory) {
       const links = sourceLinks([data.directory.source], 'directory', '教育部院校名录');
       const renameSource = sourceLinks([school.campus?.alias_source], 'campus', '校名来源');
+      const typeSource = sourceLinks([school.directory.school_type_source], 'directory', '独立学院认定依据');
       if (links.childElementCount || renameSource.childElementCount) {
         const sources = block('院校名录与校名来源');
-        sources.append(links, renameSource);
+        sources.append(links, typeSource, renameSource);
         content.append(sources);
       }
     }

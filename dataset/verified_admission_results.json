@@ -277,6 +277,29 @@
         "source": "https://www.cqie.edu.cn/zsw/article/98012878440062977",
         "scope": "广东普通本科（各招生专业或专业类最低）"
       }
+    ],
+    "电子科技大学中山学院": [
+      {
+        "year": 2026,
+        "subject": "物理类",
+        "score": 480,
+        "scope": "广东普通本科最低录取分（校方汇总）",
+        "source": "https://www.zsc.edu.cn/newscenter/xxyw/1jvd9nsbkp10j.shtml"
+      },
+      {
+        "year": 2026,
+        "subject": "历史类",
+        "score": 494,
+        "scope": "广东普通本科最低录取分（校方汇总）",
+        "source": "https://www.zsc.edu.cn/newscenter/xxyw/1jvd9nsbkp10j.shtml"
+      },
+      {
+        "year": 2026,
+        "subject": "美术与设计类",
+        "score": 453,
+        "scope": "广东本科美术与设计类最低投档分（校方汇总）",
+        "source": "https://www.zsc.edu.cn/newscenter/xxyw/1jvd9nsbkp10j.shtml"
+      }
     ]
   }
 }

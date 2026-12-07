@@ -406,6 +406,9 @@ def write_reports(folder, data, map_names, directory, priority):
                          for p in roster.get(name, {}).get("placements", []))) for name in school_colleges)
         if school in priority:
             tier = priority[school]
+            if not school_colleges:
+                for year in YEARS:
+                    priority_colleges[tier].append([school, "", year, "", None, "缺可核验的院系名录", ""])
             for name in sorted(school_colleges):
                 evidence = roster.get(name, {})
                 placements = evidence.get("placements", [])
@@ -488,6 +491,8 @@ def main():
     temporary.replace(destination)
     priority = {row["name"]: row["tier"] for row in load(args.dataset / "index.json")
                 if row.get("tier") in {"985", "211", "双一流"}}
+    priority.update({name: "独立学院" for name, record in load(args.dataset / "school_directory.json")["schools"].items()
+                     if record.get("school_type") == "独立学院"})
     write_reports(args.archive, data, map_names, directory, priority)
     args.output.write_text(json.dumps(data, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8")
     print(f"{len(data['schools'])} schools, {len(data['sources'])} source URLs")

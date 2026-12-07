@@ -3786,6 +3786,30 @@
       ],
       "local_snapshot": "首都师范大学_1.html",
       "retrieved_on": "2026-12-02"
+    },
+    "广东外语外贸大学南国商学院": {
+      "enrollment": [
+        {
+          "scope": "在校生",
+          "count": 14012,
+          "as_of": "2026-06",
+          "source": "https://www.gwng.edu.cn/37/list.htm"
+        }
+      ],
+      "retrieved_on": "2026-12-07"
+    },
+    "华南农业大学珠江学院": {
+      "enrollment": [
+        {
+          "scope": "全日制在校生",
+          "count": 19000,
+          "as_of": "官网简介未注明统计日",
+          "source": "https://www.scauzj.edu.cn/xxgk/xxjj/D700102index_1.htm",
+          "approximate": true,
+          "qualifier": "逾"
+        }
+      ],
+      "retrieved_on": "2026-12-07"
     }
   }
 }

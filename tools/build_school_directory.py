@@ -31,6 +31,30 @@ POST_SNAPSHOT_CHANGES = {
         "江门市",
     ),
 }
+INDEPENDENT_COLLEGE_RULE = "https://www.moe.gov.cn/jyb_xxgk/xxgk/zhengce/guizhang/202112/t20211206_585052.html"
+INDEPENDENT_COLLEGE_EXCEPTIONS = {
+    "北京师范大学珠海分校": "https://news.bnu.edu.cn/zx/zhxw/110003.htm",
+}
+INDEPENDENT_COLLEGE_NOTES = {
+    "电子科技大学中山学院": (
+        "2026年校方公开分省计划表列出13个省级地区、3,726个名额。录取公告另报实际录取3,763人，其中广东3,504人。",
+        "https://zsb.zsc.edu.cn/zsdtlm/zskx/1jr4lvmeg67hj.shtml",
+        "https://www.zsc.edu.cn/newscenter/xxyw/1jvd9nsbkp10j.shtml",
+    ),
+    "北京师范大学珠海分校": (
+        "学校公告明确于2021年停止招生、2024年终止办学。新设的北京师范大学珠海校区有独立的招生代码。",
+        "https://news.bnu.edu.cn/zx/zhxw/109390.htm",
+    ),
+    "西安电子科技大学长安学院": (
+        "仍列在教育部名录。近期报道援引陕西省教育厅消息称已停止办学，未查到恢复招生的公告、广东投档线或可核验的现行教学校区。",
+        "https://ehsb.hspress.net/shtml/hsb/20260709/736130.shtml",
+    ),
+    "山西财经大学华商学院": (
+        "教育部已批准变更社会方举办者。公开报道援引省教育厅答复称2020年起暂停招生，未查到恢复招生公告及广东投档线。",
+        "https://www.moe.gov.cn/srcsite/A03/s181/202611/t20261120_1459004.html",
+        "https://acabridge.cn/zxhz/202610/t20261014_2782455.shtml",
+    ),
+}
 
 
 def read_schools(path):
@@ -60,10 +84,13 @@ def build_directory(archive):
     if not workbooks:
         raise ValueError(f"{archive} 未找到教育部名单")
     previous_names = defaultdict(dict)
+    public_names = set()
     latest = None
     for path in workbooks:
         year = int(path.name[:4])
         entries = read_schools(path)
+        public_names.update(row["name"] for row in entries.values()
+                            if row["level"] == "本科" and not row["remark"])
         if year == PUBLISHED_YEAR:
             if latest is not None:
                 raise ValueError("找到多份 2026 名单")
@@ -91,6 +118,15 @@ def build_directory(archive):
             "school_type": {"民办": "民办本科", "中外合作办学": "中外合作办学", "内地与港澳台地区合作办学": "内地与港澳台地区合作办学"}.get(
                 record["remark"], record["remark"] or "公办本科"),
         }
+        if (name in INDEPENDENT_COLLEGE_EXCEPTIONS or
+                (school["school_type"] == "民办本科" and name.endswith("学院") and
+                 any(name != parent and name.startswith(parent) for parent in public_names))):
+            school["school_type"] = "独立学院"
+            school["school_type_source"] = INDEPENDENT_COLLEGE_EXCEPTIONS.get(name, INDEPENDENT_COLLEGE_RULE)
+        if name in INDEPENDENT_COLLEGE_NOTES:
+            note, *refs = INDEPENDENT_COLLEGE_NOTES[name]
+            school["admission_note"] = note
+            school["admission_note_sources"] = refs
         if historical or name in VERIFIED_ALIASES:
             school["aliases"] = list(dict.fromkeys((*historical, *VERIFIED_ALIASES.get(name, ()))))
             school["alias_list_years"] = historical
@@ -109,10 +145,10 @@ def build_directory(archive):
         # Approved independent-college names are prefixed by their founding public school.
         # Current and former name relationships aid discovery and do not change scores or campus affiliation.
         names = [*school.get("aliases", ())]
-        if school["school_type"] == "民办本科":
+        if school["school_type"] in {"民办本科", "独立学院"}:
             names.append(name)
         for candidate in names:
-            if not candidate.endswith("学院"):
+            if not candidate.endswith("学院") and candidate not in INDEPENDENT_COLLEGE_EXCEPTIONS:
                 continue
             parent = next((parent for parent in public_school_names if candidate.startswith(parent) and len(candidate) > len(parent)), None)
             if parent and parent != name:
