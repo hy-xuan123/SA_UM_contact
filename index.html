@@ -41,6 +41,7 @@
   header h1 { font-size: 18px; font-weight: 700; }
   header .sub { color: var(--muted); font-size: 13px; }
   header .stat { margin-left: auto; font-size: 13px; color: var(--muted); display: flex; gap: 14px; }
+  header .site-updated { color: #e11d48; font-size: 13px; font-weight: 700; white-space: nowrap; }
   header .language {
     min-height: 32px; padding: 4px 8px; background: var(--panel); color: var(--text);
     border: 1px solid var(--border); border-radius: 6px; font: inherit; font-size: 13px;
@@ -259,6 +260,7 @@
     <option value="en" lang="en">English</option>
   </select>
   <div class="stat" id="stat"></div>
+  <time class="site-updated" id="site-updated" hidden></time>
   <a class="dl-btn" id="dl-summary" href="dataset/全国重点院校/全国高校汇总表.xlsx" download>
     <span data-i18n>下载汇总表</span><span class="new-badge" id="new-summary" style="display:none" data-i18n>新</span>
   </a>
@@ -334,7 +336,7 @@ let searchText = '';
 let visibleSchools = [];
 let map, markerLayer;
 let activeName = null;
-let lastUpdate = '';
+let siteUpdatedAt;
 
 function initMap() {
   map = L.map('map').setView([35.5, 105.0], 4);
@@ -540,8 +542,7 @@ function updateStat(data) {
     `<span style="color:var(--c985)">985 ×${counts['985']}</span> ` +
     `<span style="color:var(--c211)">211 ×${counts['211']}</span> ` +
     `<span style="color:var(--cfirst)">${i18n.t('双一流')} ×${counts['双一流']}</span> ` +
-    `<span style="color:var(--csr)">${i18n.t('软科top150')} ×${counts['软科top150']}</span>` +
-    (lastUpdate ? `<span style="color:#e11d48;font-weight:700">${i18n.t(' · {0}更新', relativeTime(lastUpdate))}</span>` : '');
+    `<span style="color:var(--csr)">${i18n.t('软科top150')} ×${counts['软科top150']}</span>`;
 }
 
 function selectUniv(u) {
@@ -652,6 +653,7 @@ function refreshSchools() {
 
 function applyLanguage() {
   i18n.applyStatic();
+  renderSiteUpdate();
   document.getElementById('source-language-note').hidden = i18n.language !== 'en';
   for (const [selector, message] of [['.leaflet-control-zoom-in', '放大'], ['.leaflet-control-zoom-out', '缩小']]) {
     const control = document.querySelector(selector);
@@ -698,9 +700,7 @@ loadJson('dataset/colleges.json')
   .catch(() => {});
 schoolLookup.load(loadJson, refreshSchools);
 
-// 更新标注：读取 update_meta.json，计算相对时间（日/月），近期更新则显示 new!
-function relativeTime(lastStr) {
-  const last = new Date(lastStr.replace(' ', 'T'));
+function relativeTime(last) {
   const diffMs = Date.now() - last.getTime();
   const days = Math.floor(diffMs / 86400000);
   if (days < 1) {
@@ -712,18 +712,38 @@ function relativeTime(lastStr) {
   return i18n.t('{0}个月前', months);
 }
 
+function renderSiteUpdate() {
+  if (!siteUpdatedAt) return;
+  const stamp = document.getElementById('site-updated');
+  stamp.dateTime = siteUpdatedAt.toISOString();
+  stamp.textContent = i18n.t(' · {0}更新', relativeTime(siteUpdatedAt)).trim();
+  stamp.title = new Intl.DateTimeFormat(i18n.language, {
+    dateStyle: 'medium', timeStyle: 'medium', timeZone: 'Asia/Shanghai',
+  }).format(siteUpdatedAt) + ' (UTC+08:00)';
+  stamp.hidden = false;
+}
+
+fetch('dataset/site_meta.json', { cache: 'no-cache' })
+  .then(r => r.ok ? r.json() : null)
+  .then(meta => {
+    const updatedAt = new Date(meta?.site_updated_at);
+    if (!meta?.site_updated_at || !Number.isFinite(updatedAt.getTime())) return;
+    siteUpdatedAt = updatedAt;
+    renderSiteUpdate();
+  })
+  .catch(() => {});
+
+// The download badges use the timestamp from the export generator.
 fetch('dataset/update_meta.json')
   .then(r => r.json())
   .then(meta => {
-    const last = new Date(meta.last_update.replace(' ', 'T'));
+    const last = new Date(meta.last_update.replace(' ', 'T') + '+08:00');
     const days = Math.floor((Date.now() - last.getTime()) / 86400000);
     // new! 判定：30 天内视为近期更新
     if (days < 30) {
       document.getElementById('new-summary').style.display = 'inline';
       document.getElementById('new-update').style.display = 'inline';
     }
-    lastUpdate = meta.last_update;
-    updateStat(visibleSchools);
   })
   .catch(() => {});
 </script>
