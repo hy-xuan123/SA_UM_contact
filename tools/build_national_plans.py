@@ -323,7 +323,7 @@ def results(db, directory, targets):
     def reference_keys(raw):
         return [reference_index.setdefault(url, len(reference_index)) for url in json.loads(raw)]
 
-    per_school = {school: {"annual": {}, "campuses": [], "colleges": {}} for school in sorted(targets)}
+    per_school = {school: {"annual": {}, "campuses": [], "colleges": {}, "college_totals": {}} for school in sorted(targets)}
     query = """
       SELECT school, year, province, kind, total, assigned, campus_only, pending, sources, published_detail_complete
       FROM province_plan ORDER BY school, year, province
@@ -342,11 +342,13 @@ def results(db, directory, targets):
         else:
             record["regions"][region] = values
 
-    for school, college in db.execute("""
-        SELECT DISTINCT p.school, d.college FROM plan_detail d JOIN province_plan p ON d.plan_id=p.id
-        WHERE COALESCE(d.college,'') != '' ORDER BY p.school, d.college
+    for school, college, total in db.execute("""
+        SELECT p.school, d.college, SUM(d.seats) FROM plan_detail d JOIN province_plan p ON d.plan_id=p.id
+        WHERE COALESCE(d.college,'') != '' GROUP BY p.school, d.college ORDER BY p.school, d.college
     """):
         per_school[school]["colleges"][college] = {}
+        if total > 0:
+            per_school[school]["college_totals"][college] = total
 
     for school, year, reason, total in db.execute("""
         SELECT p.school, p.year,

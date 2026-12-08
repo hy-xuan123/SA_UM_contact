@@ -2,6 +2,13 @@
 // OpenCC licensing information is in licenses/OpenCC-LICENSE.txt and licenses/OpenCC-NOTICE.txt.
 const localeData = {
   english: {
+    "全校本科招生计划": "University-wide undergraduate admissions plan",
+    "本科招生计划合计 {0} 人": "Total planned undergraduate intake · {0}",
+    "以上及校区、学院的招生人数均按 2023–2026 年全国本科计划汇总。资料不全时显示已收录小计。": "University, campus and college figures are based on nationwide undergraduate plans for 2023–2026. Where coverage is incomplete, the figures are subtotals of available records.",
+    "招生计划加载失败，请刷新重试。": "Could not load admissions plan figures. Refresh to try again.",
+    "本科招生计划人数暂无可核验数据。": "No verified undergraduate intake figures available.",
+    "正在加载本科招生计划人数…": "Loading planned undergraduate intake…",
+    "本科教学校区　{0}": "Undergraduate teaching campus · {0}",
     "来源": "Source",
     "院校代码": "Institution code",
     "专业组": "Program group",
@@ -425,6 +432,13 @@ const localeData = {
     "新闻学": "Journalism"
   },
   traditional: {
+    "全校本科招生计划": "全校本科招生計劃",
+    "本科招生计划合计 {0} 人": "本科招生計劃合計 {0} 人",
+    "以上及校区、学院的招生人数均按 2023–2026 年全国本科计划汇总。资料不全时显示已收录小计。": "以上及校區、學院的招生人數均按 2023–2026 年全國本科計劃匯總。資料不全時顯示已收錄小計。",
+    "招生计划加载失败，请刷新重试。": "招生計劃載入失敗，請重新整理再試。",
+    "本科招生计划人数暂无可核验数据。": "本科招生計劃人數暫無可核驗資料。",
+    "正在加载本科招生计划人数…": "正在載入本科招生計劃人數…",
+    "本科教学校区　{0}": "本科教學校區　{0}",
     "来源": "來源",
     "院校代码": "院校代碼",
     "专业组": "專業組",
