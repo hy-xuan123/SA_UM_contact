@@ -571,12 +571,24 @@ const schoolLookup = (() => {
     return content;
   }
 
-  function render(school) {
+  function render(school, preserveCollegeSearch) {
+    const profile = document.getElementById('d-profile');
+    const previousList = preserveCollegeSearch ? profile.querySelector('.college-campus-list') : null;
+    const previousSearch = previousList?.querySelector('input[type="search"]');
+    const restoreFocus = previousSearch && document.activeElement === previousSearch;
     const aliases = document.getElementById('d-aliases');
     aliases.hidden = !school.aliases.length;
     aliases.textContent = school.aliases.length ? i18n.t("曾用名或其他名称　{0}", school.aliases.join('、')) : '';
     document.getElementById('d-admissions').replaceChildren(renderAdmissions(school));
-    document.getElementById('d-profile').replaceChildren(renderProfile(school));
+    profile.replaceChildren(renderProfile(school));
+    const list = profile.querySelector('.college-campus-list');
+    if (previousList?.open && list) {
+      list.open = true;
+      const search = list.querySelector('input[type="search"]');
+      search.value = previousSearch.value;
+      search.dispatchEvent(new Event('input'));
+      if (restoreFocus) search.focus({ preventScroll: true });
+    }
   }
 
   return { load, build, search, exact, render };

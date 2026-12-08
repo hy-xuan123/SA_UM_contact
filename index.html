@@ -321,7 +321,7 @@
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
 <script src="locale-data.js?v=20261208-totals"></script>
 <script src="i18n.js?v=20261208"></script>
-<script src="school-details.js?v=20261208-totals"></script>
+<script src="school-details.js?v=20261208-totals-2"></script>
 <script>
 const TIER_COLOR = { '985': '#dc2626', '211': '#ea580c', '双一流': '#16a34a', '软科top150': '#7c3aed' };
 const DEPT_LABEL = { 'career': '就业中心', 'grad': '研究生院', 'intl': '国际处' };
@@ -578,7 +578,7 @@ function selectUniv(u) {
     renderDepts(u);
     renderColleges(u);
   }
-  schoolLookup.render(u);
+  schoolLookup.render(u, !changed);
   const detail = document.getElementById('detail');
   detail.classList.add('show');
   if (changed) detail.scrollTop = 0;
@@ -666,21 +666,10 @@ languageSelect.value = i18n.language;
 if (typeof L !== 'undefined') initMap();
 applyLanguage();
 languageSelect.addEventListener('change', () => {
-  const profile = document.getElementById('d-profile');
-  const openSections = [...profile.querySelectorAll('details')].map(details => details.open);
-  const collegeQuery = profile.querySelector('input[type="search"]')?.value;
   i18n.setLanguage(languageSelect.value);
   applyLanguage();
   buildProvTabs();
   applyFilter({ reframe: false });
-  profile.querySelectorAll('details').forEach((details, index) => {
-    if (openSections[index]) details.open = true;
-  });
-  const collegeSearch = profile.querySelector('input[type="search"]');
-  if (collegeSearch && collegeQuery) {
-    collegeSearch.value = collegeQuery;
-    collegeSearch.dispatchEvent(new Event('input'));
-  }
 });
 loadJson('dataset/index.json')
   .then(data => { contactSchools = data; refreshSchools(); buildProvTabs(); })
